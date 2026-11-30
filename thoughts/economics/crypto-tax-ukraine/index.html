@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/png" href="/favicon.png">
+<title>Криптовалюта в Україні: нові правила гри — Vikundey Thoughts</title>
+<style>
+    * {
+      box-sizing:border-box
+    }
+    body {
+      margin:0;
+      background:radial-gradient(ellipse at 10% 0%,#10303c,transparent 35%),#04121c;
+      color:#edf4f8;
+      font:16px/1.75 Inter,system-ui,sans-serif
+    }
+    a {
+      color:inherit;
+      text-decoration:none
+    }
+    .wrap {
+      width:min(1120px,calc(100% - 32px));
+      margin:auto;
+      padding:20px 0 55px
+    }
+    nav {
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:12px;
+      flex-wrap:wrap;
+      padding:14px 18px;
+      border:1px solid #ffffff19;
+      border-radius:22px;
+      background:#081b27
+    }
+    nav .brand {
+      display:flex;
+      align-items:center;
+      gap:10px;
+      font-weight:900
+    }
+    nav img {
+      width:34px;
+      height:34px;
+      object-fit:contain
+    }
+    nav .links {
+      display:flex;
+      flex-wrap:wrap;
+      gap:6px
+    }
+    nav .links a {
+      padding:6px 10px;
+      border-radius:10px;
+      font-size:13px;
+      font-weight:700
+    }
+    nav .active {
+      background:linear-gradient(135deg,#2ec7f1,#8bea6f);
+      color:#041019
+    }
+    .hero,.panel {
+      border:1px solid #bfe6f022;
+      border-radius:28px;
+      background:linear-gradient(135deg,#0d2634,#081923);
+      padding:clamp(20px,4vw,44px);
+      margin-top:22px;
+      box-shadow:0 22px 65px #0003
+    }
+    .kicker {
+      color:#2ec7f1;
+      font-size:11px;
+      font-weight:900;
+      letter-spacing:.15em;
+      text-transform:uppercase
+    }
+    h1 {
+      font-size:clamp(34px,5vw,64px);
+      line-height:1.08;
+      letter-spacing:-.045em;
+      margin:14px 0 22px
+    }
+    h2 {
+      font-size:clamp(24px,3vw,35px);
+      line-height:1.2;
+      margin:12px 0 20px
+    }
+    h3 {
+      font-size:21px;
+      margin:32px 0 12px
+    }
+    p,li {
+      color:#c6d6df
+    }
+    p {
+      margin:12px 0
+    }
+    li {
+      padding:3px 0
+    }
+    .note,aside {
+      border-left:3px solid #2ec7f1;
+      padding:12px 18px;
+      background:#2ec7f10b;
+      border-radius:10px;
+      margin:20px 0
+    }
+    .stats {
+      display:grid;
+      grid-template-columns:repeat(3,minmax(0,1fr));
+      gap:10px;
+      margin:20px 0
+    }
+    .stats div {
+      padding:16px;
+      border:1px solid #ffffff19;
+      border-radius:15px;
+      background:#ffffff05;
+      font-size:13px;
+      color:#a9bdc8
+    }
+    .stats strong {
+      display:block;
+      font-size:clamp(24px,4vw,40px);
+      color:#8bea6f;
+      line-height:1.2
+    }
+    .table-wrap {
+      overflow-x:auto;
+      border:1px solid #ffffff19;
+      border-radius:14px;
+      margin:16px 0
+    }
+    table {
+      width:100%;
+      border-collapse:collapse;
+      text-align:left;
+      font-size:14px
+    }
+    th,td {
+      padding:12px 15px;
+      border-bottom:1px solid #ffffff13
+    }
+    th {
+      background:#14303d;
+      color:#eaf8ff
+    }
+    td:last-child {
+      white-space:nowrap;
+      font-weight:700
+    }
+    tr:last-child td {
+      border-bottom:0
+    }
+    .yes {
+      color:#ffaaa5
+    }
+    .no {
+      color:#8bea6f
+    }
+    .toc {
+      display:flex;
+      gap:8px;
+      flex-wrap:wrap;
+      margin:20px 0
+    }
+    .toc a,.back {
+      border:1px solid #2ec7f133;
+      border-radius:12px;
+      padding:8px 12px;
+      color:#9ee8f6;
+      font-size:13px
+    }
+    .toc a:hover,.back:hover {
+      background:#2ec7f117
+    }
+    footer {
+      text-align:center;
+      color:#a9bdc8;
+      font-size:12px;
+      padding-top:25px
+    }
+    @media(max-width:520px) {
+      .stats div {
+        padding:10px;
+        font-size:11px
+      }
+      th,td {
+        padding:10px
+      }
+      nav {
+        padding:10px
+      }
+      .wrap {
+        width:calc(100% - 20px)
+      }
+    }
+  </style>
+</head>
+<body>
+<div class="wrap">
+<nav aria-label="Основна навігація"><a class="brand" href="/space/"><img src="/favicon.png" alt="">vikundey.crypto</a>
+<div class="links"><a href="/space/">Головна</a><a href="/nfp/access/">NFP</a><a href="/cpi/access/">CPI</a><a class="active" href="/thoughts/access/">Thoughts</a><a href="/calculator/">Calculator</a><a href="/profile/account/">Профіль</a>
+</div>
+</nav>
+<main>
+<header class="hero">
+<div class="kicker">Vikundey Thoughts · Економіка · Crypto Regulation</div>
+<h1>Криптовалюта в Україні: нові правила гри</h1>
+<div class="note">Редакційний матеріал про законопроєкт №10225-д. Наведені положення та дата ухвалення відтворені з авторського PDF; актуальний правовий статус і остаточну редакцію необхідно перевірити перед публікацією. Це не опис чинного податкового режиму.</div>
+<p>25 листопада 2026 року Верховна Рада ухвалила законопроєкт №10225-д, який передбачає комплексне регулювання ринку віртуальних активів в Україні. Зміни стосуватимуться інвесторів, трейдерів, P2P-користувачів, криптобізнесу та фінансових спільнот.</p>
+<div class="toc"><a href="#s1">Оподаткування</a><a href="#s2">P2P та стейблкоїни</a><a href="#s3">Криптоспільноти</a><a href="#s4">Висновок</a>
+</div>
+</header>
+<section class="panel" id="s1">
+<div class="kicker">SECTION 01</div>
+<h2>Оподаткування криптовалют</h2>
+<p>Загальна ставка оподаткування для фізичних осіб становитиме 23%:</p>
+<div class="stats">
+<div><strong>23%</strong>Загальна ставка</div>
+<div><strong>18%</strong>ПДФО</div>
+<div><strong>5%</strong>Військовий збір</div>
+</div>
+<p>Оподатковуватиметься позитивний фінансовий результат за календарний рік, а не кожна окрема прибуткова угода.</p>
+<h3>Коли виникає податкова подія?</h3>
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th scope="col">Операція</th>
+<th scope="col">Оподаткування</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Купівля BTC за гривні</td>
+<td class="no">Ні</td>
+</tr>
+<tr>
+<td>Зберігання криптовалюти</td>
+<td class="no">Ні</td>
+</tr>
+<tr>
+<td>Зростання вартості портфеля</td>
+<td class="no">Ні</td>
+</tr>
+<tr>
+<td>Обмін BTC на ETH</td>
+<td class="no">Ні</td>
+</tr>
+<tr>
+<td>Обмін BTC на USDT</td>
+<td class="no">Ні</td>
+</tr>
+<tr>
+<td>Обмін USDT на інший токен</td>
+<td class="no">Ні</td>
+</tr>
+<tr>
+<td>Переказ між власними гаманцями</td>
+<td class="no">Ні</td>
+</tr>
+<tr>
+<td>Продаж BTC за долари</td>
+<td class="yes">Так</td>
+</tr>
+<tr>
+<td>Продаж USDT за гривні через P2P</td>
+<td class="yes">Так</td>
+</tr>
+<tr>
+<td>Продаж криптовалюти за готівку</td>
+<td class="yes">Так</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Важливо розуміти різницю між USDT та USD. USDT є віртуальним активом, тоді як USD — фіатною валютою.</p><aside>
+<p>Податкова подія виникає під час продажу криптовалюти за фіатні кошти, а не обов’язково під час їх виведення на банківський рахунок.</p></aside>
+<p>Наприклад, якщо ви продали Bitcoin за долари та залишили долари на балансі біржі, така операція вже враховуватиметься для оподаткування.</p>
+<h3>Як розраховується податок?</h3>
+<p>Припустімо, ви здійснили такі операції протягом одного календарного року:</p>
+<ul>
+<li>Придбали BTC за 100 000 грн.</li>
+<li>Обміняли BTC на ETH вартістю 150 000 грн.</li>
+<li>Обміняли ETH на USDT вартістю 200 000 грн.</li>
+<li>Продали USDT за 200 000 грн.</li>
+</ul>
+<p>Проміжні обміни між криптовалютами не оподатковуються. За умови визнання витрат на придбання:</p>
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th scope="col">Показник</th>
+<th scope="col">Сума</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Початкові витрати</td>
+<td>100 000 грн</td>
+</tr>
+<tr>
+<td>Дохід від продажу</td>
+<td>200 000 грн</td>
+</tr>
+<tr>
+<td>Прибуток</td>
+<td>100 000 грн</td>
+</tr>
+<tr>
+<td>ПДФО (18%)</td>
+<td>18 000 грн</td>
+</tr>
+<tr>
+<td>Військовий збір (5%)</td>
+<td>5 000 грн</td>
+</tr>
+<tr>
+<td>Загальний податок</td>
+<td>23 000 грн</td>
+</tr>
+<tr>
+<td>Чистий прибуток</td>
+<td>77 000 грн</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3>Коли сплачувати податок?</h3>
+<p>Податок розраховуватиметься за результатами календарного року. Прибутки та допустимі збитки від операцій враховуватимуться при визначенні загального фінансового результату. Наприклад, якщо протягом року ви заробили 300 000 грн на одних операціях та втратили 200 000 грн на інших, за умови визнання відповідних витрат податок становитиме 23 000 грн із чистого прибутку у 100 000 грн. Фінансовий результат необхідно буде самостійно відобразити у річній податковій декларації. Також передбачається звільнення від оподаткування невеликого річного фінансового результату в межах однієї мінімальної заробітної плати та можливість перенесення допустимих збитків на наступні роки.</p>
+<h3>Підводний камінь: підтвердження витрат</h3>
+<p>Якщо ви не зможете підтвердити вартість придбання криптовалюти, ризикуєте сплатити податок з усієї суми продажу, а не лише з прибутку. Тому важливо зберігати історію торгових операцій, банківські виписки та документи про придбання активів.</p>
+<h3>Пільговий період</h3>
+<p>Для криптовалюти, придбаної до набрання законом чинності, передбачається спеціальний режим до 31 грудня 2028 року: 5% — ПДФО; 5% — військовий збір. Однак у такому випадку податок розраховуватиметься з усієї суми продажу без врахування витрат на придбання. Тому ставка 10% не завжди буде вигіднішою за 23% від чистого прибутку.</p>
+</section>
+<section class="panel" id="s2">
+<div class="kicker">SECTION 02</div>
+<h2>P2P, стейблкоїни та фінансовий контроль</h2>
+<p>Операції з обміну криптовалюти на фіатні кошти без авторизованого посередника можуть визнаватися юридично недійсними. НБУ отримає повноваження обмежувати оборот іноземних стейблкоїнів, що потенційно може торкнутися USDT та USDC. Криптовалютні платформи звітуватимуть перед податковою про операції клієнтів, а перекази між біржами та особистими гаманцями можуть підлягати додатковим перевіркам.</p>
+</section>
+<section class="panel" id="s3">
+<div class="kicker">SECTION 03</div>
+<h2>Криптоблогери, інфобізнес та торгові спільноти</h2>
+<p>Персоналізовані інвестиційні консультації щодо віртуальних активів можуть потребувати спеціальної авторизації від державного регулятора.</p>
+<p>Окрема увага приділятиметься:</p>
+<ul>
+<li>прихованій рекламі криптовалютних проєктів;</li>
+<li>нерозкритим конфліктам інтересів;</li>
+<li>поширенню оманливої інформації;</li>
+<li>маніпулюванню ринком.</li>
+</ul>
+<p>Водночас загальна фінансова аналітика, макроекономічні огляди, навчання трейдингу та платні підписки самі по собі не прирівнюються до персоналізованого інвестиційного консультування.</p>
+</section>
+<section class="panel" id="s4">
+<div class="kicker">SECTION 04</div>
+<h2>Висновок</h2>
+<p>Україна не просто легалізує криптовалюту, а створює повноцінну систему регулювання її обороту. З одного боку, це забезпечує правову визначеність та захист інвесторів. З іншого — посилює фінансовий контроль, податкове навантаження та вимоги до учасників ринку. Основне набрання чинності новими правилами передбачається з 1 липня 2027 року.</p>
+</section>
+<section class="panel">
+<div class="kicker">Vikundey Space</div>
+<p>Матеріал має інформаційно-аналітичний характер. Описані правила не слід вважати чинними до набрання законом чинності. Остаточні умови оподаткування необхідно звіряти з опублікованим законом та нормативними актами регуляторів.</p><a class="back" href="/thoughts/access/">← До Vikundey Thoughts</a>
+</section>
+</main>
+<footer>© vikundey.crypto · Vikundey Thoughts</footer>
+</div>
+</body>
+</html>
