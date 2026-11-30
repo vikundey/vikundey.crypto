@@ -4,7 +4,7 @@
   <meta charset="utf-8"/>
   <meta content="width=device-width,initial-scale=1" name="viewport"/>
   <title>
-   Єврозона на роздоріжжі | Vikundey Space
+   ЄС на роздоріжжі: рецесія чи стагфляція? | Vikundey Space
   </title>
   <style>
    :root {
@@ -67,6 +67,20 @@ footer { text-align:center; color:var(--muted); font-size:13px; padding:26px; } 
 @media(max-width:780px) { .layout { grid-template-columns:1fr; } aside { position:static; display:flex; overflow:auto; gap:15px; white-space:nowrap; padding:12px; } aside .tag { display:none; } main { padding:14px 12px 40px; } .hero { border-radius:22px; } .nav { padding:12px; } .lead { font-size:17px; } .chart { padding:10px; } section { scroll-margin-top:125px; } }
 @media(prefers-reduced-motion:reduce) { * { animation:none!important; scroll-behavior:auto!important; } }
 @media print { header,aside,button { display:none; } body { background:#fff; color:#14232e; } .layout { display:block; } section,.hero,.metric,.chart,.step { background:#fff; color:#14232e; box-shadow:none; border-color:#ddd; } article p,.note,article p.note,.lead,.meta,.metric small,.legend,th { color:#374e5c; } h1 span { color:#177aab; } .chart svg text { fill:#374e5c!important; } .chart svg line { stroke:#b4c0c8!important; } main { max-width:none; padding:0; } }
+  
+article,aside { min-width:0; }
+@media(max-width:780px) { .layout { grid-template-columns:minmax(0,1fr); } }
+/* 10 / Everyday Life */
+.impact-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; margin:24px 0; }
+.impact { min-width:0; border:1px solid var(--line); border-top:3px solid var(--cyan); border-radius:16px; padding:20px; background:radial-gradient(circle at 100% 0%,rgba(46,199,241,.08),transparent 55%),#081722; transition:transform .2s ease,border-color .2s ease; }
+.impact:nth-child(even) { border-top-color:var(--green); background:radial-gradient(circle at 100% 0%,rgba(139,234,111,.08),transparent 55%),#081722; }
+.impact:hover { transform:translateY(-3px); border-color:var(--cyan); }
+.impact small { color:var(--cyan); font-size:11px; font-weight:800; letter-spacing:.1em; text-transform:uppercase; }
+.impact:nth-child(even) small { color:var(--green); }
+.impact h3 { margin:8px 0; }
+.impact p { font-size:14px; margin:8px 0; line-height:1.65; }
+@media(max-width:540px) { .impact-grid { grid-template-columns:1fr; } }
+@media print { .impact,.take,.step.risk { background:white; color:#14232e; } .impact small { color:#374e5c; } h1 span { -webkit-text-fill-color:#177aab; background:none; } }
   </style>
   <link href="/favicon.png" rel="icon" type="image/png"/>
   <meta content="index, follow" name="robots"/>
@@ -94,7 +108,7 @@ footer { text-align:center; color:var(--muted); font-size:13px; padding:26px; } 
      Економіка · Macro Research
     </div>
     <h1>
-     Єврозона на роздоріжжі:
+     ЄС на роздоріжжі:
      <br/>
      <span>
       рецесія чи стагфляція?
@@ -143,6 +157,9 @@ footer { text-align:center; color:var(--muted); font-size:13px; padding:26px; } 
      </a>
      <a href="#end">
       09 / Висновок
+     </a>
+     <a href="#people">
+      10 / Повсякденне життя
      </a>
     </aside>
     <article>
@@ -679,6 +696,105 @@ footer { text-align:center; color:var(--muted); font-size:13px; padding:26px; } 
       </h3>
       <p class="note">
        Eurostat, ECB, S&amp;P Global, INSEE, Destatis, ISTAT, DARES, Bundesagentur für Arbeit — за наданими скриншотами Trading Economics. Період: січень–листопад 2026. Частина оцінок попередня; незалежна перевірка першоджерел не проводилася. Національні CPI та HICP єврозони мають різну методологію. Матеріал має інформаційно-аналітичний характер.
+      </p>
+     </section>
+     <section id="people">
+      <div class="tag">
+       10 / Everyday Life
+      </div>
+      <h2>
+       Від макроекономіки до повсякденного життя
+      </h2>
+      <p>
+       Що означають усі ці цифри для звичайного громадянина? Навіть якщо економіка ще не перебуває у рецесії, її сповільнення та висока інфляція можуть відчуватися у повсякденному житті.
+      </p>
+      <div class="impact-grid">
+       <div class="impact">
+        <small>
+         01 / Витрати
+        </small>
+        <h3>
+         Дорожче життя
+        </h3>
+        <p>
+         Високі ціни на енергію можуть збільшувати витрати на опалення, електроенергію, транспорт і товари. Якщо зарплата зростає повільніше за ціни, купівельна спроможність знижується.
+        </p>
+       </div>
+       <div class="impact">
+        <small>
+         02 / Робота
+        </small>
+        <h3>
+         Складніше знайти роботу
+        </h3>
+        <p>
+         Підприємства можуть обережніше наймати персонал, відкладати підвищення зарплат або скорочувати робочі місця, якщо попит слабшатиме.
+        </p>
+       </div>
+       <div class="impact">
+        <small>
+         03 / Кредити
+        </small>
+        <h3>
+         Дорожче позичати
+        </h3>
+        <p>
+         Якщо ЄЦБ продовжить підвищувати ставки, нові іпотеки та споживчі кредити можуть подорожчати. Власники кредитів із фіксованою ставкою зазвичай не відчувають цього одразу.
+        </p>
+       </div>
+       <div class="impact">
+        <small>
+         04 / Заощадження
+        </small>
+        <h3>
+         Депозити та реальна дохідність
+        </h3>
+        <p>
+         Банки можуть запропонувати вищі ставки за депозитами, але якщо дохідність нижча за інфляцію, заощадження все одно втрачатимуть купівельну спроможність.
+        </p>
+       </div>
+      </div>
+      <h3>
+       Як це може відрізнятися залежно від країни?
+      </h3>
+      <div class="scenario">
+       <b>
+        🇫🇷 Франція — ризик для зайнятості.
+       </b>
+       <p>
+        Скорочення активності у виробництві та послугах може ускладнити пошук роботи й обмежити зростання доходів. Сповільнення інфляції частково полегшує ціновий тиск, але не означає повернення цін до попередніх рівнів.
+       </p>
+      </div>
+      <div class="scenario">
+       <b>
+        🇩🇪 Німеччина — нерівномірне відновлення.
+       </b>
+       <p>
+        Покращення виробничої активності дає надію на відновлення найму, але слабкий ринок праці та високі ціни виробників залишають ризик для доходів і вартості товарів.
+       </p>
+      </div>
+      <div class="scenario">
+       <b>
+        🇮🇹 Італія — тиск на сімейний бюджет.
+       </b>
+       <p>
+        Інфляція 5,5% у листопаді та стагнація ВВП означають особливо складне поєднання: дорожчає життя, а можливості для зростання доходів можуть бути обмеженими. Найбільш відчутним ризиком є енергетичні витрати.
+       </p>
+      </div>
+      <h3>
+       Що це означає для особистих фінансів?
+      </h3>
+      <p>
+       У такому середовищі варто оцінювати власну фінансову стійкість: планувати обов'язкові витрати, підтримувати резерв на непередбачені ситуації, порівнювати повну вартість кредитів та реальну дохідність заощаджень з урахуванням інфляції.
+      </p>
+      <div class="take">
+       <b>
+        Простими словами:
+       </b>
+       стагфляційний сценарій небезпечний тим, що життя може дорожчати саме тоді, коли знайти роботу або збільшити дохід стає складніше. Це можливий сценарій, а не неминучий наслідок для кожного громадянина.
+      </div>
+      <p class="note">
+       Оцінка стосується передусім єврозони. Наслідки для окремих домогосподарств залежать від доходів, зайнятості, умов кредитів та державної підтримки. Це якісна інтерпретація наданих макроданих, а не прогноз особистих доходів чи витрат.
       </p>
      </section>
     </article>
