@@ -1611,6 +1611,32 @@
       }
     }
 
+
+    /* PUBLIC EUROZONE RESEARCH */
+    .public-research{padding:0 0 8px;}
+    .public-research-card{
+      position:relative;isolation:isolate;overflow:hidden;
+      display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,.55fr);
+      gap:24px;align-items:center;padding:34px;
+      border:1px solid rgba(46,199,241,.25);border-radius:28px;
+      background:radial-gradient(circle at 94% 12%,rgba(139,234,111,.15),transparent 42%),linear-gradient(135deg,#102733,#0b1721 65%);
+      box-shadow:0 24px 70px rgba(0,0,0,.24);transition:transform .25s,border-color .25s;
+    }
+    .public-research-card:hover{transform:translateY(-3px);border-color:rgba(139,234,111,.5);}
+    .public-research-card:focus-visible{outline:2px solid var(--cyan);outline-offset:4px;}
+    .public-research-meta{display:flex;align-items:center;gap:12px;flex-wrap:wrap;}
+    .public-research-free{padding:6px 10px;border-radius:999px;background:rgba(139,234,111,.1);border:1px solid rgba(139,234,111,.25);color:var(--green);font-size:10px;font-weight:950;letter-spacing:.08em;}
+    .public-research-card h2{font-size:clamp(27px,3.6vw,43px);line-height:1.12;letter-spacing:-.045em;margin:16px 0 12px;}
+    .public-research-card p{color:var(--muted);font-size:14px;line-height:1.65;margin:0;max-width:650px;}
+    .public-research-stats{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0;}
+    .public-research-stats span{padding:8px 12px;border:1px solid var(--line);border-radius:12px;font-size:12px;color:var(--muted);}
+    .public-research-stats strong{color:var(--green);margin-right:5px;}
+    .public-research-cta{display:inline-flex;padding:12px 18px;border-radius:12px;background:linear-gradient(135deg,var(--cyan),var(--green));color:#071018;font-size:13px;font-weight:950;}
+    .public-research-art{width:100%;max-width:290px;justify-self:center;filter:drop-shadow(0 0 18px rgba(46,199,241,.2));}
+    .public-research-orbit{transform-origin:100px 100px;animation:publicResearchOrbit 9s ease-in-out infinite alternate;}
+    @keyframes publicResearchOrbit{from{transform:rotate(-8deg)}to{transform:rotate(8deg)}}
+    @media(max-width:680px){.public-research-card{grid-template-columns:1fr;padding:24px;gap:12px}.public-research-art{max-width:180px;grid-row:1}.public-research-cta{width:100%;justify-content:center}}
+    @media(prefers-reduced-motion:reduce){.public-research-orbit{animation:none}.public-research-card{transition:none}}
   </style>
 </head>
 
@@ -1821,6 +1847,49 @@
 
     </section>
 
+
+    <!-- PUBLIC EUROZONE RESEARCH -->
+    <section class="wrap public-research" aria-label="Відкрите дослідження">
+      <a class="public-research-card" href="/thoughts/economics/eurozone-recession-stagflation/">
+        <div>
+          <div class="public-research-meta">
+            <span class="kicker">Macro Research · Europe</span>
+            <span class="public-research-free">FREE ACCESS</span>
+          </div>
+          <h2>Єврозона на роздоріжжі:<br><span class="accent">рецесія чи стагфляція?</span></h2>
+          <p>Комплексний аналіз економіки Франції, Німеччини, Італії та єврозони. Інфляція, ринок праці, бізнес-активність та перспективи монетарної політики ЄЦБ.</p>
+          <div class="public-research-stats">
+            <span><strong>14</strong> графіків</span>
+            <span><strong>3</strong> країни</span>
+            <span><strong>9</strong> розділів</span>
+          </div>
+          <div class="public-research-cta">Читати повне дослідження →</div>
+          <p style="margin-top:12px;font-size:11px">30.11.2026 · Vikundey Thoughts</p>
+        </div>
+        <svg class="public-research-art" viewBox="0 0 200 200" aria-hidden="true" focusable="false">
+          <defs><radialGradient id="public-euro-glow"><stop stop-color="#2ec7f1" stop-opacity=".26"/><stop offset="1" stop-color="#2ec7f1" stop-opacity="0"/></radialGradient></defs>
+          <circle cx="100" cy="100" r="98" fill="url(#public-euro-glow)"/>
+          <circle cx="100" cy="100" r="80" fill="none" stroke="#2ec7f1" stroke-opacity=".2"/>
+          <g class="public-research-orbit">
+            <ellipse cx="100" cy="100" rx="95" ry="35" transform="rotate(-25 100 100)" fill="none" stroke="#2ec7f1" stroke-opacity=".45"/>
+            <ellipse cx="100" cy="100" rx="90" ry="35" transform="rotate(25 100 100)" fill="none" stroke="#8bea6f" stroke-opacity=".35"/>
+          </g>
+            <text x="100.00" y="50.00" fill="#8bea6f" font-size="13" text-anchor="middle">★</text>
+            <text x="127.00" y="57.23" fill="#8bea6f" font-size="13" text-anchor="middle">★</text>
+            <text x="146.77" y="77.00" fill="#8bea6f" font-size="13" text-anchor="middle">★</text>
+            <text x="154.00" y="104.00" fill="#8bea6f" font-size="13" text-anchor="middle">★</text>
+            <text x="146.77" y="131.00" fill="#8bea6f" font-size="13" text-anchor="middle">★</text>
+            <text x="127.00" y="150.77" fill="#8bea6f" font-size="13" text-anchor="middle">★</text>
+            <text x="100.00" y="158.00" fill="#8bea6f" font-size="13" text-anchor="middle">★</text>
+            <text x="73.00" y="150.77" fill="#8bea6f" font-size="13" text-anchor="middle">★</text>
+            <text x="53.23" y="131.00" fill="#8bea6f" font-size="13" text-anchor="middle">★</text>
+            <text x="46.00" y="104.00" fill="#8bea6f" font-size="13" text-anchor="middle">★</text>
+            <text x="53.23" y="77.00" fill="#8bea6f" font-size="13" text-anchor="middle">★</text>
+            <text x="73.00" y="57.23" fill="#8bea6f" font-size="13" text-anchor="middle">★</text>
+          <text x="100" y="123" font-size="65" text-anchor="middle" fill="#2ec7f1" font-weight="bold">€</text>
+        </svg>
+      </a>
+    </section>
 
     <section class="wrap" id="economic-calendar">
 
