@@ -1847,9 +1847,9 @@
           </div>
 
           <div class="calendar-filters" aria-label="Calendar impact filter">
-            <button class="filter-btn active" data-filter="all" type="button">ALL</button>
+            <button class="filter-btn" data-filter="all" type="button">ALL</button>
             <button class="filter-btn" data-filter="high" type="button">HIGH</button>
-            <button class="filter-btn" data-filter="high-medium" type="button">HIGH + MED</button>
+            <button class="filter-btn active" data-filter="high-medium" type="button">HIGH + MED</button>
           </div>
         </div>
 
@@ -1921,7 +1921,7 @@
     const filterButtons = [...document.querySelectorAll('.filter-btn')];
 
     let calendarData = null;
-    let currentFilter = 'all';
+    let currentFilter = 'high-medium';
 
     const UA_DAYS = {
       MON: 'ПОНЕДІЛОК',
