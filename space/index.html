@@ -4037,6 +4037,69 @@ a{
   }
 }
 
+
+/* LATEST THOUGHTS · three responsive editorial cards */
+.thoughts-latest-grid{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:15px;
+  margin-top:15px;
+}
+.thoughts-latest-grid .latest-thought-card{
+  margin:0;
+  min-width:0;
+  display:flex;
+  flex-direction:column;
+  position:relative;
+  isolation:isolate;
+  transition:border-color .35s ease,box-shadow .35s ease,transform .35s ease;
+}
+.thoughts-latest-grid .latest-thought-card[href]:hover,
+.thoughts-latest-grid .latest-thought-card[href]:focus-visible{
+  border-color:rgba(139,234,111,.48);
+  box-shadow:0 20px 50px rgba(0,0,0,.24),0 0 28px rgba(46,199,241,.09);
+}
+.thoughts-latest-grid .latest-thought-card:focus-visible{
+  outline:2px solid var(--cyan);
+  outline-offset:3px;
+}
+.thoughts-latest-grid .thought-feature-visual{
+  min-height:180px;
+  height:180px;
+  flex:0 0 180px;
+  border-right:0;
+  border-bottom:1px solid var(--line2);
+}
+.thoughts-latest-grid .thought-orbit{width:min(80%,265px);height:88px;}
+.thoughts-latest-grid .thought-orbit.two{width:min(75%,245px);height:82px;}
+.thoughts-latest-grid .thought-core{width:90px;height:90px;}
+.thoughts-latest-grid .thought-feature-copy{
+  display:flex;
+  flex-direction:column;
+  flex:1;
+  padding:24px;
+}
+.thoughts-latest-grid .thought-title{font-size:clamp(20px,2vw,25px);margin:12px 0 0;}
+.thoughts-latest-grid .thought-copy{margin:12px 0 20px;}
+.thoughts-latest-grid .thought-link{margin-top:auto;align-items:center;}
+.thoughts-latest-grid .thought-link span{transition:transform .25s ease;}
+.thoughts-latest-grid a[href]:hover .thought-link span{transform:translateX(4px);}
+.thought-art{position:relative;width:100%;height:100%;max-width:300px;z-index:2;pointer-events:none;}
+.art-pulse{animation:latestArtPulse 3.8s ease-in-out infinite;transform-box:fill-box;transform-origin:center;}
+@keyframes latestArtPulse{50%{opacity:.45;transform:scale(1.3);}}
+.thoughts-latest-grid.is-locked{opacity:.48;}
+.thoughts-latest-grid.is-locked .latest-thought-card{cursor:default;}
+@media(max-width:1000px){
+  .thoughts-latest-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+}
+@media(max-width:620px){
+  .thoughts-latest-grid{grid-template-columns:1fr;}
+}
+@media(prefers-reduced-motion:reduce){
+  .thoughts-latest-grid .latest-thought-card,.thoughts-latest-grid .thought-link span{transition:none!important;}
+  .thoughts-latest-grid .art-pulse,.thoughts-latest-grid .thought-orbit,.thoughts-latest-grid .core-dot,.thoughts-latest-grid .data-point{animation:none!important;}
+}
+
 </style>
 
 </head>
@@ -4766,13 +4829,9 @@ a{
   </div>
 
 
-  <div
-    class="thought-feature"
-    id="thoughtFeature"
-  >
-
-
-    <div class="thought-feature-visual"><div class="thought-halo" aria-hidden="true"></div><div class="thought-scan" aria-hidden="true"></div>
+  <div class="thoughts-latest-grid" id="thoughtFeature">
+    <a class="thought-feature latest-thought-card" href="/thoughts/economics/brent/">
+      <div class="thought-feature-visual"><div class="thought-halo" aria-hidden="true"></div><div class="thought-scan" aria-hidden="true"></div>
 
       <div class="thought-orbit"></div>
 
@@ -4810,48 +4869,62 @@ a{
       </span>
 
     </div>
-
-
-    <div class="thought-feature-copy">
-
-      <div class="thought-kicker">
-        Latest Thoughts · Economy
+      <div class="thought-feature-copy">
+        <div class="thought-kicker">ENERGY · BRENT</div>
+        <h3 class="thought-title">Нафта. Що очікувати? Гіпотеза.</h3>
+        <p class="thought-copy">Геополітичні ризики, потенційний шок пропозиції нафти та середньостроковий сценарій руху BRENT.</p>
+        <span class="thought-link">Читати матеріал <span aria-hidden="true">→</span></span>
       </div>
+    </a>
 
-
-      <div class="thought-title">
-
-        Нафта. Що очікувати? Гіпотеза.
-
-      </div>
-
-
-      <div class="thought-copy">
-
-        Геополітичні ризики, потенційний шок пропозиції нафти та середньостроковий сценарій руху BRENT.
-
-      </div>
-
-
-      <a
-        class="thought-link"
-        id="thoughtFeatureLink"
-        href="/thoughts/economics/brent/"
-      >
-
-        Читати матеріал
-
-        <span>
-          →
-        </span>
-
-      </a>
-
+    <a class="thought-feature latest-thought-card" href="/thoughts/economics/crypto-tax-ukraine/">
+      <div class="thought-feature-visual" aria-hidden="true">
+      <div class="thought-halo"></div>
+      <svg class="thought-art" viewBox="0 0 300 170" fill="none">
+        <circle cx="150" cy="85" r="66" stroke="var(--cyan)" stroke-opacity=".22" stroke-dasharray="4 7"/>
+        <ellipse cx="150" cy="85" rx="112" ry="44" transform="rotate(-18 150 85)" stroke="var(--green)" stroke-opacity=".28"/>
+        <circle cx="150" cy="85" r="47" fill="#092832" stroke="var(--cyan)" stroke-opacity=".65"/>
+        <circle cx="150" cy="85" r="39" stroke="var(--green)" stroke-opacity=".24"/>
+        <text x="150" y="103" text-anchor="middle" fill="var(--green)" font-size="50" font-weight="800">₿</text>
+        <path d="M38 53H79L98 68M202 102L222 120H265" stroke="var(--cyan)" stroke-opacity=".48"/>
+        <circle class="art-pulse" cx="79" cy="53" r="4" fill="var(--cyan)"/>
+        <circle class="art-pulse" cx="222" cy="120" r="4" fill="var(--green)"/>
+      </svg>
+      <span class="research-label label-one">CRYPTO</span>
+      <span class="research-label label-three">TAX</span>
     </div>
+      <div class="thought-feature-copy">
+        <div class="thought-kicker">CRYPTO · UKRAINE</div>
+        <h3 class="thought-title">Криптовалюта в Україні: нові правила</h3>
+        <p class="thought-copy">Оподаткування криптовалют, P2P, стейблкоїни та регулювання крипторинку в Україні.</p>
+        <span class="thought-link">Читати матеріал <span aria-hidden="true">→</span></span>
+      </div>
+    </a>
 
+    <a class="thought-feature latest-thought-card" href="/thoughts/economics/eurozone-recession-stagflation/">
+      <div class="thought-feature-visual" aria-hidden="true">
+      <div class="thought-halo"></div>
+      <svg class="thought-art" viewBox="0 0 300 170" fill="none">
+        <circle cx="150" cy="85" r="66" stroke="var(--cyan)" stroke-opacity=".19"/>
+        <circle cx="150" cy="85" r="54" stroke="var(--green)" stroke-opacity=".26" stroke-dasharray="3 8"/>
+        <path d="M38 130H262M38 45H262M38 85H262" stroke="var(--cyan)" stroke-opacity=".12" stroke-dasharray="3 6"/>
+        <path d="M42 105L75 80L102 94L132 55L166 78L198 69L230 105L258 96" stroke="var(--cyan)" stroke-opacity=".55" stroke-width="2"/>
+        <circle cx="150" cy="85" r="34" fill="#092832" stroke="var(--green)" stroke-opacity=".5"/>
+        <text x="150" y="103" text-anchor="middle" fill="var(--green)" font-size="48" font-weight="800">€</text>
+        <circle class="art-pulse" cx="258" cy="96" r="4" fill="var(--cyan)"/>
+      </svg>
+      <span class="research-label label-one">EURO AREA</span>
+      <span class="research-label label-three">MACRO</span>
+    </div>
+      <div class="thought-feature-copy">
+        <div class="thought-kicker">MACRO · EUROPE</div>
+        <h3 class="thought-title">ЄС на роздоріжжі: рецесія чи стагфляція?</h3>
+        <p class="thought-copy">Аналіз економік Франції, Німеччини, Італії та єврозони: інфляція, ВВП і ризики спаду.</p>
+        <span class="thought-link">Читати матеріал <span aria-hidden="true">→</span></span>
+      </div>
+    </a>
 
   </div>
-
 
 </section>
 
@@ -5163,17 +5236,13 @@ async function loadSpace(){
       "/thoughts/";
 
 
-    el("thoughtFeature").style.opacity =
-      ".48";
-
-
-    el("thoughtFeatureLink").removeAttribute(
-      "href"
-    );
-
-
-    el("thoughtFeatureLink").innerHTML =
-      "Доступно у Full Vikundey Space";
+    const thoughtGrid = el("thoughtFeature");
+    thoughtGrid.classList.add("is-locked");
+    thoughtGrid.querySelectorAll(".latest-thought-card").forEach(card => {
+      card.removeAttribute("href");
+      card.setAttribute("aria-disabled", "true");
+      card.querySelector(".thought-link").textContent = "Доступно у Full Vikundey Space";
+    });
 
   }
 
