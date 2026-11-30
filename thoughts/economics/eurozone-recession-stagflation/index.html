@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="uk">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <title>
+   Єврозона на роздоріжжі | Vikundey Space
+  </title>
+  <style>
+   :root {
+  --bg:#051019; --panel:#0c1b25; --panel-2:#102530;
+  --ink:#f8fbfd; --muted:#aebfc8; --cyan:#2ec7f1; --green:#8bea6f;
+  --red:#ff8995; --line:rgba(190,225,240,.15); --shadow:0 24px 70px rgba(0,0,0,.25);
+}
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body { margin:0; color:var(--ink); font:16px/1.75 Inter,system-ui,-apple-system,sans-serif; background:radial-gradient(circle at 5% 4%,#2ec7f11a,transparent 30%),radial-gradient(circle at 95% 8%,#8bea6f12,transparent 32%),linear-gradient(180deg,#051019,#081722 48%,#051019); }
+a { color:inherit; text-decoration:none; }
+header { position:sticky; top:0; z-index:5; background:#051019f2; backdrop-filter:blur(18px); border-bottom:1px solid var(--line); }
+.nav { max-width:1180px; margin:auto; padding:12px 20px; display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap; }
+.brand { display:flex; align-items:center; gap:10px; font-weight:900; letter-spacing:-.4px; }
+.brand img { width:38px; height:38px; object-fit:contain; }
+.back { border:1px solid var(--line); border-radius:12px; padding:8px 13px; font-size:13px; font-weight:800; }
+.back:hover { border-color:var(--cyan); color:var(--cyan); }
+.tag { font-size:11px; font-weight:900; letter-spacing:.15em; text-transform:uppercase; color:var(--cyan); }
+.progress { height:3px; background:linear-gradient(90deg,var(--cyan),var(--green)); width:0; }
+main { max-width:1180px; margin:auto; padding:28px 20px 64px; }
+.hero { position:relative; overflow:hidden; border:1px solid var(--line); border-radius:32px; padding:clamp(24px,6vw,68px); background:linear-gradient(145deg,#102530,#081722); isolation:isolate; box-shadow:var(--shadow); }
+.hero:before,.hero:after { content:''; position:absolute; z-index:-1; border-radius:50%; pointer-events:none; }
+.hero:before { width:580px; height:580px; right:-160px; top:-260px; background:radial-gradient(circle,#2ec7f12b,transparent 64%); animation:float 8s ease-in-out infinite alternate; }
+.hero:after { width:500px; height:500px; right:-180px; bottom:-300px; background:radial-gradient(circle,#8bea6f26,transparent 70%); }
+@keyframes float { to { transform:translate(-80px,70px); } }
+h1 { font-size:clamp(34px,5.6vw,70px); line-height:1.08; letter-spacing:-.045em; margin:22px 0; }
+h1 span { background:linear-gradient(90deg,var(--cyan),var(--green)); background-clip:text; -webkit-background-clip:text; color:transparent; }
+.lead { font-size:20px; max-width:760px; color:#b9c8d0; }
+.meta { font-size:13px; color:var(--muted); display:flex; gap:18px; flex-wrap:wrap; }
+.layout { display:grid; grid-template-columns:220px minmax(0,1fr); gap:24px; margin-top:28px; }
+aside { position:sticky; top:85px; align-self:start; background:var(--panel); border:1px solid var(--line); border-radius:20px; padding:20px; }
+aside a { display:block; font-size:13px; padding:8px 0; color:var(--muted); }
+aside a:hover,aside a.active { color:var(--cyan); font-weight:700; }
+section { scroll-margin-top:100px; background:linear-gradient(145deg,#102530,#0c1b25); border:1px solid var(--line); border-radius:24px; padding:clamp(20px,4vw,38px); margin-bottom:20px; box-shadow:var(--shadow); }
+h2 { font-size:clamp(25px,3.4vw,37px); line-height:1.2; letter-spacing:-.035em; margin:10px 0 20px; }
+h3 { font-size:19px; margin:26px 0 8px; }
+p { margin:12px 0; } article p { color:#c0ced6; }
+.metrics { display:grid; grid-template-columns:repeat(auto-fit,minmax(130px,1fr)); gap:12px; margin:22px 0; }
+.metric { background:#081722; border:1px solid var(--line); border-radius:16px; padding:16px; }
+.metric small { display:block; color:var(--muted); font-size:12px; }
+.metric strong { font-size:28px; line-height:1.3; letter-spacing:-1px; }
+.neg { color:var(--red); } .pos { color:var(--green); }
+.chart { border:1px solid var(--line); border-radius:18px; padding:18px; margin:24px 0; background:#081722; overflow:hidden; }
+.chart h3 { margin:0 0 8px; } .chart svg { width:100%; height:auto; display:block; }
+.note,article p.note { font-size:12px; color:var(--muted); line-height:1.5; }
+.legend { display:flex; gap:14px; flex-wrap:wrap; font-size:12px; color:var(--muted); }
+.dot { display:inline-block; width:10px; height:10px; border-radius:3px; margin-right:5px; }
+.take { border-left:3px solid var(--cyan); background:#2ec7f10d; padding:16px 20px; border-radius:0 12px 12px 0; margin-top:22px; }
+.tablewrap { overflow-x:auto; } table { border-collapse:collapse; width:100%; font-size:14px; white-space:nowrap; }
+th,td { text-align:right; padding:12px; border-bottom:1px solid var(--line); } th:first-child,td:first-child { text-align:left; } th { color:var(--muted); font-size:12px; }
+.flow { display:grid; gap:8px; margin:20px 0; } .step { padding:13px 18px; background:#081722; border:1px solid var(--line); border-radius:12px; text-align:center; font-weight:650; }
+.arrow { text-align:center; color:var(--cyan); line-height:1; } .step.risk { background:#ff899512; color:var(--red); }
+.scenario { border-top:1px solid var(--line); padding:15px 0; } .warning { color:#f5c572; }
+.check { display:flex; gap:12px; align-items:start; padding:10px 0; border-bottom:1px solid var(--line); cursor:pointer; }
+.check input { accent-color:var(--green); width:18px; height:18px; margin-top:6px; flex-shrink:0; } .check:has(input:checked) { color:var(--muted); text-decoration:line-through; }
+button { font:inherit; cursor:pointer; border:1px solid #2ec7f155; background:#102530; border-radius:12px; padding:8px 14px; color:var(--ink); } button:hover { border-color:var(--green); }
+footer { text-align:center; color:var(--muted); font-size:13px; padding:26px; } .contacts { display:flex; gap:12px; flex-wrap:wrap; justify-content:center; } .contacts a { border:1px solid var(--line); background:var(--panel); border-radius:12px; padding:10px 20px; } .contacts a:hover { color:var(--green); border-color:var(--green); }
+.tooltip { position:fixed; z-index:20; background:#102530; border:1px solid var(--cyan); color:white; padding:6px 10px; border-radius:8px; font-size:12px; pointer-events:none; display:none; }
+:focus-visible { outline:2px solid var(--cyan); outline-offset:3px; }
+@media(max-width:780px) { .layout { grid-template-columns:1fr; } aside { position:static; display:flex; overflow:auto; gap:15px; white-space:nowrap; padding:12px; } aside .tag { display:none; } main { padding:14px 12px 40px; } .hero { border-radius:22px; } .nav { padding:12px; } .lead { font-size:17px; } .chart { padding:10px; } section { scroll-margin-top:125px; } }
+@media(prefers-reduced-motion:reduce) { * { animation:none!important; scroll-behavior:auto!important; } }
+@media print { header,aside,button { display:none; } body { background:#fff; color:#14232e; } .layout { display:block; } section,.hero,.metric,.chart,.step { background:#fff; color:#14232e; box-shadow:none; border-color:#ddd; } article p,.note,article p.note,.lead,.meta,.metric small,.legend,th { color:#374e5c; } h1 span { color:#177aab; } .chart svg text { fill:#374e5c!important; } .chart svg line { stroke:#b4c0c8!important; } main { max-width:none; padding:0; } }
+  </style>
+  <link href="/favicon.png" rel="icon" type="image/png"/>
+  <meta content="noindex" name="robots"/>
+ </head>
+ <body>
+  <header>
+   <div class="nav">
+    <a class="brand" href="/space/">
+     <img alt="vikundey.crypto" src="/logo.png"/>
+     vikundey.crypto
+    </a>
+    <span class="tag">
+     Macro Research / 01
+    </span>
+    <a class="back" href="/thoughts/access/">
+     ← Vikundey Thoughts
+    </a>
+   </div>
+   <div class="progress" id="progress">
+   </div>
+  </header>
+  <main id="top">
+   <div class="hero">
+    <div class="tag">
+     Економіка · Macro Research
+    </div>
+    <h1>
+     Єврозона на роздоріжжі:
+     <br/>
+     <span>
+      рецесія чи стагфляція?
+     </span>
+    </h1>
+    <p class="lead">
+     Чому позитивне зростання ВВП не гарантує економічної стійкості та як енергетичний шок змінює перспективи європейської економіки.
+    </p>
+    <div class="meta">
+     <span>
+      30 листопада 2026
+     </span>
+     <span>
+      Vikundey Space Research
+     </span>
+    </div>
+   </div>
+   <div class="layout">
+    <aside>
+     <div class="tag">
+      Зміст
+     </div>
+     <a href="#intro">
+      01 / Вступ
+     </a>
+     <a href="#fr">
+      02 / Франція
+     </a>
+     <a href="#de">
+      03 / Німеччина
+     </a>
+     <a href="#it">
+      04 / Італія
+     </a>
+     <a href="#ea">
+      05 / Єврозона
+     </a>
+     <a href="#ecb">
+      06 / Політика ЄЦБ
+     </a>
+     <a href="#scenarios">
+      07 / Сценарії
+     </a>
+     <a href="#monitor">
+      08 / Моніторинг
+     </a>
+     <a href="#end">
+      09 / Висновок
+     </a>
+    </aside>
+    <article>
+     <section id="intro">
+      <div class="tag">
+       01 / Context
+      </div>
+      <h2>
+       Економіка втрачає імпульс?
+      </h2>
+      <p>
+       Протягом 2026 року єврозона зіткнулася з енергетичним ціновим тиском, поступовим ослабленням ринку праці та перспективою подальшого посилення монетарної політики. Водночас ситуація в окремих країнах суттєво відрізняється.
+      </p>
+      <p>
+       Рецесія означає широке й стійке скорочення економічної активності. Два поспіль квартали падіння реального ВВП — поширений критерій технічної рецесії. Стагфляція ж поєднує слабке або відсутнє зростання з високою інфляцією. Ці явища можуть співіснувати.
+      </p>
+      <p>
+       Розглянемо Францію, Німеччину та Італію, а потім агреговані показники саме єврозони, а не всього ЄС.
+      </p>
+     </section>
+     <section id="fr">
+      <div class="tag">
+       02 / France
+      </div>
+      <h2>
+       🇫🇷 Франція: економіка втрачає стійкість
+      </h2>
+      <div class="metrics">
+       <div class="metric">
+        <small>
+         ВВП QoQ · Q3
+        </small>
+        <strong class="neg">
+         −0,2%
+        </strong>
+       </div>
+       <div class="metric">
+        <small>
+         ВВП YoY · Q3
+        </small>
+        <strong class="neg">
+         −0,2%
+        </strong>
+       </div>
+       <div class="metric">
+        <small>
+         Безробіття · Q3
+        </small>
+        <strong>
+         8,2%
+        </strong>
+       </div>
+      </div>
+      <p>
+       У третьому кварталі ВВП скоротився на 0,2% після стагнації у другому. Капітальні інвестиції зменшилися на 0,9%, експорт — на 1,6%. Споживання домогосподарств, навпаки, зросло на 0,3%, частково компенсуючи слабкість інших компонентів.
+      </p>
+      <div class="chart" data-chart="frg">
+      </div>
+      <h3>
+       Бізнес-активність
+      </h3>
+      <p>
+       Manufacturing PMI знизився з 49,5 до 47,9, а Services PMI зріс із 46,2 до 46,6, залишаючись у зоні скорочення. Індекс виробничого випуску впав до 44,5. Слабкий попит, невизначеність та витрати тиснуть на підприємства.
+      </p>
+      <div class="chart" data-chart="frp">
+      </div>
+      <h3>
+       Ринок праці та інфляція
+      </h3>
+      <p>
+       Безробіття знизилося з 8,3% до 8,2% за квартал, проте кількість безробітних на 150 тисяч вища, ніж рік тому. Наймана зайнятість скоротилася на 12,2 тисячі за квартал.
+      </p>
+      <p>
+       Річна інфляція сповільнилася з 3,4% до 2,9% у листопаді, а ціни за місяць знизилися на 0,7%. Частково це пояснюється енергетичними та сезонними чинниками, а не лише попитом.
+      </p>
+      <div class="chart" data-chart="fri">
+      </div>
+      <div class="take">
+       <b>
+        Проміжний висновок.
+       </b>
+       Франція демонструє ознаки економічного спаду. Негативний ВВП у Q4 означатиме виконання критерію технічної рецесії за умови незмінності оцінки Q3.
+      </div>
+     </section>
+     <section id="de">
+      <div class="tag">
+       03 / Germany
+      </div>
+      <h2>
+       🇩🇪 Німеччина: нерівномірне відновлення
+      </h2>
+      <div class="metrics">
+       <div class="metric">
+        <small>
+         ВВП QoQ · Q3
+        </small>
+        <strong>
+         +0,1%
+        </strong>
+       </div>
+       <div class="metric">
+        <small>
+         ВВП YoY · Q3
+        </small>
+        <strong class="pos">
+         +1,1%
+        </strong>
+       </div>
+       <div class="metric">
+        <small>
+         Безробіття · листопад
+        </small>
+        <strong>
+         6,4%
+        </strong>
+       </div>
+      </div>
+      <p>
+       Квартальне зростання сповільнилося з 0,4% у Q1 до 0,1% у Q3. Експорт скоротився на 1%, капітальні інвестиції — на 1,2%, інвестиції в обладнання — на 3,5%. Споживання домогосподарств зросло лише на 0,1%.
+      </p>
+      <div class="chart" data-chart="deg">
+      </div>
+      <h3>
+       Бізнес-активність
+      </h3>
+      <p>
+       Manufacturing PMI досяг 55,0, Services PMI — 54,0. Нові замовлення та випуск зростають, у виробничому секторі відновлюється найм. Водночас у послугах зайнятість продовжує скорочуватися. Заводські замовлення зросли на 4,4% у вересні після падіння на 10,1% у серпні; за квартал приріст становив лише 0,2%.
+      </p>
+      <div class="chart" data-chart="dep">
+      </div>
+      <h3>
+       Ринок праці та ціни
+      </h3>
+      <p>
+       Сезонно скоригована кількість безробітних зросла на 9 тисяч до 3,025 млн у листопаді. Водночас зареєстрованих вакансій стало на 23 тисячі більше за рік. Ринок праці може реагувати на відновлення із затримкою.
+      </p>
+      <p>
+       У жовтні CPI сповільнився до 2,8%, базова інфляція — до 2,1%, проте PPI прискорився до 8,1%. Енергетична складова цін виробників зросла на 18,7% за рік. Це загрожує маржі підприємств або подальшим перенесенням витрат на покупців.
+      </p>
+      <div class="chart" data-chart="dei">
+      </div>
+      <div class="take">
+       <b>
+        Проміжний висновок.
+       </b>
+       Позитивні PMI зменшують безпосередні побоювання щодо рецесії, однак слабкі інвестиції, ринок праці та витрати залишають відновлення вразливим.
+      </div>
+     </section>
+     <section id="it">
+      <div class="tag">
+       04 / Italy
+      </div>
+      <h2>
+       🇮🇹 Італія: стагнація та енергетичний тиск
+      </h2>
+      <div class="metrics">
+       <div class="metric">
+        <small>
+         ВВП QoQ · Q3
+        </small>
+        <strong>
+         0,0%
+        </strong>
+       </div>
+       <div class="metric">
+        <small>
+         ВВП YoY · Q3
+        </small>
+        <strong>
+         +0,8%
+        </strong>
+       </div>
+       <div class="metric">
+        <small>
+         Інфляція · листопад
+        </small>
+        <strong class="neg">
+         5,5%
+        </strong>
+       </div>
+      </div>
+      <p>
+       Економіка перейшла від помірного зростання до стагнації. Річний приріст ВВП сповільнився з 1% до 0,8%.
+      </p>
+      <div class="chart" data-chart="itg">
+      </div>
+      <h3>
+       Бізнес та ринок праці
+      </h3>
+      <p>
+       Manufacturing PMI у жовтні опустився до 49,4. Нові замовлення скорочувалися четвертий місяць поспіль. Промисловий випуск у Q3 знизився на 0,4% порівняно з Q2. Сектор послуг залишається у фазі зростання (PMI 52,0), хоча листопадові показники ділової довіри погіршилися в усіх опитаних секторах.
+      </p>
+      <div class="chart" data-chart="itp">
+      </div>
+      <p>
+       Безробіття зросло з 5,5% у січні до 6,3% у вересні. За третій квартал зайнятість скоротилася на 13 тисяч, хоча за рік вона зросла на 198 тисяч.
+      </p>
+      <div class="chart" data-chart="itu">
+      </div>
+      <h3>
+       Чому інфляція настільки висока?
+      </h3>
+      <p>
+       Загальна інфляція становить 5,5%, базова — 1,8%. Регульовані енергетичні ціни зросли на 62,7%, нерегульовані — на 30,4% у річному вимірі. Такий розрив вказує на вагому роль енергетичного шоку, а не перегріву внутрішнього попиту.
+      </p>
+      <div class="chart" data-chart="iti">
+      </div>
+      <div class="take">
+       <b>
+        Проміжний висновок.
+       </b>
+       Італія має найбільш виражене поєднання стагнації та високої інфляції серед трьох розглянутих країн.
+      </div>
+     </section>
+     <section id="ea">
+      <div class="tag">
+       05 / Euro Area
+      </div>
+      <h2>
+       🇪🇺 Єврозона: зростання без значного запасу міцності
+      </h2>
+      <div class="metrics">
+       <div class="metric">
+        <small>
+         ВВП QoQ · Q3
+        </small>
+        <strong>
+         +0,4%
+        </strong>
+       </div>
+       <div class="metric">
+        <small>
+         ВВП YoY · Q3
+        </small>
+        <strong class="pos">
+         +1,3%
+        </strong>
+       </div>
+       <div class="metric">
+        <small>
+         Зайнятість QoQ · Q3
+        </small>
+        <strong>
+         0,0%
+        </strong>
+       </div>
+      </div>
+      <p>
+       ВВП єврозони зріс на 0,4% після 0,6% у Q2. Іспанія та Нідерланди зросли на 0,6%, Ірландія — на 5,5%. Останній показник може бути волатильним через діяльність транснаціональних компаній. Слабкість великих економік не означає автоматичного спаду всього регіону.
+      </p>
+      <div class="chart" data-chart="gdp">
+      </div>
+      <div class="tablewrap">
+       <table>
+        <thead>
+         <tr>
+          <th>
+           Показник
+          </th>
+          <th>
+           FR
+          </th>
+          <th>
+           DE
+          </th>
+          <th>
+           IT
+          </th>
+          <th>
+           EA
+          </th>
+         </tr>
+        </thead>
+        <tbody>
+         <tr>
+          <td>
+           ВВП QoQ
+          </td>
+          <td>
+           −0,2%
+          </td>
+          <td>
+           0,1%
+          </td>
+          <td>
+           0%
+          </td>
+          <td>
+           0,4%
+          </td>
+         </tr>
+         <tr>
+          <td>
+           ВВП YoY
+          </td>
+          <td>
+           −0,2%
+          </td>
+          <td>
+           1,1%
+          </td>
+          <td>
+           0,8%
+          </td>
+          <td>
+           1,3%
+          </td>
+         </tr>
+         <tr>
+          <td>
+           Manufacturing PMI
+          </td>
+          <td>
+           47,9
+          </td>
+          <td>
+           55,0
+          </td>
+          <td>
+           49,4
+          </td>
+          <td>
+           52,9
+          </td>
+         </tr>
+         <tr>
+          <td>
+           Services PMI
+          </td>
+          <td>
+           46,6
+          </td>
+          <td>
+           54,0
+          </td>
+          <td>
+           52,0
+          </td>
+          <td>
+           51,2
+          </td>
+         </tr>
+        </tbody>
+       </table>
+      </div>
+      <p class="note">
+       ВВП — Q3 2026; PMI Італії — жовтень, решта — листопад. Для ВВП окремих країн використано національні оцінки з наданих матеріалів, які відрізняються від попереднього зведення Eurostat.
+      </p>
+      <h3>
+       Бізнес-активність та виробництво
+      </h3>
+      <p>
+       Manufacturing PMI єврозони зріс до 52,9, Services PMI сповільнився до 51,2. Обидва залишаються вище 50. Водночас фактичний промисловий випуск у вересні був на 1,5% нижчим за торішній. Різні періоди та методології пояснюють, чому PMI та виробництво можуть давати різні сигнали.
+      </p>
+      <div class="chart" data-chart="pmi">
+      </div>
+      <h3>
+       Ринок праці
+      </h3>
+      <p>
+       Зайнятість у Q3 практично не змінилася. Якщо оцінка підтвердиться, це завершить 21 квартал безперервного зростання зайнятості. Річний приріст сповільнився до 0,4%, а безробіття у вересні становило 6,5% проти історичного мінімуму 6,2%.
+      </p>
+      <div class="chart" data-chart="emp">
+      </div>
+      <h3>
+       Інфляційний тиск
+      </h3>
+      <div class="metrics">
+       <div class="metric">
+        <small>
+         HICP · жовтень
+        </small>
+        <strong class="neg">
+         4,0%
+        </strong>
+       </div>
+       <div class="metric">
+        <small>
+         Core · жовтень
+        </small>
+        <strong>
+         2,6%
+        </strong>
+       </div>
+       <div class="metric">
+        <small>
+         PPI YoY · вересень
+        </small>
+        <strong class="neg">
+         11,1%
+        </strong>
+       </div>
+       <div class="metric">
+        <small>
+         Енергія · жовтень
+        </small>
+        <strong class="neg">
+         21,0%
+        </strong>
+       </div>
+      </div>
+      <div class="chart" data-chart="eai">
+      </div>
+      <p>
+       Інфляція суттєво перевищує середньострокову ціль ЄЦБ у 2%. Зростання цін на енергоресурси створює тиск на виробничі витрати, реальні доходи та можливості бізнесу інвестувати. PPI може сигналізувати про майбутній ціновий тиск, але перенесення витрат не є автоматичним.
+      </p>
+     </section>
+     <section id="ecb">
+      <div class="tag">
+       06 / Monetary Policy
+      </div>
+      <h2>
+       ЄЦБ: між інфляцією та слабким зростанням
+      </h2>
+      <p>
+       Згідно з наданим оглядом, представники ЄЦБ схилялися до чергового підвищення ставки на 25 базисних пунктів 17 грудня. Це очікування, а не ухвалене рішення.
+      </p>
+      <p>
+       Підвищення ставок не усуває дефіциту енергоресурсів. Проте воно може стримувати вторинні інфляційні ефекти та інфляційні очікування. Зворотний бік — дорожче кредитування та слабші інвестиції й споживання.
+      </p>
+      <div class="flow">
+       <div class="step">
+        Енергетичний шок
+       </div>
+       <div class="arrow">
+        ↓
+       </div>
+       <div class="step">
+        Зростання витрат виробників та цін
+       </div>
+       <div class="arrow">
+        ↓
+       </div>
+       <div class="step">
+        Посилення інфляційного тиску
+       </div>
+       <div class="arrow">
+        ↓
+       </div>
+       <div class="step">
+        Можливе підвищення ставок ЄЦБ
+       </div>
+       <div class="arrow">
+        ↓
+       </div>
+       <div class="step">
+        Ослаблення кредитування, інвестицій та попиту
+       </div>
+       <div class="arrow">
+        ↓
+       </div>
+       <div class="step risk">
+        Підвищення ризику стагфляції та рецесії
+       </div>
+      </div>
+      <p class="note">
+       Умовний механізм, а не неминуча послідовність подій.
+      </p>
+     </section>
+     <section id="scenarios">
+      <div class="tag">
+       07 / Outlook
+      </div>
+      <h2>
+       Три сценарії подальшого розвитку
+      </h2>
+      <div class="scenario">
+       <h3 class="pos">
+        01. Стабілізація
+       </h3>
+       <p>
+        Енергетичні ціни знижуються, інфляційний тиск слабшає, бізнес-активність зберігає позитивну динаміку, а ЄЦБ отримує більше простору для підтримки економіки.
+       </p>
+      </div>
+      <div class="scenario">
+       <h3 class="warning">
+        02. Стагфляційне середовище
+       </h3>
+       <p>
+        Енергія залишається дорогою, інфляція високою, ВВП наближається до нульового зростання, а зайнятість слабшає. Простір для пом'якшення політики обмежений.
+       </p>
+      </div>
+      <div class="scenario">
+       <h3 class="neg">
+        03. Рецесія
+       </h3>
+       <p>
+        Тривалий шок та жорсткі фінансові умови призводять до широкого скорочення попиту, інвестицій, випуску та зайнятості. PMI переходять нижче 50, а ВВП падає.
+       </p>
+      </div>
+      <p class="note">
+       Сценарії не є взаємовиключними; статистичні ймовірності не розраховувалися.
+      </p>
+     </section>
+     <section id="monitor">
+      <div class="tag">
+       08 / Checklist
+      </div>
+      <h2>
+       Що відстежувати далі?
+      </h2>
+      <p>
+       Відмічай перевірені показники. Це інструмент моніторингу, а не шкала ймовірності рецесії.
+      </p>
+      <div id="checks">
+      </div>
+      <p class="note" id="count">
+      </p>
+      <button id="reset">
+       Очистити чек-лист
+      </button>
+     </section>
+     <section id="end">
+      <div class="tag">
+       09 / Conclusion
+      </div>
+      <h2>
+       Рецесія ще не настала. Ризики вже формуються.
+      </h2>
+      <p>
+       За наданими даними Франція демонструє економічний спад, Німеччина — нерівномірне відновлення, Італія — стагнацію на тлі високої інфляції. Єврозона загалом продовжує зростати, тому говорити про підтверджену рецесію передчасно.
+      </p>
+      <p>
+       Основна загроза — поєднання слабшого зростання, енергетичного цінового тиску та необхідності стримувати інфляцію. Якщо ці фактори збережуться, ризик стагфляційного середовища з можливим переходом у рецесію зростатиме.
+      </p>
+      <div class="take">
+       <b>
+        Vikundey Macro Outlook:
+       </b>
+       ризик рецесії та стагфляції оцінюємо як підвищений якісно, без числової ймовірності. Подальша траєкторія залежить від енергетичних ринків, попиту та політики ЄЦБ.
+      </div>
+      <h3>
+       Джерела та методологія
+      </h3>
+      <p class="note">
+       Eurostat, ECB, S&amp;P Global, INSEE, Destatis, ISTAT, DARES, Bundesagentur für Arbeit — за наданими скриншотами Trading Economics. Період: січень–листопад 2026. Частина оцінок попередня; незалежна перевірка першоджерел не проводилася. Національні CPI та HICP єврозони мають різну методологію. Матеріал має інформаційно-аналітичний характер.
+      </p>
+     </section>
+    </article>
+   </div>
+   <footer>
+    <b>
+     Vikundey Space
+    </b>
+    · Understanding the economy. Understanding the markets.
+    <p class="contacts">
+     <a href="https://www.instagram.com/vikundey_skr07/">
+      Instagram
+     </a>
+     <a href="https://t.me/vikundeycrypto">
+      Telegram
+     </a>
+     <a href="https://t.me/vikundeymanager">
+      Support
+     </a>
+    </p>
+   </footer>
+  </main>
+  <div class="tooltip" id="tip">
+  </div>
+  <script>
+   const months=['Січ','Лют','Бер','Кві','Тра','Чер','Лип','Сер','Вер','Жов','Лис'];const q=['Q1 2026','Q2 2026','Q3 2026'];const blue='#2ec7f1',green='#8bea6f',red='#ff8995',purple='#b4a0ff';const S=(name,values,color)=>({name,values,color});const charts={
+frg:['Реальний ВВП · QoQ, %',q,[S('Франція',[-.2,0,-.2],blue)],'bar',null,'INSEE'],deg:['Реальний ВВП · QoQ, %',q,[S('Німеччина',[.4,.3,.1],blue)],'bar',null,'Destatis'],itg:['Реальний ВВП · QoQ, %',q,[S('Італія',[.3,.2,0],blue)],'bar',null,'ISTAT'],
+frp:['Бізнес-активність · PMI',['Жовтень','Листопад'],[S('Manufacturing',[49.5,47.9],blue),S('Services',[46.2,46.6],green),S('Output',[48.5,44.5],purple)],'bar',50,'S&P Global · листопадові оцінки попередні'],dep:['Бізнес-активність · PMI',['Жовтень','Листопад'],[S('Manufacturing',[54.2,55],blue),S('Services',[52.5,54],green)],'bar',50,'S&P Global · листопадові оцінки попередні'],itp:['Бізнес-активність · PMI',['Вересень','Жовтень'],[S('Manufacturing',[50.4,49.4],blue),S('Services',[51.7,52],green)],'bar',50,'S&P Global'],
+fri:['Інфляція YoY, %',months,[S('Франція',[.3,.9,1.7,2.2,2.4,1.8,2.1,2.4,3.1,3.4,2.9],blue)],'line',null,'INSEE'],dei:['Ціновий тиск · YoY, %',['CPI','Core CPI','PPI'],[S('Вересень',[3.3,2.4,6.7],blue),S('Жовтень',[2.8,2.1,8.1],green)],'bar',null,'Destatis'],itu:['Безробіття, %',months.slice(0,9),[S('Італія',[5.5,5.6,5.6,5.7,5.6,6.1,6.1,6.2,6.3],blue)],'line',null,'ISTAT'],iti:['Інфляція YoY, %',months,[S('Італія',[1,1.5,1.7,2.7,3.2,3,2.9,3.3,4.2,5.5,5.5],blue)],'line',null,'ISTAT'],
+gdp:['Порівняння ВВП · QoQ, %',q,[S('Франція',[-.2,0,-.2],red),S('Німеччина',[.4,.3,.1],green),S('Італія',[.3,.2,0],purple),S('Єврозона',[0,.6,.4],blue)],'line',null,'Національні оцінки та Eurostat'],pmi:['Порівняння PMI',['Франція','Німеччина','Італія','Єврозона'],[S('Manufacturing',[47.9,55,49.4,52.9],blue),S('Services',[46.6,54,52,51.2],green)],'bar',50,'S&P Global · Італія: жовтень; інші: листопад'],emp:['Зміна зайнятості · QoQ, %',q,[S('Єврозона',[.1,.1,0],blue)],'bar',null,'Eurostat · Q3 попередня оцінка'],eai:['Інфляція єврозони · HICP YoY, %',months.slice(0,10),[S('Єврозона',[1.7,1.9,2.6,3,3.2,2.8,2.9,3.2,3.8,4],blue)],'line',2,'Eurostat · пунктир: середньострокова ціль ЄЦБ']};
+const NS='http://www.w3.org/2000/svg';function el(n,a={},txt){const x=document.createElementNS(NS,n);for(const [k,v] of Object.entries(a))x.setAttribute(k,v);if(txt!=null)x.textContent=txt;return x}const fmt=v=>String(Math.round(v*100)/100).replace('.',',');const tip=document.getElementById('tip');function hover(n,label){n.setAttribute('tabindex','0');n.setAttribute('aria-label',label);n.addEventListener('pointermove',e=>{tip.textContent=label;tip.style.display='block';tip.style.left=Math.min(e.clientX+12,innerWidth-180)+'px';tip.style.top=e.clientY-40+'px'});n.addEventListener('pointerleave',()=>tip.style.display='none');n.addEventListener('focus',()=>{tip.textContent=label;tip.style.display='block';const r=n.getBoundingClientRect();tip.style.left=r.left+'px';tip.style.top=r.top-35+'px'});n.addEventListener('blur',()=>tip.style.display='none')}
+for(const holder of document.querySelectorAll('[data-chart]')){const [title,labels,series,type,ref,source]=charts[holder.dataset.chart];const h=document.createElement('h3');h.textContent=title;holder.append(h);const svg=el('svg',{viewBox:'0 0 660 280',role:'img','aria-label':title});holder.append(svg);const vals=series.flatMap(s=>s.values);if(ref!==null)vals.push(ref);let lo=type==='bar'?Math.min(0,...vals):Math.min(...vals),hi=Math.max(...vals);if(lo===hi)hi=lo+1;const span=hi-lo;if(type==='line'){lo=Math.min(0,lo-span*.1);hi+=span*.15}else{hi+=span*.12;if(lo<0)lo-=span*.12}const L=48,R=20,T=18,B=43,W=660-L-R,H=280-T-B;const y=v=>T+(hi-v)/(hi-lo)*H;const x=i=>L+W*(i+.5)/labels.length;for(let i=0;i<=4;i++){let v=lo+(hi-lo)*i/4;svg.append(el('line',{x1:L,x2:L+W,y1:y(v),y2:y(v),stroke:'#29434e'}),el('text',{x:L-8,y:y(v)+4,'text-anchor':'end',fill:'#aebfc8','font-size':11},fmt(v)))}if(lo<=0&&hi>=0)svg.append(el('line',{x1:L,x2:L+W,y1:y(0),y2:y(0),stroke:'#748b97'}));if(ref!==null)svg.append(el('line',{x1:L,x2:L+W,y1:y(ref),y2:y(ref),stroke:'#91a5af','stroke-dasharray':'5 4','stroke-width':1.5}),el('text',{x:L+W-3,y:y(ref)-5,'text-anchor':'end',fill:'#91a5af','font-size':11},fmt(ref)));labels.forEach((l,i)=>svg.append(el('text',{x:x(i),y:263,'text-anchor':'middle',fill:'#aebfc8','font-size':labels.length>8?10:12},l)));series.forEach((s,j)=>{if(type==='line')svg.append(el('polyline',{points:s.values.map((v,i)=>`${x(i)},${y(v)}`).join(' '),fill:'none',stroke:s.color,'stroke-width':3,'stroke-linejoin':'round'}));s.values.forEach((v,i)=>{let n;if(type==='line'){n=el('circle',{cx:x(i),cy:y(v),r:4.5,fill:s.color,stroke:'#081722','stroke-width':1.5})}else{const width=Math.min(64,W/labels.length*.72/series.length),xx=x(i)+(j-(series.length-1)/2)*width; n=el('rect',{x:xx-width*.44,y:Math.min(y(0),y(v)),width:width*.88,height:Math.max(2,Math.abs(y(v)-y(0))),rx:3,fill:v<0?red:s.color})}svg.append(n);hover(n,`${s.name} · ${labels[i]}: ${fmt(v)}`);if(labels.length<=4&&type==='bar'){let width=Math.min(64,W/labels.length*.72/series.length),xx=x(i)+(j-(series.length-1)/2)*width;svg.append(el('text',{x:xx,y:y(v)+(v<0?15:-6),'text-anchor':'middle',fill:'#dce6eb','font-size':11},fmt(v)))}})});const leg=document.createElement('div');leg.className='legend';series.forEach(s=>{const span=document.createElement('span');const dot=document.createElement('i');dot.className='dot';dot.style.background=s.color;span.append(dot,document.createTextNode(s.name));leg.append(span)});holder.append(leg);const note=document.createElement('p');note.className='note';note.textContent='Джерело: '+source+' · за наданими матеріалами.';holder.append(note)}
+const checks=['GDP QoQ — перехід до негативних значень','Manufacturing & Services PMI — стійке падіння нижче 50','PMI New Orders — погіршення попиту','Employment & Unemployment — слабкість ринку праці','CPI, Core CPI & PPI — поширення цінового тиску','Energy Prices — нафта та природний газ','ECB Interest Rate — зміни монетарної політики','Bank Lending Survey — умови кредитування','Retail Sales — реальне споживання','Consumer & Business Confidence — очікування'];const checkBox=document.getElementById('checks');checks.forEach(t=>{let l=document.createElement('label');l.className='check';let i=document.createElement('input');i.type='checkbox';l.append(i,document.createTextNode(t));checkBox.append(l);i.addEventListener('change',update)});function update(){document.getElementById('count').textContent=`Перевірено: ${checkBox.querySelectorAll('input:checked').length} / ${checks.length}`}update();document.getElementById('reset').onclick=()=>{checkBox.querySelectorAll('input').forEach(i=>i.checked=false);update()};window.addEventListener('scroll',()=>{document.getElementById('progress').style.width=(100*scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight))+'%';let active='intro';document.querySelectorAll('article section').forEach(s=>{if(s.getBoundingClientRect().top<160)active=s.id});document.querySelectorAll('aside a').forEach(a=>a.classList.toggle('active',a.hash==='#'+active))},{passive:true});
+  </script>
+ </body>
+</html>
