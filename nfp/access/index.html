@@ -1,2212 +1,5312 @@
 <!DOCTYPE html>
 <html lang="uk">
+
 <head>
   <link rel="icon" type="image/png" href="/favicon.png">
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#081018">
 
-  <title>NFP USD | vikundey.crypto</title>
+<meta charset="UTF-8">
 
-  <style>
-    :root{
-      --bg:#081018;
-      --bg2:#0d1721;
+<meta
+  name="viewport"
+  content="width=device-width, initial-scale=1.0"
+>
 
-      --card:rgba(255,255,255,.055);
-      --card2:rgba(255,255,255,.085);
+<title>Vikundey Space | vikundey.crypto</title>
 
-      --text:#f4f8fb;
-      --muted:#9fb0bd;
+<meta
+  name="description"
+  content="Vikundey Space — premium macro research hub by vikundey.crypto."
+>
 
-      --line:rgba(255,255,255,.10);
 
-      --cyan:#2ec7f1;
-      --green:#8bea6f;
+<style>
 
-      --radius:28px;
-      --shadow:0 24px 70px rgba(0,0,0,.28);
-    }
+:root{
 
-    *{
-      box-sizing:border-box;
-    }
+  --bg:#041019;
+  --bg2:#061722;
 
-    html{
-      scroll-behavior:smooth;
-    }
+  --panel:#081d29;
+  --panel2:#0b2430;
 
-    body{
-      margin:0;
+  --cyan:#2ec7f1;
+  --green:#8bea6f;
 
-      color:var(--text);
+  --red:#ff8f88;
+  --amber:#f2d77b;
 
-      font-family:
-        Inter,
-        ui-sans-serif,
-        system-ui,
-        -apple-system,
-        BlinkMacSystemFont,
-        "Segoe UI",
-        sans-serif;
+  --text:#f7fafc;
 
-      background:
-        radial-gradient(
-          circle at 18% 4%,
-          rgba(46,199,241,.13),
-          transparent 24%
-        ),
-        radial-gradient(
-          circle at 86% 16%,
-          rgba(139,234,111,.12),
-          transparent 25%
-        ),
-        linear-gradient(
-          180deg,
-          #071018 0%,
-          #0a121b 45%,
-          #081018 100%
-        );
+  --muted:#9fb2bd;
+  --muted2:#6f8793;
 
-      overflow-x:hidden;
-    }
+  --line:
+    rgba(190,225,240,.14);
 
-    body::before{
-      content:"";
+  --line2:
+    rgba(255,255,255,.09);
 
-      position:fixed;
-      inset:0;
+  --shadow:
+    0 30px 90px
+    rgba(0,0,0,.34);
 
-      pointer-events:none;
-      z-index:-1;
+}
 
-      background-image:
-        linear-gradient(
-          rgba(255,255,255,.015) 1px,
-          transparent 1px
-        ),
-        linear-gradient(
-          90deg,
-          rgba(255,255,255,.015) 1px,
-          transparent 1px
-        );
 
-      background-size:46px 46px;
+*{
+  box-sizing:border-box;
+}
 
-      mask-image:
-        linear-gradient(
-          to bottom,
-          black,
-          transparent 88%
-        );
-    }
 
-    a{
-      color:inherit;
-      text-decoration:none;
-    }
+html{
+  scroll-behavior:smooth;
+}
 
-    .wrap{
-      width:min(
-        1180px,
-        calc(100% - 36px)
+
+html,
+body{
+  margin:0;
+  min-height:100%;
+}
+
+
+body{
+
+  font-family:
+    Inter,
+    ui-sans-serif,
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+
+  color:
+    var(--text);
+
+  background:
+
+    radial-gradient(
+      circle at 8% 4%,
+      rgba(46,199,241,.14),
+      transparent 27%
+    ),
+
+    radial-gradient(
+      circle at 92% 8%,
+      rgba(139,234,111,.08),
+      transparent 26%
+    ),
+
+    linear-gradient(
+      180deg,
+      #041019,
+      #061722 55%,
+      #041019
+    );
+
+  overflow-x:hidden;
+
+}
+
+
+body::before{
+
+  content:"";
+
+  position:fixed;
+
+  inset:0;
+
+  pointer-events:none;
+
+  background-image:
+
+    linear-gradient(
+      rgba(255,255,255,.018) 1px,
+      transparent 1px
+    ),
+
+    linear-gradient(
+      90deg,
+      rgba(255,255,255,.018) 1px,
+      transparent 1px
+    );
+
+  background-size:
+    38px 38px;
+
+}
+
+
+a{
+  color:inherit;
+  text-decoration:none;
+}
+
+
+.page{
+
+  width:
+    min(
+      1240px,
+      calc(100% - 28px)
+    );
+
+  margin:auto;
+
+  padding:
+    18px 0 64px;
+
+  position:relative;
+
+  z-index:1;
+
+}
+
+
+/* =========================================
+   NAV
+========================================= */
+
+.topbar{
+
+  position:sticky;
+
+  top:12px;
+
+  z-index:50;
+
+  display:flex;
+
+  align-items:center;
+
+  justify-content:space-between;
+
+  gap:20px;
+
+  padding:
+    12px 18px;
+
+  border:
+    1px solid var(--line);
+
+  border-radius:
+    24px;
+
+  background:
+    rgba(3,16,25,.90);
+
+  backdrop-filter:
+    blur(18px);
+
+  box-shadow:
+    var(--shadow);
+
+}
+
+
+.brand{
+
+  display:flex;
+
+  align-items:center;
+
+  gap:12px;
+
+}
+
+
+.brand img{
+
+  width:42px;
+
+  height:42px;
+
+  object-fit:contain;
+
+}
+
+
+.brand-name{
+
+  color:white;
+
+  font-size:18px;
+
+  font-weight:950;
+
+}
+
+
+.nav{
+
+  display:flex;
+
+  align-items:center;
+
+  gap:7px;
+
+}
+
+
+.nav a{
+
+  padding:
+    9px 13px;
+
+  border-radius:
+    13px;
+
+  color:white;
+
+  font-size:13px;
+
+  font-weight:850;
+
+  transition:.2s ease;
+
+}
+
+
+.nav a:hover{
+
+  background:
+    rgba(255,255,255,.06);
+
+}
+
+
+.nav .active{
+
+  color:#041019;
+
+  background:
+
+    linear-gradient(
+      135deg,
+      var(--cyan),
+      var(--green)
+    );
+
+}
+
+
+.profile-link{
+
+  width:42px;
+
+  height:42px;
+
+  display:grid !important;
+
+  place-items:center;
+
+  padding:0 !important;
+
+  border:
+    1px solid
+    rgba(46,199,241,.16);
+
+  background:
+    rgba(46,199,241,.06);
+
+}
+
+
+/* =========================================
+   LOADING
+========================================= */
+
+.loading{
+
+  margin-top:28px;
+
+  padding:28px;
+
+  text-align:center;
+
+  color:var(--muted);
+
+  border:
+    1px solid var(--line);
+
+  border-radius:
+    24px;
+
+  background:
+    rgba(255,255,255,.02);
+
+}
+
+
+.error{
+
+  display:none;
+
+  margin-top:28px;
+
+  padding:24px;
+
+  border:
+    1px solid
+    rgba(255,143,136,.22);
+
+  border-radius:
+    20px;
+
+  color:#ffc1bd;
+
+  background:
+    rgba(255,143,136,.06);
+
+}
+
+
+#spaceContent{
+  display:none;
+}
+
+
+/* =========================================
+   HERO
+========================================= */
+
+.hero{
+
+  margin-top:
+    26px;
+
+  position:relative;
+
+  overflow:hidden;
+
+  display:grid;
+
+  grid-template-columns:
+    1.06fr .94fr;
+
+  min-height:
+    570px;
+
+  border:
+    1px solid var(--line);
+
+  border-radius:
+    34px;
+
+  background:
+
+    radial-gradient(
+      circle at 82% 12%,
+      rgba(46,199,241,.08),
+      transparent 30%
+    ),
+
+    radial-gradient(
+      circle at 92% 76%,
+      rgba(139,234,111,.06),
+      transparent 25%
+    ),
+
+    linear-gradient(
+      135deg,
+      rgba(8,29,42,.99),
+      rgba(4,20,30,.99)
+    );
+
+  box-shadow:
+    var(--shadow);
+
+}
+
+
+.hero-copy-wrap{
+
+  position:relative;
+
+  z-index:5;
+
+  padding:
+    54px 48px;
+
+  display:flex;
+
+  flex-direction:column;
+
+  justify-content:center;
+
+}
+
+
+.eyebrow{
+
+  display:flex;
+
+  align-items:center;
+
+  gap:11px;
+
+  color:
+    var(--cyan);
+
+  font-size:
+    13px;
+
+  font-weight:
+    950;
+
+  letter-spacing:
+    .21em;
+
+  text-transform:
+    uppercase;
+
+}
+
+
+.status-dot{
+
+  width:9px;
+
+  height:9px;
+
+  flex:0 0 9px;
+
+  border-radius:
+    50%;
+
+  background:
+    var(--green);
+
+  box-shadow:
+    0 0 18px
+    rgba(139,234,111,.85);
+
+}
+
+
+.hero-title{
+
+  margin:
+    24px 0 20px;
+
+  font-size:
+    clamp(
+      60px,
+      7vw,
+      94px
+    );
+
+  line-height:
+    .92;
+
+  letter-spacing:
+    -.035em;
+
+  font-weight:
+    950;
+
+}
+
+
+.hero-title .main-word{
+
+  display:block;
+
+  letter-spacing:
+    -.025em;
+
+}
+
+
+.hero-title .accent{
+
+  display:block;
+
+  width:max-content;
+
+  padding-bottom:
+    .13em;
+
+  margin-bottom:
+    -.10em;
+
+  letter-spacing:
+    -.01em;
+
+  background:
+
+    linear-gradient(
+      90deg,
+      var(--cyan),
+      #48d7c7,
+      var(--green)
+    );
+
+  -webkit-background-clip:text;
+
+  background-clip:text;
+
+  color:transparent;
+
+}
+
+
+.hero-copy{
+
+  max-width:
+    650px;
+
+  margin:0;
+
+  color:
+    #b5c5ce;
+
+  font-size:
+    16px;
+
+  line-height:
+    1.7;
+
+}
+
+
+.member-row{
+
+  display:flex;
+
+  flex-wrap:wrap;
+
+  align-items:center;
+
+  gap:9px;
+
+  margin-top:
+    27px;
+
+}
+
+
+.member-pill{
+
+  padding:
+    9px 12px;
+
+  border-radius:
+    999px;
+
+  border:
+    1px solid
+    rgba(46,199,241,.18);
+
+  background:
+    rgba(46,199,241,.07);
+
+  color:
+    var(--cyan);
+
+  font-size:
+    10px;
+
+  font-weight:
+    950;
+
+  letter-spacing:
+    .05em;
+
+}
+
+
+.member-pill.green{
+
+  color:
+    var(--green);
+
+  border-color:
+    rgba(139,234,111,.18);
+
+  background:
+    rgba(139,234,111,.07);
+
+}
+
+
+.email{
+
+  max-width:
+    330px;
+
+  overflow:hidden;
+
+  white-space:nowrap;
+
+  text-overflow:ellipsis;
+
+  color:
+    var(--muted);
+
+  font-size:
+    11px;
+
+}
+
+
+/* =========================================
+   HERO VISUAL
+========================================= */
+
+.hero-visual{
+
+  min-height:
+    570px;
+
+  position:relative;
+
+  overflow:hidden;
+
+}
+
+
+.globe{
+
+  width:
+    470px;
+
+  height:
+    470px;
+
+  position:absolute;
+
+  right:
+    -80px;
+
+  bottom:
+    -95px;
+
+  border-radius:
+    50%;
+
+  border:
+    1px solid
+    rgba(46,199,241,.25);
+
+  background:
+
+    radial-gradient(
+      circle at 30% 25%,
+      rgba(46,199,241,.10),
+      transparent 32%
+    ),
+
+    radial-gradient(
+      circle at 75% 55%,
+      rgba(139,234,111,.06),
+      transparent 35%
+    );
+
+  animation:
+    globePulse 5s ease-in-out infinite;
+
+}
+
+
+.globe::before{
+
+  content:"";
+
+  position:absolute;
+
+  left:50%;
+
+  top:0;
+
+  width:38%;
+
+  height:100%;
+
+  transform:
+    translateX(-50%);
+
+  border:
+    1px solid
+    rgba(46,199,241,.15);
+
+  border-radius:
+    50%;
+
+}
+
+
+.globe::after{
+
+  content:"";
+
+  position:absolute;
+
+  left:4%;
+
+  top:42%;
+
+  width:92%;
+
+  height:24%;
+
+  border:
+    1px solid
+    rgba(139,234,111,.16);
+
+  border-radius:
+    50%;
+
+}
+
+
+@keyframes globePulse{
+
+  0%,
+  100%{
+    filter:
+      drop-shadow(
+        0 0 0
+        rgba(46,199,241,0)
       );
+  }
 
-      margin:auto;
-    }
+  50%{
+    filter:
+      drop-shadow(
+        0 0 28px
+        rgba(46,199,241,.11)
+      );
+  }
 
+}
 
-    /* NAV */
 
-    .site-nav{
-      position:sticky;
+.orbit{
 
-      top:12px;
+  position:absolute;
 
-      z-index:100;
+  border-radius:
+    50%;
 
-      width:
-        min(
-          1240px,
-          calc(100% - 28px)
-        );
+  border:
+    2px solid
+    rgba(46,199,241,.38);
 
-      margin:
-        18px auto 0;
+}
 
-      display:flex;
 
-      align-items:center;
+.orbit.one{
 
-      justify-content:
-        space-between;
+  width:
+    510px;
 
-      gap:20px;
+  height:
+    145px;
 
-      padding:
-        12px 18px;
+  right:
+    -100px;
 
-      border:
-        1px solid
-        rgba(190,225,240,.15);
+  bottom:
+    78px;
 
-      border-radius:
-        25px;
+  transform:
+    rotate(-14deg);
 
-      background:
-        rgba(3,16,25,.90);
+  animation:
+    orbitOne 7s ease-in-out infinite;
 
-      backdrop-filter:
-        blur(18px);
+}
 
-      box-shadow:
-        0 30px 90px
-        rgba(0,0,0,.34);
 
-      animation:
-        navDrop .55s ease both;
-    }
+.orbit.two{
 
-    .site-brand{
-      display:flex;
+  width:
+    480px;
 
-      align-items:center;
+  height:
+    160px;
 
-      gap:10px;
+  right:
+    -75px;
 
-      font-weight:900;
-    }
+  bottom:
+    100px;
 
-    .site-brand-logo{
-      width:40px;
-      height:40px;
+  transform:
+    rotate(17deg);
 
-      object-fit:contain;
-    }
+  border-color:
+    rgba(139,234,111,.30);
 
-    .site-links{
-      display:flex;
+  animation:
+    orbitTwo 8s ease-in-out infinite;
 
-      align-items:center;
+}
 
-      gap:7px;
-    }
 
-    .site-links a{
-      padding:
-        9px 13px;
+@keyframes orbitOne{
 
-      border-radius:
-        13px;
+  0%,
+  100%{
+    transform:
+      rotate(-14deg)
+      translateX(0);
+  }
 
-      color:#fff;
+  50%{
+    transform:
+      rotate(-11deg)
+      translateX(-8px);
+  }
 
-      font-size:13px;
+}
 
-      font-weight:850;
 
-      transition:
-        transform .18s ease,
-        background .2s ease,
-        box-shadow .2s ease;
-    }
+@keyframes orbitTwo{
 
-    .site-links a:hover{
-      background:
-        rgba(255,255,255,.06);
+  0%,
+  100%{
+    transform:
+      rotate(17deg)
+      translateX(0);
+  }
 
-      color:#fff;
+  50%{
+    transform:
+      rotate(14deg)
+      translateX(8px);
+  }
 
-      transform:
-        translateY(-1px);
-    }
+}
 
-    .site-links .active{
-      color:#041019;
 
-      background:
-        linear-gradient(
-          135deg,
-          var(--cyan),
-          var(--green)
-        );
+.market-bars{
 
-      font-weight:900;
+  position:absolute;
 
-      box-shadow:
-        0 10px 25px
-        rgba(46,199,241,.18);
-    }
+  top:
+    68px;
 
+  right:
+    44px;
 
-    /* HERO */
+  display:flex;
 
-    .hero{
-      padding:76px 0 64px;
-    }
+  align-items:flex-end;
 
-    .hero-grid{
-      display:grid;
+  gap:9px;
 
-      grid-template-columns:
-        1.15fr .85fr;
+  height:
+    120px;
 
-      gap:20px;
-    }
+}
 
-    .hero-main,
-    .hero-side{
-      border:1px solid var(--line);
 
-      border-radius:30px;
+.market-bars span{
 
-      background:
-        linear-gradient(
-          180deg,
-          rgba(255,255,255,.065),
-          rgba(255,255,255,.025)
-        );
+  width:15px;
 
-      box-shadow:var(--shadow);
-    }
+  border-radius:
+    5px 5px 0 0;
 
-    .hero-main{
-      padding:40px;
-    }
+  transform-origin:
+    bottom;
 
-    .hero-side{
-      position:relative;
+  background:
 
-      overflow:hidden;
+    linear-gradient(
+      180deg,
+      rgba(139,234,111,.65),
+      rgba(46,199,241,.15)
+    );
 
-      padding:28px;
+  animation:
+    barPulse 2.8s
+    ease-in-out infinite;
 
-      display:flex;
-      flex-direction:column;
-      justify-content:space-between;
-    }
+}
 
-    .hero-side::after{
-      content:"";
 
-      position:absolute;
+.market-bars span:nth-child(1){
+  height:38px;
+  animation-delay:.1s;
+}
 
-      width:250px;
-      height:250px;
 
-      right:-80px;
-      top:-80px;
+.market-bars span:nth-child(2){
+  height:64px;
+  animation-delay:.3s;
+}
 
-      border-radius:50%;
 
-      background:var(--green);
+.market-bars span:nth-child(3){
+  height:55px;
+  animation-delay:.5s;
+}
 
-      filter:blur(70px);
 
-      opacity:.13;
-    }
+.market-bars span:nth-child(4){
+  height:92px;
+  animation-delay:.7s;
+}
 
-    .eyebrow{
-      display:inline-flex;
-      align-items:center;
 
-      gap:8px;
+.market-bars span:nth-child(5){
+  height:73px;
+  animation-delay:.9s;
+}
 
-      padding:8px 12px;
 
-      border:
-        1px solid rgba(46,199,241,.28);
+.market-bars span:nth-child(6){
+  height:112px;
+  animation-delay:1.1s;
+}
 
-      border-radius:999px;
 
-      background:
-        rgba(46,199,241,.07);
+@keyframes barPulse{
 
-      color:#cceffc;
+  0%,
+  100%{
+    transform:
+      scaleY(.90);
 
-      font-size:13px;
-    }
+    opacity:.65;
+  }
 
-    .dot{
-      width:7px;
-      height:7px;
+  50%{
+    transform:
+      scaleY(1);
 
-      border-radius:50%;
+    opacity:1;
+  }
 
-      background:var(--green);
+}
 
-      box-shadow:
-        0 0 16px var(--green);
-    }
 
-    h1{
-      margin:26px 0 18px;
+.visual-card{
 
-      font-size:
-        clamp(58px,8vw,105px);
+  position:absolute;
 
-      line-height:.88;
+  z-index:4;
 
-      letter-spacing:-.06em;
-    }
+  width:
+    205px;
 
-    .accent{
-      background:
-        linear-gradient(
-          90deg,
-          var(--cyan),
-          var(--green)
-        );
+  padding:
+    17px;
 
-      -webkit-background-clip:text;
-      background-clip:text;
+  border:
+    1px solid
+    rgba(255,255,255,.11);
 
-      color:transparent;
-    }
+  border-radius:
+    18px;
 
-    .lead{
-      margin:0;
+  background:
+    rgba(5,27,39,.84);
 
-      max-width:680px;
+  backdrop-filter:
+    blur(12px);
 
-      color:#b7c5cf;
+  box-shadow:
+    0 20px 55px
+    rgba(0,0,0,.25);
 
-      font-size:18px;
+  animation:none;
 
-      line-height:1.65;
-    }
+}
 
-    .kicker{
-      color:var(--cyan);
 
-      font-size:12px;
+.visual-card.one{
 
-      font-weight:800;
+  top:
+    108px;
 
-      text-transform:uppercase;
+  left:
+    22px;
 
-      letter-spacing:.16em;
-    }
+}
 
-    .hero-value{
-      position:relative;
-      z-index:2;
 
-      margin-top:28px;
+.visual-card.two{
 
-      font-size:
-        clamp(65px,8vw,92px);
+  top:
+    250px;
 
-      font-weight:850;
+  right:
+    34px;
 
-      letter-spacing:-.06em;
-    }
 
-    .hero-side p{
-      position:relative;
-      z-index:2;
 
-      color:#b7c5cf;
+}
 
-      line-height:1.65;
-    }
 
-    .hero-footer{
-      position:relative;
-      z-index:2;
+@keyframes floatCard{
 
-      color:var(--muted);
+  0%,
+  100%{
+    transform:
+      translateY(0);
+  }
 
-      font-size:12px;
-    }
+  50%{
+    transform:
+      translateY(-8px);
+  }
 
+}
 
-    /* SECTIONS */
 
-    section{
-      padding:76px 0;
-    }
+.visual-label{
 
-    .section-head{
-      display:grid;
+  color:
+    var(--cyan);
 
-      grid-template-columns:
-        1fr 1fr;
+  font-size:
+    9px;
 
-      gap:30px;
+  font-weight:
+    950;
 
-      align-items:end;
+  letter-spacing:
+    .15em;
 
-      margin-bottom:30px;
-    }
+  text-transform:
+    uppercase;
 
-    h2{
-      margin:10px 0 0;
+}
 
-      font-size:
-        clamp(36px,5vw,60px);
 
-      line-height:1;
+.visual-card.two
+.visual-label{
 
-      letter-spacing:-.045em;
-    }
+  color:
+    var(--green);
 
-    .section-head p{
-      margin:0;
+}
 
-      color:var(--muted);
 
-      font-size:16px;
+.visual-title{
 
-      line-height:1.65;
-    }
+  margin-top:
+    8px;
 
+  font-size:
+    17px;
 
-    /* CARDS */
+  font-weight:
+    950;
 
-    .grid-3{
-      display:grid;
+}
 
-      grid-template-columns:
-        repeat(3,1fr);
 
-      gap:14px;
-    }
+.visual-copy{
 
-    .grid-2{
-      display:grid;
+  margin-top:
+    5px;
 
-      grid-template-columns:
-        repeat(2,1fr);
+  color:
+    var(--muted2);
 
-      gap:18px;
-    }
+  font-size:
+    11px;
 
-    .card{
-      padding:24px;
+  line-height:
+    1.5;
 
-      border:1px solid var(--line);
+}
 
-      border-radius:24px;
 
-      background:
-        linear-gradient(
-          180deg,
-          rgba(255,255,255,.058),
-          rgba(255,255,255,.025)
-        );
-    }
+/* =========================================
+   SECTION
+========================================= */
 
-    .number{
-      width:38px;
-      height:38px;
+.section{
 
-      margin-bottom:22px;
+  margin-top:
+    72px;
 
-      display:grid;
-      place-items:center;
+}
 
-      border-radius:12px;
 
-      font-weight:800;
+.section-head{
 
-      background:
-        linear-gradient(
-          135deg,
-          rgba(46,199,241,.18),
-          rgba(139,234,111,.16)
-        );
-    }
+  display:flex;
 
-    .card h3{
-      margin:0 0 12px;
+  align-items:flex-end;
 
-      font-size:22px;
-    }
+  justify-content:space-between;
 
-    .card p{
-      margin:0;
+  gap:28px;
 
-      color:#afbdc7;
+  margin-bottom:
+    23px;
 
-      line-height:1.65;
-    }
+}
 
 
-    /* LOGIC */
+.section-kicker{
 
-    .logic{
-      display:grid;
+  color:
+    var(--cyan);
 
-      gap:10px;
-    }
+  font-size:
+    11px;
 
-    .logic-row{
-      display:flex;
+  font-weight:
+    950;
 
-      gap:14px;
+  letter-spacing:
+    .17em;
 
-      align-items:center;
+  text-transform:
+    uppercase;
 
-      padding:16px;
+}
 
-      border:
-        1px solid rgba(255,255,255,.07);
 
-      border-radius:18px;
+.section-title{
 
-      background:
-        rgba(255,255,255,.035);
-    }
+  margin:
+    8px 0 0;
 
-    .logic-num{
-      width:34px;
-      height:34px;
+  font-size:
+    clamp(
+      34px,
+      5vw,
+      50px
+    );
 
-      flex:0 0 auto;
+  line-height:
+    1;
 
-      display:grid;
-      place-items:center;
+  letter-spacing:
+    -.05em;
 
-      border-radius:10px;
+}
 
-      background:
-        rgba(46,199,241,.11);
 
-      color:var(--cyan);
+.section-description{
 
-      font-weight:900;
-    }
+  max-width:
+    480px;
 
+  margin:0;
 
-    /* ANALYSIS */
+  color:
+    var(--muted);
 
-    .analysis{
-      padding:34px;
+  font-size:
+    13px;
 
-      border:
-        1px solid rgba(46,199,241,.18);
+  line-height:
+    1.65;
 
-      border-radius:30px;
+}
 
-      background:
-        radial-gradient(
-          circle at 15% 10%,
-          rgba(46,199,241,.12),
-          transparent 32%
-        ),
-        radial-gradient(
-          circle at 90% 85%,
-          rgba(139,234,111,.10),
-          transparent 35%
-        ),
-        rgba(255,255,255,.035);
-    }
 
-    .analysis h3{
-      margin:10px 0 18px;
+/* =========================================
+   SPACE MODULES
+========================================= */
 
-      font-size:
-        clamp(28px,4vw,42px);
+.modules{
 
-      letter-spacing:-.03em;
-    }
+  display:grid;
 
-    .analysis p{
-      color:#becbd3;
+  grid-template-columns:
+    repeat(4,1fr);
 
-      line-height:1.75;
-    }
+  gap:15px;
 
+}
 
-    /* FOOTER */
 
-    footer{
-      display:flex;
+.module{
 
-      justify-content:space-between;
+  position:relative;
 
-      gap:20px;
+  overflow:hidden;
 
-      padding:36px 0 44px;
+  min-height:
+    330px;
 
-      border-top:1px solid var(--line);
+  display:flex;
 
-      color:#95a6b1;
-    }
+  flex-direction:column;
 
-    footer strong{
-      color:#fff;
-    }
+  padding:
+    27px;
 
-    .tags{
-      color:#78909e;
+  border:
+    1px solid var(--line);
 
-      font-size:13px;
-    }
+  border-radius:
+    25px;
 
+  background:
 
-    /* MOBILE */
+    linear-gradient(
+      145deg,
+      rgba(255,255,255,.044),
+      rgba(255,255,255,.013)
+    );
 
-    @media(max-width:900px){
+  transition:
+    transform .28s ease,
+    border-color .28s ease,
+    box-shadow .28s ease,
+    background .28s ease;
 
-      .hero-grid,
-      .section-head{
-        grid-template-columns:1fr;
-      }
+}
 
-      .grid-3{
-        grid-template-columns:1fr;
-      }
-    }
 
-    @media(max-width:650px){
+.module:hover{
 
-      .grid-2{
-        grid-template-columns:1fr;
-      }
+  transform:
+    translateY(-7px);
 
-      .hero-main{
-        padding:25px;
-      }
+  border-color:
+    rgba(46,199,241,.42);
 
-      section{
-        padding:55px 0;
-      }
+  box-shadow:
 
-      footer{
-        flex-direction:column;
-      }
-    }
+    0 28px 70px
+    rgba(0,0,0,.24),
 
-    /* =========================
-       CURRENT NFP ANALYSIS
-    ========================= */
+    0 0 35px
+    rgba(46,199,241,.055);
 
-    .analysis-intro{
-      margin-bottom:22px;
-    }
+  background:
 
-    .analysis-summary{
-      display:grid;
-      grid-template-columns:repeat(3,1fr);
-      gap:14px;
-      margin-top:22px;
-    }
+    linear-gradient(
+      145deg,
+      rgba(46,199,241,.065),
+      rgba(255,255,255,.016)
+    );
 
-    .analysis-stat{
-      padding:18px;
-      border:1px solid var(--line);
-      border-radius:18px;
-      background:rgba(255,255,255,.035);
-    }
+}
 
-    .analysis-stat span{
-      display:block;
-      margin-bottom:7px;
-      color:var(--muted);
-      font-size:12px;
-      font-weight:800;
-      text-transform:uppercase;
-      letter-spacing:.08em;
-    }
 
-    .analysis-stat strong{
-      font-size:26px;
-      letter-spacing:-.03em;
-    }
+.module.thoughts:hover{
 
-    .analysis-meta{
-      display:grid;
-      grid-template-columns:repeat(3,1fr);
-      gap:14px;
-      margin-top:14px;
-    }
+  border-color:
+    rgba(139,234,111,.38);
 
-    .analysis-meta-card{
-      padding:16px;
-      border:1px solid var(--line);
-      border-radius:18px;
-      background:rgba(255,255,255,.03);
-    }
+  box-shadow:
 
-    .analysis-meta-card span{
-      display:block;
-      margin-bottom:7px;
-      color:var(--muted);
-      font-size:12px;
-      font-weight:800;
-      text-transform:uppercase;
-      letter-spacing:.08em;
-    }
+    0 28px 70px
+    rgba(0,0,0,.24),
 
-    .analysis-meta-card strong{
-      font-size:18px;
-    }
+    0 0 35px
+    rgba(139,234,111,.05);
 
-    .analysis-meta-card .long-text{color:var(--green)}
-    .analysis-meta-card .short-text{color:#ff8f88}
+}
 
-    #signals,
-    #thinking,
-    #after{
-      padding-top:32px;
-      padding-bottom:32px;
-    }
 
-    .section-note{
-      color:var(--muted);
-      font-size:14px;
-    }
+.module::before{
 
-    .panel{
-      border:1px solid var(--line);
-      border-radius:24px;
-      background:
-        linear-gradient(
-          180deg,
-          rgba(255,255,255,.055),
-          rgba(255,255,255,.025)
-        );
-      box-shadow:0 12px 40px rgba(0,0,0,.12);
-    }
+  content:"";
 
-    .table-wrap{
-      overflow:auto;
-      border:1px solid var(--line);
-      border-radius:18px;
-      background:rgba(255,255,255,.02);
-    }
+  position:absolute;
 
-    table{
-      width:100%;
-      min-width:760px;
-      border-collapse:collapse;
-    }
+  left:0;
 
-    th,
-    td{
-      padding:14px 15px;
-      border-bottom:1px solid var(--line);
-      text-align:left;
-      vertical-align:middle;
-    }
+  bottom:0;
 
-    th{
-      color:var(--muted);
-      font-size:12px;
-      font-weight:800;
-      text-transform:uppercase;
-      letter-spacing:.07em;
-      background:rgba(255,255,255,.025);
-    }
+  width:100%;
 
-    td:first-child{
-      font-weight:800;
-    }
+  height:3px;
 
-    tr:last-child td{
-      border-bottom:0;
-    }
+  opacity:.65;
 
-    .dir{
-      display:inline-flex;
-      padding:6px 10px;
-      border-radius:9px;
-      font-size:12px;
-      font-weight:900;
-    }
+  background:
 
-    .dir.long{
-      color:var(--green);
-      background:rgba(139,234,111,.10);
-      border:1px solid rgba(139,234,111,.15);
-    }
+    linear-gradient(
+      90deg,
+      transparent,
+      var(--cyan),
+      transparent
+    );
 
-    .dir.short{
-      color:#ff918b;
-      background:rgba(255,105,97,.10);
-      border:1px solid rgba(255,105,97,.14);
-    }
+  transform:
+    translateX(-100%);
 
-    .thinking-grid{
-      display:grid;
-      grid-template-columns:1.35fr .65fr;
-      gap:22px;
-    }
+  transition:
+    transform .6s ease;
 
-    .thought-card{
-      position:relative;
-      overflow:hidden;
-      padding:26px;
-      border:1px solid var(--line);
-      border-radius:24px;
-      background:
-        radial-gradient(
-          circle at 12% 10%,
-          rgba(46,199,241,.10),
-          transparent 35%
-        ),
-        rgba(255,255,255,.035);
-      box-shadow:0 12px 40px rgba(0,0,0,.12);
-    }
+}
 
-    .thought-card.side{
-      background:
-        radial-gradient(
-          circle at 88% 10%,
-          rgba(139,234,111,.10),
-          transparent 38%
-        ),
-        rgba(255,255,255,.035);
-    }
 
-    .thought-card p{
-      position:relative;
-      z-index:1;
-      margin:0 0 16px;
-      color:#becbd3;
-      font-size:15px;
-      line-height:1.72;
-    }
+.module:hover::before{
 
-    .thought-card p:last-child{
-      margin-bottom:0;
-    }
+  transform:
+    translateX(100%);
 
-    .scenario-box{
-      display:grid;
-      gap:10px;
-    }
+}
 
-    .scenario-row{
-      padding:14px;
-      border:1px solid var(--line);
-      border-radius:14px;
-      background:rgba(255,255,255,.035);
-    }
 
-    .scenario-k{
-      margin-bottom:5px;
-      color:var(--muted);
-      font-size:11px;
-      font-weight:800;
-      text-transform:uppercase;
-      letter-spacing:.08em;
-    }
+.module.thoughts::before{
 
-    .scenario-v{
-      font-size:18px;
-      font-weight:900;
-      letter-spacing:-.02em;
-    }
+  background:
 
-    .review-grid{
-      display:grid;
-      grid-template-columns:1fr 1fr;
-      gap:22px;
-    }
+    linear-gradient(
+      90deg,
+      transparent,
+      var(--green),
+      transparent
+    );
 
-    .review-card{
-      overflow:hidden;
-      border:1px solid var(--line);
-      border-radius:24px;
-      background:rgba(255,255,255,.035);
-      box-shadow:0 12px 40px rgba(0,0,0,.12);
-    }
+}
 
-    .review-head{
-      display:flex;
-      align-items:center;
-      justify-content:space-between;
-      gap:14px;
-      padding:18px 20px;
-      border-bottom:1px solid var(--line);
-    }
 
-    .review-head h3{
-      margin:0;
-      font-size:22px;
-      letter-spacing:-.02em;
-    }
+.module::after{
 
-    .frame{
-      padding:16px;
-      background:rgba(255,255,255,.02);
-    }
+  content:"";
 
-    .chart{
-      display:block;
-      width:100%;
-      height:auto;
-      border-radius:16px;
-      border:1px solid var(--line);
-      cursor:zoom-in;
-      transition:transform .2s ease, box-shadow .2s ease;
-    }
+  position:absolute;
 
-    .chart:hover{
-      transform:translateY(-2px);
-      box-shadow:0 14px 34px rgba(46,199,241,.12);
-    }
+  width:210px;
 
-    .chart-meta{
-      padding:0 16px 18px;
-      color:var(--muted);
-      font-size:13px;
-    }
+  height:210px;
 
-    .pill{
-      display:inline-flex;
-      align-items:center;
-      justify-content:center;
-      padding:8px 12px;
-      border-radius:999px;
-      font-size:13px;
-      font-weight:900;
-    }
+  right:-70px;
 
-    .pill.short{
-      color:#ff918b;
-      background:rgba(255,105,97,.10);
-    }
+  bottom:-90px;
 
-    .pill.long,
-    .pill.win{
-      color:var(--green);
-      background:rgba(139,234,111,.10);
-    }
-
-    .result-card{
-      margin-top:22px;
-      overflow:hidden;
-    }
-
-    .result-grid{
-      display:grid;
-      grid-template-columns:.38fr .62fr;
-      gap:0;
-      align-items:stretch;
-    }
-
-    .result-copy{
-      padding:26px;
-      background:rgba(255,255,255,.025);
-    }
-
-    .result-copy h3{
-      margin:0 0 10px;
-      font-size:24px;
-      letter-spacing:-.03em;
-    }
+  border-radius:
+    50%;
 
-    .result-copy p{
-      margin:0;
-      color:var(--muted);
-    }
-
-    .result-img-wrap{
-      padding:16px;
-      border-left:1px solid var(--line);
-    }
-
-    .wide-viewer{
-      display:none;
-      margin:0 0 22px;
-      border:1px solid rgba(46,199,241,.16);
-      border-radius:24px;
-      background:#071018;
-      box-shadow:0 18px 50px rgba(0,0,0,.30);
-      overflow:hidden;
-    }
-
-    .wide-viewer.open{
-      display:block;
-    }
-
-    .wide-viewer-head{
-      display:flex;
-      align-items:center;
-      justify-content:space-between;
-      gap:16px;
-      padding:14px 16px;
-      border-bottom:1px solid var(--line);
-      background:
-        linear-gradient(
-          90deg,
-          rgba(46,199,241,.07),
-          rgba(139,234,111,.06)
-        );
-    }
-
-    .wide-viewer-title{
-      font-weight:900;
-    }
-
-    .wide-viewer-close{
-      width:36px;
-      height:36px;
-      border:1px solid var(--line);
-      border-radius:11px;
-      background:rgba(255,255,255,.05);
-      color:var(--text);
-      font-size:22px;
-      cursor:pointer;
-    }
-
-    .wide-viewer-body{
-      padding:16px;
-    }
-
-    .wide-viewer-img{
-      display:block;
-      width:100%;
-      max-height:78vh;
-      object-fit:contain;
-      border-radius:16px;
-      border:1px solid var(--line);
-    }
-
-    @media(max-width:950px){
-      .thinking-grid,
-      .review-grid,
-      .result-grid{
-        grid-template-columns:1fr;
-      }
-
-      .result-img-wrap{
-        border-left:0;
-        border-top:1px solid var(--line);
-      }
-    }
-
-    @media(max-width:650px){
-      .analysis-summary,
-      .analysis-meta{
-        grid-template-columns:1fr;
-      }
-    }
-
-
-    .analysis-meta-card .win-text{color:var(--green)}
-
-    /* =========================
-       NFP ARCHIVE
-    ========================= */
-
-    .archive-section{
-      padding-top:34px;
-      padding-bottom:10px;
-    }
-
-    .archive-grid{
-      display:grid;
-      grid-template-columns:repeat(3,1fr);
-      gap:18px;
-      margin-top:18px;
-    }
-
-    .archive-card{
-      position:relative;
-      overflow:hidden;
-      display:flex;
-      flex-direction:column;
-      min-height:260px;
-      padding:24px;
-      border:1px solid var(--line);
-      border-radius:22px;
-      background:
-        radial-gradient(circle at 88% 12%,rgba(46,199,241,.10),transparent 34%),
-        rgba(255,255,255,.035);
-      transition:
-        transform .22s ease,
-        border-color .22s ease,
-        box-shadow .22s ease;
-    }
-
-    .archive-card:nth-child(2){
-      background:
-        radial-gradient(circle at 88% 12%,rgba(139,234,111,.09),transparent 34%),
-        rgba(255,255,255,.035);
-    }
-
-    .archive-card:nth-child(3){
-      background:
-        radial-gradient(circle at 88% 12%,rgba(46,199,241,.08),transparent 34%),
-        radial-gradient(circle at 10% 90%,rgba(139,234,111,.07),transparent 30%),
-        rgba(255,255,255,.035);
-    }
-
-    .archive-card:hover{
-      transform:translateY(-4px);
-      border-color:rgba(46,199,241,.28);
-      box-shadow:0 18px 45px rgba(0,0,0,.20);
-    }
-
-    .archive-top{
-      display:flex;
-      align-items:flex-start;
-      justify-content:space-between;
-      gap:14px;
-      margin-bottom:22px;
-    }
-
-    .archive-date{
-      font-size:28px;
-      font-weight:950;
-      letter-spacing:-.04em;
-    }
-
-    .archive-year{
-      display:block;
-      margin-top:2px;
-      color:var(--muted);
-      font-size:12px;
-      font-weight:800;
-      letter-spacing:.10em;
-    }
-
-    .archive-status{
-      display:inline-flex;
-      align-items:center;
-      justify-content:center;
-      padding:6px 10px;
-      border-radius:999px;
-      font-size:11px;
-      font-weight:900;
-      letter-spacing:.06em;
-    }
-
-    .archive-status.win{
-      color:var(--green);
-      border:1px solid rgba(139,234,111,.16);
-      background:rgba(139,234,111,.10);
-    }
-
-    .archive-status.lose{
-      color:#ff8f88;
-      border:1px solid rgba(255,143,136,.15);
-      background:rgba(255,143,136,.10);
-    }
-
-    .archive-status.skip{
-      color:var(--cyan);
-      border:1px solid rgba(46,199,241,.16);
-      background:rgba(46,199,241,.09);
-    }
-
-    .archive-title{
-      margin:0 0 8px;
-      font-size:18px;
-      font-weight:900;
-      letter-spacing:-.02em;
-    }
-
-    .archive-copy{
-      margin:0 0 22px;
-      color:var(--muted);
-      font-size:14px;
-      line-height:1.6;
-    }
-
-    .archive-metrics{
-      display:grid;
-      grid-template-columns:repeat(3,1fr);
-      gap:8px;
-      margin-top:auto;
-      padding-top:18px;
-      border-top:1px solid var(--line);
-    }
-
-    .archive-metric span{
-      display:block;
-      margin-bottom:3px;
-      color:var(--muted);
-      font-size:10px;
-      font-weight:800;
-      text-transform:uppercase;
-      letter-spacing:.08em;
-    }
-
-    .archive-metric strong{
-      font-size:15px;
-      font-weight:900;
-    }
-
-    .archive-open{
-      display:inline-flex;
-      align-items:center;
-      gap:8px;
-      margin-top:20px;
-      color:#fff;
-      font-size:13px;
-      font-weight:850;
-    }
-
-    .archive-open::after{
-      content:"→";
-      color:var(--cyan);
-      transition:transform .2s ease;
-    }
-
-    .archive-card:hover .archive-open::after{
-      transform:translateX(4px);
-    }
-
-    @media(max-width:950px){
-      .archive-grid{
-        grid-template-columns:1fr;
-      }
-
-      .archive-card{
-        min-height:auto;
-      }
-    }
-
-
-    /* =========================
-       COMPACT LAYOUT FIX
-       Keeps analysis blocks inside the page width
-    ========================= */
-
-    .wrap{
-      width:min(1120px, calc(100% - 32px)) !important;
-      max-width:1120px !important;
-      margin-left:auto !important;
-      margin-right:auto !important;
-    }
-
-    section{
-      width:100%;
-      overflow:hidden;
-    }
-
-    .analysis{
-      width:100%;
-      max-width:100%;
-    }
-
-    .analysis .release-card,
-    .analysis .panel,
-    .analysis .thought-card,
-    .analysis .review-card,
-    .analysis .result-card{
-      max-width:100%;
-    }
-
-    .analysis-grid,
-    .thinking-grid,
-    .review-grid{
-      width:100%;
-      max-width:100%;
-    }
-
-    .table-wrap{
-      width:100%;
-      max-width:100%;
-      overflow-x:auto;
-    }
-
-    .review-grid{
-      gap:16px !important;
-    }
-
-    .review-card{
-      min-width:0;
-    }
-
-    .frame{
-      padding:12px !important;
-    }
-
-    .chart{
-      width:100% !important;
-      max-width:100% !important;
-      height:auto !important;
-      object-fit:contain;
-    }
-
-    .section-head{
-      width:100%;
-      max-width:100%;
-    }
-
-    .section-head h2{
-      font-size:clamp(30px,3vw,46px) !important;
-    }
-
-    .thought-card{
-      padding:22px !important;
-    }
-
-    .archive-grid{
-      gap:14px !important;
-    }
-
-    .archive-card{
-      padding:20px !important;
-      min-height:230px !important;
-    }
-
-    @media(max-width:1200px){
-      .wrap{
-        width:min(1040px, calc(100% - 28px)) !important;
-      }
-
-      .thinking-grid{
-        grid-template-columns:minmax(0,1.5fr) minmax(280px,.5fr) !important;
-      }
-
-      .review-grid{
-        grid-template-columns:repeat(2,minmax(0,1fr)) !important;
-      }
-    }
-
-    @media(max-width:900px){
-      .wrap{
-        width:min(100% - 24px, 760px) !important;
-      }
-
-      .thinking-grid,
-      .review-grid,
-      .analysis-grid,
-      .archive-grid{
-        grid-template-columns:1fr !important;
-      }
-
-      .section-head{
-        align-items:flex-start !important;
-        flex-direction:column !important;
-        gap:8px !important;
-      }
-    }
-
-
-    /* REAL WIDTH FIX: author sections are now inside .wrap */
-    .author-wrap{
-      width:min(1120px, calc(100% - 32px));
-      max-width:1120px;
-      margin:0 auto;
-    }
-
-    .author-wrap > section{
-      width:100%;
-      max-width:100%;
-      overflow:visible;
-    }
-
-    .author-wrap .panel,
-    .author-wrap .thought-card,
-    .author-wrap .review-card{
-      min-width:0;
-      max-width:100%;
-    }
-
-    .author-wrap .review-grid{
-      grid-template-columns:repeat(2,minmax(0,1fr));
-    }
-
-    .author-wrap .thinking-grid{
-      grid-template-columns:minmax(0,1.55fr) minmax(280px,.45fr);
-    }
-
-    .author-wrap .table-wrap{
-      max-width:100%;
-      overflow-x:auto;
-    }
-
-    @media(max-width:900px){
-      .author-wrap{
-        width:min(100% - 24px, 760px);
-      }
-
-      .author-wrap .review-grid,
-      .author-wrap .thinking-grid{
-        grid-template-columns:1fr;
-      }
-    }
-
-
-    /* NFP archive status styling */
-    .pending-text{
-      color:#f1c66d !important;
-    }
-
-    .pill.pending,
-    .dir.pending{
-      color:#f1c66d;
-      border:1px solid rgba(241,198,109,.20);
-      background:rgba(241,198,109,.10);
-    }
-
-    .current-analysis-link{
-      display:inline-flex;
-      align-items:center;
-      margin-top:20px;
-      padding:10px 14px;
-      border:1px solid rgba(46,199,241,.18);
-      border-radius:12px;
-      color:var(--cyan);
-      background:rgba(46,199,241,.06);
-      font-size:13px;
-      font-weight:850;
-      transition:.2s ease;
-    }
-
-    .current-analysis-link:hover{
-      transform:translateY(-1px);
-      background:rgba(46,199,241,.10);
-    }
-
-    .chart-placeholder{
-      min-height:140px;
-      display:grid;
-      place-items:center;
-      padding:22px;
-      border:1px dashed rgba(255,255,255,.12);
-      border-radius:16px;
-      color:var(--muted);
-      background:rgba(255,255,255,.025);
-      text-align:center;
-      font-size:13px;
-    }
-
-
-    /* Navbar animation and responsive behavior from CPI Access */
-    @keyframes navDrop{
-      from{
-        opacity:0;
-
-        transform:
-          translateY(-10px);
-      }
-
-      to{
-        opacity:1;
-
-        transform:
-          translateY(0);
-      }
-    }
-
-    @media(max-width:760px){
-      .site-nav{
-        align-items:
-          flex-start;
-      }
-
-      .site-brand span{
-        display:none;
-      }
-
-      .site-links{
-        gap:3px;
-
-        overflow-x:auto;
-      }
-
-      .site-links a{
-        padding:
-          8px 7px;
-
-        font-size:11px;
-
-        white-space:nowrap;
-      }
-
-    }
-
-    @media(prefers-reduced-motion:reduce){
-      .site-nav{
-        animation-duration:.001ms !important;
-        animation-iteration-count:1 !important;
-      }
-      .site-links a{transition:none;}
-    }
-
-  </style>
+  background:
+    radial-gradient(
+      circle,
+      rgba(46,199,241,.11),
+      transparent 68%
+    );
+
+  transition:
+    transform .4s ease;
+
+}
+
+
+.module:hover::after{
+
+  transform:
+    scale(1.18);
+
+}
+
+
+.module.thoughts::after{
+
+  background:
+    radial-gradient(
+      circle,
+      rgba(139,234,111,.12),
+      transparent 68%
+    );
+
+}
+
+
+.module-top{
+
+  display:flex;
+
+  justify-content:space-between;
+
+  align-items:center;
+
+  gap:12px;
+
+}
+
+
+.module-label{
+
+  color:
+    var(--cyan);
+
+  font-size:
+    11px;
+
+  font-weight:
+    950;
+
+  letter-spacing:
+    .17em;
+
+  text-transform:
+    uppercase;
+
+}
+
+
+.module.thoughts
+.module-label{
+
+  color:
+    var(--green);
+
+}
+
+
+.access-badge{
+
+  padding:
+    6px 10px;
+
+  border-radius:
+    999px;
+
+  color:
+    var(--green);
+
+  background:
+    rgba(139,234,111,.09);
+
+  border:
+    1px solid
+    rgba(139,234,111,.08);
+
+  font-size:
+    9px;
+
+  font-weight:
+    950;
+
+}
+
+
+.access-badge.locked{
+
+  color:
+    var(--muted2);
+
+  background:
+    rgba(255,255,255,.05);
+
+}
+
+
+.module-title{
+
+  margin-top:
+    42px;
+
+  font-size:
+    39px;
+
+  font-weight:
+    950;
+
+  letter-spacing:
+    -.05em;
+
+}
+
+
+.module-copy{
+
+  margin-top:
+    11px;
+
+  max-width:
+    310px;
+
+  color:
+    var(--muted);
+
+  font-size:
+    13px;
+
+  line-height:
+    1.65;
+
+}
+
+
+.module-link{
+
+  position:relative;
+
+  z-index:3;
+
+  margin-top:auto;
+
+  padding-top:
+    28px;
+
+  color:white;
+
+  font-size:
+    12px;
+
+  font-weight:
+    950;
+
+}
+
+
+.module-link span{
+
+  display:inline-block;
+
+  margin-left:
+    5px;
+
+  color:
+    var(--cyan);
+
+  font-size:
+    18px;
+
+  transition:
+    transform .2s ease;
+
+}
+
+
+.module:hover
+.module-link span{
+
+  transform:
+    translateX(4px);
+
+}
+
+
+.module.thoughts
+.module-link span{
+
+  color:
+    var(--green);
+
+}
+
+
+.module-visual{
+
+  position:absolute;
+
+  right:22px;
+
+  bottom:25px;
+
+  width:105px;
+
+  height:90px;
+
+  opacity:.65;
+
+  pointer-events:none;
+
+}
+
+
+.module-bars{
+
+  position:absolute;
+
+  left:0;
+
+  bottom:0;
+
+  width:100%;
+
+  height:100%;
+
+  display:flex;
+
+  align-items:flex-end;
+
+  justify-content:flex-end;
+
+  gap:5px;
+
+}
+
+
+.module-bars i{
+
+  display:block;
+
+  width:8px;
+
+  border-radius:
+    3px 3px 0 0;
+
+  background:
+
+    linear-gradient(
+      180deg,
+      var(--green),
+      rgba(46,199,241,.18)
+    );
+
+  transform-origin:
+    bottom;
+
+  animation:
+    miniBar 2.7s
+    ease-in-out infinite;
+
+}
+
+
+.module-bars i:nth-child(1){
+  height:24px;
+}
+
+
+.module-bars i:nth-child(2){
+  height:38px;
+  animation-delay:.25s;
+}
+
+
+.module-bars i:nth-child(3){
+  height:52px;
+  animation-delay:.5s;
+}
+
+
+.module-bars i:nth-child(4){
+  height:72px;
+  animation-delay:.75s;
+}
+
+
+@keyframes miniBar{
+
+  0%,
+  100%{
+    transform:scaleY(.72);
+    opacity:.5;
+  }
+
+  50%{
+    transform:scaleY(1);
+    opacity:1;
+  }
+
+}
+
+
+.module-line{
+
+  position:absolute;
+
+  left:2px;
+
+  bottom:13px;
+
+  width:100%;
+
+  height:45px;
+
+}
+
+
+.module-line span{
+
+  position:absolute;
+
+  display:block;
+
+  height:2px;
+
+  background:
+    var(--cyan);
+
+  transform-origin:left center;
+
+  box-shadow:
+    0 0 10px
+    rgba(46,199,241,.55);
+
+}
+
+
+.module-line span:nth-child(1){
+
+  width:25px;
+
+  left:0;
+
+  top:30px;
+
+  transform:
+    rotate(-18deg);
+
+}
+
+
+.module-line span:nth-child(2){
+
+  width:28px;
+
+  left:24px;
+
+  top:22px;
+
+  transform:
+    rotate(19deg);
+
+}
+
+
+.module-line span:nth-child(3){
+
+  width:30px;
+
+  left:50px;
+
+  top:31px;
+
+  transform:
+    rotate(-31deg);
+
+}
+
+
+.module-line span:nth-child(4){
+
+  width:28px;
+
+  left:75px;
+
+  top:16px;
+
+  transform:
+    rotate(-12deg);
+
+}
+
+
+.document-icon{
+
+  position:absolute;
+
+  right:25px;
+
+  bottom:28px;
+
+  width:78px;
+
+  height:88px;
+
+  border:
+    1px solid
+    rgba(139,234,111,.38);
+
+  border-radius:
+    10px;
+
+  transform:
+    rotate(8deg);
+
+  background:
+
+    linear-gradient(
+      145deg,
+      rgba(46,199,241,.10),
+      rgba(139,234,111,.09)
+    );
+
+  box-shadow:
+    0 0 30px
+    rgba(139,234,111,.06);
+
+  transition:
+    transform .35s ease;
+
+}
+
+
+.module.thoughts:hover
+.document-icon{
+
+  transform:
+    rotate(2deg)
+    translateY(-4px);
+
+}
+
+
+.document-icon::before,
+.document-icon::after{
+
+  content:"";
+
+  position:absolute;
+
+  left:17px;
+
+  right:17px;
+
+  height:3px;
+
+  border-radius:
+    5px;
+
+  background:
+    rgba(46,199,241,.65);
+
+}
+
+
+.document-icon::before{
+
+  top:28px;
+
+  box-shadow:
+
+    0 11px 0
+    rgba(46,199,241,.48),
+
+    0 22px 0
+    rgba(46,199,241,.30);
+
+}
+
+
+.module.locked{
+
+  opacity:.62;
+
+  cursor:default;
+
+}
+
+
+.module.locked:hover{
+
+  transform:none;
+
+  border-color:
+    var(--line);
+
+}
+
+
+
+/* =========================================
+   CALCULATOR MODULE
+========================================= */
+
+.module.calculator-tool{
+
+  border-color:
+    rgba(46,199,241,.16);
+
+  background:
+
+    radial-gradient(
+      circle at 84% 72%,
+      rgba(139,234,111,.07),
+      transparent 32%
+    ),
+
+    radial-gradient(
+      circle at 94% 18%,
+      rgba(46,199,241,.07),
+      transparent 28%
+    ),
+
+    linear-gradient(
+      145deg,
+      rgba(255,255,255,.044),
+      rgba(255,255,255,.013)
+    );
+
+}
+
+
+.module.calculator-tool:hover{
+
+  border-color:
+    rgba(139,234,111,.34);
+
+  box-shadow:
+
+    0 28px 70px
+    rgba(0,0,0,.24),
+
+    0 0 38px
+    rgba(46,199,241,.055),
+
+    0 0 44px
+    rgba(139,234,111,.035);
+
+}
+
+
+.module.calculator-tool
+.module-label{
+
+  background:
+
+    linear-gradient(
+      90deg,
+      var(--cyan),
+      var(--green)
+    );
+
+  -webkit-background-clip:text;
+
+  background-clip:text;
+
+  color:transparent;
+
+}
+
+
+.module.calculator-tool::before{
+
+  background:
+
+    linear-gradient(
+      90deg,
+      transparent,
+      var(--cyan),
+      var(--green),
+      transparent
+    );
+
+}
+
+
+.module.calculator-tool::after{
+
+  background:
+
+    radial-gradient(
+      circle,
+      rgba(46,199,241,.09),
+      rgba(139,234,111,.06) 42%,
+      transparent 68%
+    );
+
+}
+
+
+.calculator-visual{
+
+  position:absolute;
+
+  right:20px;
+
+  bottom:24px;
+
+  width:116px;
+
+  height:104px;
+
+  pointer-events:none;
+
+  opacity:.82;
+
+}
+
+
+.calc-ring{
+
+  position:absolute;
+
+  left:50%;
+
+  top:50%;
+
+  border-radius:50%;
+
+  transform:
+    translate(-50%,-50%);
+
+}
+
+
+.calc-ring.ring-one{
+
+  width:100px;
+
+  height:42px;
+
+  border:
+    1px solid
+    rgba(46,199,241,.38);
+
+  transform:
+    translate(-50%,-50%)
+    rotate(-15deg);
+
+  animation:
+    calcOrbitOne
+    5.5s
+    ease-in-out
+    infinite;
+
+}
+
+
+.calc-ring.ring-two{
+
+  width:90px;
+
+  height:38px;
+
+  border:
+    1px solid
+    rgba(139,234,111,.32);
+
+  transform:
+    translate(-50%,-50%)
+    rotate(17deg);
+
+  animation:
+    calcOrbitTwo
+    6.5s
+    ease-in-out
+    infinite;
+
+}
+
+
+.calc-core{
+
+  position:absolute;
+
+  left:50%;
+
+  top:50%;
+
+  width:48px;
+
+  height:48px;
+
+  display:grid;
+
+  place-items:center;
+
+  border-radius:50%;
+
+  transform:
+    translate(-50%,-50%);
+
+  border:
+    1px solid
+    rgba(255,255,255,.12);
+
+  background:
+
+    radial-gradient(
+      circle,
+      rgba(46,199,241,.14),
+      rgba(139,234,111,.06) 55%,
+      rgba(4,16,25,.25) 72%
+    );
+
+  box-shadow:
+
+    0 0 24px
+    rgba(46,199,241,.10),
+
+    0 0 32px
+    rgba(139,234,111,.05);
+
+  animation:
+    calcCorePulse
+    3.4s
+    ease-in-out
+    infinite;
+
+}
+
+
+.calc-core span{
+
+  font-size:22px;
+
+  font-weight:950;
+
+  background:
+
+    linear-gradient(
+      135deg,
+      var(--cyan),
+      var(--green)
+    );
+
+  -webkit-background-clip:text;
+
+  background-clip:text;
+
+  color:transparent;
+
+}
+
+
+.calc-dot{
+
+  position:absolute;
+
+  width:6px;
+
+  height:6px;
+
+  border-radius:50%;
+
+  background:
+    var(--cyan);
+
+  box-shadow:
+    0 0 10px
+    rgba(46,199,241,.8);
+
+  animation:
+    calcDotPulse
+    2.7s
+    ease-in-out
+    infinite;
+
+}
+
+
+.calc-dot.dot-one{
+
+  left:13px;
+
+  top:46px;
+
+}
+
+
+.calc-dot.dot-two{
+
+  right:14px;
+
+  top:30px;
+
+  background:
+    var(--green);
+
+  box-shadow:
+    0 0 10px
+    rgba(139,234,111,.75);
+
+  animation-delay:.7s;
+
+}
+
+
+.calc-dot.dot-three{
+
+  right:26px;
+
+  bottom:18px;
+
+  animation-delay:1.4s;
+
+}
+
+
+@keyframes calcOrbitOne{
+
+  0%,
+  100%{
+
+    transform:
+      translate(-50%,-50%)
+      rotate(-15deg)
+      scale(1);
+
+  }
+
+  50%{
+
+    transform:
+      translate(-50%,-50%)
+      rotate(-9deg)
+      scale(1.04);
+
+  }
+
+}
+
+
+@keyframes calcOrbitTwo{
+
+  0%,
+  100%{
+
+    transform:
+      translate(-50%,-50%)
+      rotate(17deg)
+      scale(1);
+
+  }
+
+  50%{
+
+    transform:
+      translate(-50%,-50%)
+      rotate(11deg)
+      scale(.96);
+
+  }
+
+}
+
+
+@keyframes calcCorePulse{
+
+  0%,
+  100%{
+
+    transform:
+      translate(-50%,-50%)
+      scale(1);
+
+    filter:
+      brightness(.92);
+
+  }
+
+  50%{
+
+    transform:
+      translate(-50%,-50%)
+      scale(1.08);
+
+    filter:
+      brightness(1.15);
+
+  }
+
+}
+
+
+@keyframes calcDotPulse{
+
+  0%,
+  100%{
+
+    opacity:.45;
+
+    transform:
+      scale(.8);
+
+  }
+
+  50%{
+
+    opacity:1;
+
+    transform:
+      scale(1.35);
+
+  }
+
+}
+
+
+/* =========================================
+   LATEST RESEARCH
+========================================= */
+
+.latest-grid{
+
+  display:grid;
+
+  grid-template-columns:
+    1fr 1fr;
+
+  gap:15px;
+
+}
+
+
+.research-card{
+
+  position:relative;
+
+  overflow:hidden;
+
+  min-height:
+    355px;
+
+  padding:
+    27px;
+
+  border:
+    1px solid var(--line);
+
+  border-radius:
+    25px;
+
+  background:
+
+    radial-gradient(
+      circle at 100% 0%,
+      rgba(46,199,241,.06),
+      transparent 36%
+    ),
+
+    linear-gradient(
+      145deg,
+      rgba(255,255,255,.043),
+      rgba(255,255,255,.014)
+    );
+
+  transition:
+    transform .25s ease,
+    border-color .25s ease,
+    box-shadow .25s ease;
+
+}
+
+
+.research-card:hover{
+
+  transform:
+    translateY(-5px);
+
+  border-color:
+    rgba(46,199,241,.34);
+
+  box-shadow:
+    0 25px 60px
+    rgba(0,0,0,.22);
+
+}
+
+
+.research-card.green{
+
+  background:
+
+    radial-gradient(
+      circle at 100% 0%,
+      rgba(139,234,111,.06),
+      transparent 36%
+    ),
+
+    linear-gradient(
+      145deg,
+      rgba(255,255,255,.043),
+      rgba(255,255,255,.014)
+    );
+
+}
+
+
+.research-card.green:hover{
+
+  border-color:
+    rgba(139,234,111,.30);
+
+}
+
+
+.research-card::after{
+
+  content:"";
+
+  position:absolute;
+
+  left:-20%;
+
+  right:-20%;
+
+  bottom:-110px;
+
+  height:170px;
+
+  border-radius:50%;
+
+  border-top:
+    2px solid
+    rgba(46,199,241,.40);
+
+  transform:
+    rotate(-5deg);
+
+  pointer-events:none;
+
+}
+
+
+.research-card.green::after{
+
+  border-color:
+    rgba(139,234,111,.42);
+
+}
+
+
+.research-meta{
+
+  display:flex;
+
+  align-items:center;
+
+  justify-content:space-between;
+
+  gap:12px;
+
+}
+
+
+.research-tag{
+
+  color:
+    var(--cyan);
+
+  font-size:
+    11px;
+
+  font-weight:
+    950;
+
+  letter-spacing:
+    .16em;
+
+  text-transform:
+    uppercase;
+
+}
+
+
+.research-card.green
+.research-tag{
+
+  color:
+    var(--green);
+
+}
+
+
+.research-status{
+
+  padding:
+    6px 10px;
+
+  border-radius:
+    999px;
+
+  color:
+    var(--cyan);
+
+  background:
+    rgba(46,199,241,.07);
+
+  font-size:
+    9px;
+
+  font-weight:
+    950;
+
+}
+
+
+.research-card.green
+.research-status{
+
+  color:
+    var(--green);
+
+  background:
+    rgba(139,234,111,.07);
+
+}
+
+
+.research-title{
+
+  margin:
+    31px 0 0;
+
+  font-size:
+    30px;
+
+  line-height:
+    1.12;
+
+  font-weight:
+    950;
+
+  letter-spacing:
+    -.04em;
+
+}
+
+
+.research-copy{
+
+  margin:
+    12px 0 0;
+
+  max-width:
+    520px;
+
+  color:
+    var(--muted);
+
+  font-size:
+    13px;
+
+  line-height:
+    1.7;
+
+}
+
+
+.research-chart{
+
+  position:absolute;
+
+  right:28px;
+
+  top:118px;
+
+  width:180px;
+
+  height:85px;
+
+  opacity:.55;
+
+  pointer-events:none;
+
+}
+
+
+.chart-bars{
+
+  position:absolute;
+
+  right:0;
+
+  bottom:0;
+
+  display:flex;
+
+  align-items:flex-end;
+
+  gap:5px;
+
+  height:55px;
+
+}
+
+
+.chart-bars i{
+
+  display:block;
+
+  width:8px;
+
+  border-radius:
+    2px 2px 0 0;
+
+  background:
+    rgba(46,199,241,.35);
+
+  animation:
+    chartBar 3s ease-in-out infinite;
+
+}
+
+
+.green
+.chart-bars i{
+
+  background:
+    rgba(139,234,111,.35);
+
+}
+
+
+.chart-bars i:nth-child(1){
+  height:18px;
+}
+
+
+.chart-bars i:nth-child(2){
+  height:26px;
+  animation-delay:.25s;
+}
+
+
+.chart-bars i:nth-child(3){
+  height:22px;
+  animation-delay:.5s;
+}
+
+
+.chart-bars i:nth-child(4){
+  height:38px;
+  animation-delay:.75s;
+}
+
+
+.chart-bars i:nth-child(5){
+  height:31px;
+  animation-delay:1s;
+}
+
+
+.chart-bars i:nth-child(6){
+  height:50px;
+  animation-delay:1.25s;
+}
+
+
+@keyframes chartBar{
+
+  0%,
+  100%{
+    transform:scaleY(.75);
+  }
+
+  50%{
+    transform:scaleY(1);
+  }
+
+}
+
+
+.chart-line{
+
+  position:absolute;
+
+  inset:0;
+
+}
+
+
+.chart-line span{
+
+  position:absolute;
+
+  height:2px;
+
+  background:
+    var(--cyan);
+
+  transform-origin:
+    left center;
+
+  box-shadow:
+    0 0 8px
+    rgba(46,199,241,.4);
+
+}
+
+
+.green
+.chart-line span{
+
+  background:
+    var(--green);
+
+  box-shadow:
+    0 0 8px
+    rgba(139,234,111,.35);
+
+}
+
+
+.chart-line span:nth-child(1){
+
+  left:0;
+  top:60px;
+  width:34px;
+  transform:rotate(-18deg);
+
+}
+
+
+.chart-line span:nth-child(2){
+
+  left:32px;
+  top:50px;
+  width:32px;
+  transform:rotate(16deg);
+
+}
+
+
+.chart-line span:nth-child(3){
+
+  left:62px;
+  top:59px;
+  width:36px;
+  transform:rotate(-29deg);
+
+}
+
+
+.chart-line span:nth-child(4){
+
+  left:93px;
+  top:42px;
+  width:39px;
+  transform:rotate(19deg);
+
+}
+
+
+.chart-line span:nth-child(5){
+
+  left:129px;
+  top:55px;
+  width:44px;
+  transform:rotate(-24deg);
+
+}
+
+
+.research-values{
+
+  position:relative;
+
+  z-index:2;
+
+  display:grid;
+
+  grid-template-columns:
+    repeat(3,1fr);
+
+  gap:10px;
+
+  margin-top:
+    34px;
+
+}
+
+
+.research-value{
+
+  padding-top:
+    12px;
+
+  border-top:
+    1px solid var(--line2);
+
+}
+
+
+.research-value span{
+
+  display:block;
+
+  color:
+    var(--muted2);
+
+  font-size:
+    8px;
+
+  font-weight:
+    950;
+
+  letter-spacing:
+    .08em;
+
+  text-transform:
+    uppercase;
+
+}
+
+
+.research-value strong{
+
+  display:block;
+
+  margin-top:
+    5px;
+
+  font-size:
+    18px;
+
+  font-weight:
+    950;
+
+}
+
+
+.research-open{
+
+  position:relative;
+
+  z-index:3;
+
+  display:inline-flex;
+
+  align-items:center;
+
+  gap:7px;
+
+  margin-top:
+    26px;
+
+  color:white;
+
+  font-size:
+    12px;
+
+  font-weight:
+    950;
+
+}
+
+
+.research-open span{
+
+  color:
+    var(--cyan);
+
+  font-size:
+    18px;
+
+  transition:
+    transform .2s ease;
+
+}
+
+
+.research-card:hover
+.research-open span{
+
+  transform:
+    translateX(4px);
+
+}
+
+
+.research-card.green
+.research-open span{
+
+  color:
+    var(--green);
+
+}
+
+
+/* =========================================
+   THOUGHTS FEATURE
+========================================= */
+
+.thought-feature{
+
+  margin-top:
+    15px;
+
+  display:grid;
+
+  grid-template-columns:
+    .72fr 1.28fr;
+
+  gap:0;
+
+  overflow:hidden;
+
+  border:
+    1px solid
+    rgba(139,234,111,.17);
+
+  border-radius:
+    26px;
+
+  background:
+
+    linear-gradient(
+      115deg,
+      rgba(46,199,241,.045),
+      rgba(255,255,255,.015),
+      rgba(139,234,111,.055)
+    );
+
+}
+
+
+.thought-feature-visual{
+
+  position:relative;
+
+  min-height:
+    275px;
+
+  display:flex;
+
+  align-items:center;
+
+  justify-content:center;
+
+  overflow:hidden;
+
+  border-right:
+    1px solid var(--line2);
+
+}
+
+
+.thought-orbit{
+
+  position:absolute;
+
+  width:300px;
+
+  height:105px;
+
+  border:
+    1px solid
+    rgba(46,199,241,.24);
+
+  border-radius:50%;
+
+  transform:
+    rotate(-14deg);
+
+  animation:
+    thoughtOrbit1 8s
+    ease-in-out infinite;
+
+}
+
+
+.thought-orbit.two{
+
+  width:280px;
+
+  height:100px;
+
+  transform:
+    rotate(17deg);
+
+  border-color:
+    rgba(139,234,111,.20);
+
+  animation:
+    thoughtOrbit2 9s
+    ease-in-out infinite;
+
+}
+
+
+@keyframes thoughtOrbit1{
+
+  0%,
+  100%{
+    transform:
+      rotate(-14deg)
+      scale(1);
+  }
+
+  50%{
+    transform:
+      rotate(-10deg)
+      scale(1.03);
+  }
+
+}
+
+
+@keyframes thoughtOrbit2{
+
+  0%,
+  100%{
+    transform:
+      rotate(17deg)
+      scale(1);
+  }
+
+  50%{
+    transform:
+      rotate(13deg)
+      scale(.97);
+  }
+
+}
+
+
+.thought-core{
+
+  position:relative;
+
+  z-index:4;
+
+  width:112px;
+
+  height:112px;
+
+  display:grid;
+
+  place-items:center;
+
+  border-radius:50%;
+
+  border:
+    1px solid
+    rgba(46,199,241,.18);
+
+  background:
+
+    radial-gradient(
+      circle,
+      rgba(46,199,241,.09),
+      rgba(139,234,111,.025) 55%,
+      transparent 72%
+    );
+
+  box-shadow:
+    0 0 45px
+    rgba(46,199,241,.055);
+
+}
+
+
+.core-dot{
+
+  width:18px;
+
+  height:18px;
+
+  border-radius:50%;
+
+  background:
+
+    linear-gradient(
+      135deg,
+      var(--cyan),
+      var(--green)
+    );
+
+  box-shadow:
+
+    0 0 18px
+    rgba(46,199,241,.45),
+
+    0 0 34px
+    rgba(139,234,111,.18);
+
+  animation:
+    corePulse 3.2s
+    ease-in-out infinite;
+
+}
+
+
+.core-ring{
+
+  position:absolute;
+
+  inset:19px;
+
+  border-radius:50%;
+
+  border:
+    1px solid
+    rgba(46,199,241,.14);
+
+}
+
+
+.core-ring.ring-two{
+
+  inset:32px;
+
+  border-color:
+    rgba(139,234,111,.15);
+
+}
+
+
+@keyframes corePulse{
+
+  0%,
+  100%{
+    transform:scale(1);
+    opacity:.78;
+  }
+
+  50%{
+    transform:scale(1.28);
+    opacity:1;
+  }
+
+}
+
+
+.data-point{
+
+  position:absolute;
+
+  z-index:5;
+
+  width:7px;
+
+  height:7px;
+
+  border-radius:50%;
+
+  background:
+    var(--cyan);
+
+  box-shadow:
+    0 0 12px
+    rgba(46,199,241,.8);
+
+  animation:
+    dataPulse 2.8s
+    ease-in-out infinite;
+
+}
+
+
+.point-one{
+
+  left:29%;
+
+  top:35%;
+
+}
+
+
+.point-two{
+
+  right:28%;
+
+  top:43%;
+
+  background:
+    var(--green);
+
+  box-shadow:
+    0 0 12px
+    rgba(139,234,111,.7);
+
+  animation-delay:.8s;
+
+}
+
+
+.point-three{
+
+  left:42%;
+
+  bottom:25%;
+
+  animation-delay:1.5s;
+
+}
+
+
+@keyframes dataPulse{
+
+  0%,
+  100%{
+    opacity:.45;
+    transform:scale(.8);
+  }
+
+  50%{
+    opacity:1;
+    transform:scale(1.35);
+  }
+
+}
+
+
+.research-label{
+
+  position:absolute;
+
+  z-index:4;
+
+  padding:
+    5px 8px;
+
+  border:
+    1px solid
+    rgba(255,255,255,.08);
+
+  border-radius:999px;
+
+  background:
+    rgba(5,23,34,.68);
+
+  color:
+    var(--muted2);
+
+  font-size:7px;
+
+  font-weight:950;
+
+  letter-spacing:.13em;
+
+  backdrop-filter:
+    blur(8px);
+
+}
+
+
+.label-one{
+
+  left:21%;
+
+  top:27%;
+
+  color:
+    var(--cyan);
+
+}
+
+
+.label-two{
+
+  right:20%;
+
+  top:32%;
+
+  color:
+    var(--green);
+
+}
+
+
+.label-three{
+
+  right:24%;
+
+  bottom:23%;
+
+}
+
+
+.thought-feature-copy{
+
+  padding:
+    34px;
+
+}
+
+
+.thought-kicker{
+
+  color:
+    var(--green);
+
+  font-size:
+    10px;
+
+  font-weight:
+    950;
+
+  letter-spacing:
+    .15em;
+
+  text-transform:
+    uppercase;
+
+}
+
+
+.thought-title{
+
+  margin-top:
+    11px;
+
+  font-size:
+    29px;
+
+  line-height:
+    1.12;
+
+  font-weight:
+    950;
+
+  letter-spacing:
+    -.04em;
+
+}
+
+
+.thought-copy{
+
+  margin-top:
+    12px;
+
+  max-width:
+    620px;
+
+  color:
+    var(--muted);
+
+  font-size:
+    13px;
+
+  line-height:
+    1.7;
+
+}
+
+
+.thought-link{
+
+  display:inline-flex;
+
+  margin-top:
+    20px;
+
+  color:white;
+
+  font-size:
+    12px;
+
+  font-weight:
+    950;
+
+}
+
+
+.thought-link span{
+
+  margin-left:
+    7px;
+
+  color:
+    var(--green);
+
+}
+
+
+/* =========================================
+   FRAMEWORK
+========================================= */
+
+.framework{
+
+  margin-top:
+    72px;
+
+  padding:
+    26px 30px;
+
+  display:flex;
+
+  align-items:center;
+
+  justify-content:space-between;
+
+  gap:28px;
+
+  border:
+    1px solid
+    rgba(46,199,241,.18);
+
+  border-radius:
+    25px;
+
+  background:
+
+    linear-gradient(
+      110deg,
+      rgba(46,199,241,.06),
+      rgba(255,255,255,.018),
+      rgba(139,234,111,.05)
+    );
+
+}
+
+
+.framework-kicker{
+
+  color:
+    var(--cyan);
+
+  font-size:
+    9px;
+
+  font-weight:
+    950;
+
+  letter-spacing:
+    .16em;
+
+  text-transform:
+    uppercase;
+
+}
+
+
+.framework-title{
+
+  margin-top:
+    7px;
+
+  font-size:
+    21px;
+
+  font-weight:
+    950;
+
+}
+
+
+.framework-flow{
+
+  display:flex;
+
+  align-items:center;
+
+  flex-wrap:wrap;
+
+  gap:10px;
+
+}
+
+
+.framework-step{
+
+  font-size:
+    10px;
+
+  font-weight:
+    950;
+
+  letter-spacing:
+    .09em;
+
+}
+
+
+.framework-step:first-child{
+  color:var(--cyan);
+}
+
+
+.framework-step:last-child{
+  color:var(--green);
+}
+
+
+.framework-arrow{
+
+  color:
+    rgba(255,255,255,.30);
+
+}
+
+
+/* =========================================
+   ACCOUNT STRIP
+========================================= */
+
+.account-strip{
+
+  margin-top:
+    16px;
+
+  display:flex;
+
+  align-items:center;
+
+  justify-content:space-between;
+
+  gap:24px;
+
+  padding:
+    23px 26px;
+
+  border:
+    1px solid var(--line);
+
+  border-radius:
+    23px;
+
+  background:
+    rgba(255,255,255,.022);
+
+}
+
+
+.account-label{
+
+  color:
+    var(--muted2);
+
+  font-size:
+    9px;
+
+  font-weight:
+    950;
+
+  letter-spacing:
+    .14em;
+
+  text-transform:
+    uppercase;
+
+}
+
+
+.account-title{
+
+  margin-top:
+    5px;
+
+  font-size:
+    18px;
+
+  font-weight:
+    950;
+
+}
+
+
+.account-actions{
+
+  display:flex;
+
+  flex-wrap:wrap;
+
+  gap:9px;
+
+}
+
+
+.account-btn{
+
+  padding:
+    10px 13px;
+
+  border:
+    1px solid var(--line);
+
+  border-radius:
+    12px;
+
+  background:
+    rgba(255,255,255,.025);
+
+  color:white;
+
+  font-size:
+    11px;
+
+  font-weight:
+    900;
+
+}
+
+
+.account-btn.primary{
+
+  color:#041019;
+
+  border-color:
+    transparent;
+
+  background:
+
+    linear-gradient(
+      135deg,
+      var(--cyan),
+      var(--green)
+    );
+
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.footer{
+
+  margin-top:
+    30px;
+
+  padding-top:
+    21px;
+
+  display:flex;
+
+  justify-content:space-between;
+
+  gap:20px;
+
+  border-top:
+    1px solid var(--line);
+
+  color:
+    var(--muted2);
+
+  font-size:
+    11px;
+
+  line-height:
+    1.6;
+
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media(max-width:1000px){
+
+  .hero{
+
+    grid-template-columns:
+      1fr;
+
+  }
+
+
+  .hero-visual{
+
+    min-height:
+      430px;
+
+  }
+
+
+  .modules{
+
+    grid-template-columns:
+      1fr 1fr;
+
+  }
+
+
+  .module.thoughts,
+  .module.calculator-tool{
+
+    grid-column:auto;
+
+  }
+
+}
+
+
+@media(max-width:760px){
+
+  .page{
+
+    width:
+      calc(100% - 16px);
+
+  }
+
+
+  .topbar{
+
+    position:relative;
+
+    top:0;
+
+    flex-direction:
+      column;
+
+    align-items:
+      flex-start;
+
+  }
+
+
+  .nav{
+
+    width:100%;
+
+    overflow-x:auto;
+
+  }
+
+
+  .nav a{
+
+    white-space:nowrap;
+
+  }
+
+
+  .brand-name{
+
+    display:none;
+
+  }
+
+
+  .hero-copy-wrap{
+
+    padding:
+      37px 24px;
+
+  }
+
+
+  .hero-title{
+
+    font-size:
+      62px;
+
+  }
+
+
+  .eyebrow{
+
+    font-size:
+      11px;
+
+  }
+
+
+  .hero-visual{
+
+    min-height:
+      360px;
+
+  }
+
+
+  .modules{
+
+    grid-template-columns:
+      1fr;
+
+  }
+
+
+  .module.thoughts,
+  .module.calculator-tool{
+
+    grid-column:auto;
+
+  }
+
+
+  .latest-grid{
+
+    grid-template-columns:
+      1fr;
+
+  }
+
+
+  .research-chart{
+
+    opacity:.28;
+
+    right:18px;
+
+  }
+
+
+  .thought-feature{
+
+    grid-template-columns:
+      1fr;
+
+  }
+
+
+  .thought-feature-visual{
+
+    min-height:
+      220px;
+
+    border-right:none;
+
+    border-bottom:
+      1px solid var(--line2);
+
+  }
+
+
+  .section-head{
+
+    flex-direction:
+      column;
+
+    align-items:
+      flex-start;
+
+  }
+
+
+  .framework{
+
+    flex-direction:
+      column;
+
+    align-items:
+      flex-start;
+
+  }
+
+
+  .account-strip{
+
+    flex-direction:
+      column;
+
+    align-items:
+      flex-start;
+
+  }
+
+
+  .footer{
+
+    flex-direction:
+      column;
+
+  }
+
+}
+
+
+.space-personal{display:inline-flex;align-items:center;gap:8px;min-width:0;max-width:100%;color:var(--muted);font-size:13px;}
+.space-personal:hover{color:var(--cyan);}
+.space-avatar{display:grid;place-items:center;width:30px;height:30px;flex:0 0 30px;border-radius:50%;background:#143846;color:#041019;font-weight:950;}
+.space-personal-text{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+.profile-link.personalized{color:#041019;font-weight:950;}
+
+/* ===== Vikundey Space · premium motion / Nov 2026 ===== */
+.hero{isolation:isolate}
+.hero-visual{isolation:isolate;perspective:900px;background:radial-gradient(ellipse at 62% 72%,rgba(46,199,241,.1),transparent 55%)}
+.space-aura{position:absolute;inset:-18%;z-index:-2;pointer-events:none;filter:blur(36px);opacity:.82;background:radial-gradient(ellipse at 60% 57%,rgba(46,199,241,.18),transparent 44%),radial-gradient(ellipse at 85% 82%,rgba(139,234,111,.12),transparent 43%);animation:spaceAuroraBreath 11s ease-in-out infinite alternate}
+@keyframes spaceAuroraBreath{to{transform:translate(-15px,14px) scale(1.15);opacity:.65}}
+.hero-holo-stage{position:absolute;width:520px;height:520px;bottom:-110px;right:-115px;pointer-events:none;z-index:1;filter:drop-shadow(0 0 20px rgba(46,199,241,.16))}
+.holo-earth{position:absolute;inset:0;width:100%;height:100%;filter:drop-shadow(0 0 19px rgba(46,199,241,.24));animation:holoHover 8s ease-in-out infinite}
+.earth-land{transform-origin:260px 254px;animation:earthDrift 35s ease-in-out infinite alternate}
+@keyframes earthDrift{to{transform:translateX(13px) scale(.98)}}
+@keyframes holoHover{50%{transform:translateY(-8px)}}
+.holo-orbit{position:absolute;left:4%;top:40%;width:95%;height:28%;border-radius:50%;border:1.6px solid rgba(46,199,241,.53);box-shadow:0 0 22px rgba(46,199,241,.13),inset 0 0 12px rgba(46,199,241,.08);transform:rotate(-22deg);animation:orbitTraverseA 12s ease-in-out infinite}
+.holo-orbit i{position:absolute;left:18%;top:2%;width:8px;height:8px;border-radius:50%;background:#dcfffa;box-shadow:0 0 17px #2ec7f1,0 0 30px #2ec7f1}
+.holo-orbit-two{border-color:rgba(139,234,111,.55);box-shadow:0 0 23px rgba(139,234,111,.13);transform:rotate(18deg);animation:orbitTraverseB 14s ease-in-out infinite}
+.holo-orbit-two i{left:77%;background:#c7ffac;box-shadow:0 0 18px #8bea6f}
+.holo-orbit-three{left:12%;top:18%;width:72%;height:58%;border-width:1px;border-color:rgba(46,199,241,.25);transform:rotate(65deg);animation:orbitTraverseC 16s ease-in-out infinite}
+.holo-orbit-three i{width:5px;height:5px;left:60%}
+@keyframes orbitTraverseA{50%{transform:rotate(-17deg) translateX(-7px)}}
+@keyframes orbitTraverseB{50%{transform:rotate(23deg) translateX(7px)}}
+@keyframes orbitTraverseC{50%{transform:rotate(75deg)}}
+.holo-floor,.holo-beam,.holo-pedestal{position:absolute;pointer-events:none}
+.holo-floor{left:18%;bottom:4%;width:77%;height:21%;border-radius:50%;border:1px solid rgba(46,199,241,.22);transform:rotate(-6deg);box-shadow:0 0 30px rgba(46,199,241,.14)}
+.floor-b{left:28%;bottom:8%;width:58%;height:13%;border-color:rgba(139,234,111,.35)}
+.holo-pedestal{left:40%;bottom:11%;width:43%;height:5%;border-radius:50%;background:rgba(53,237,226,.3);filter:blur(14px);box-shadow:0 0 40px rgba(46,199,241,.35);animation:pedestalPulse 5s ease-in-out infinite}
+@keyframes pedestalPulse{50%{opacity:.45;transform:scale(1.12)}}
+.holo-beam{left:39%;bottom:12%;width:47%;height:60%;background:linear-gradient(0deg,rgba(46,199,241,.05),transparent);clip-path:polygon(40% 100%,60% 100%,100% 0,0 0)}
+.hero-visual .market-bars{z-index:3;top:54px;right:36px;opacity:.6}
+.hero-visual .market-bars span{animation:heroBarPulse 3.6s ease-in-out infinite alternate;animation-delay:calc(var(--bar-i,1)*-.36s)}
+.hero-visual .market-bars span:nth-child(1){--bar-i:1}.hero-visual .market-bars span:nth-child(2){--bar-i:2}.hero-visual .market-bars span:nth-child(3){--bar-i:3}.hero-visual .market-bars span:nth-child(4){--bar-i:4}.hero-visual .market-bars span:nth-child(5){--bar-i:5}.hero-visual .market-bars span:nth-child(6){--bar-i:6}
+@keyframes heroBarPulse{to{filter:brightness(1.55);transform:scaleY(.73);opacity:.5}}
+.hero-growth-line{position:absolute;width:320px;top:26px;right:5px;z-index:4;overflow:visible;pointer-events:none}
+.growth-shadow{stroke:#2ec7f1;stroke-width:10;opacity:.16;fill:none;filter:blur(5px);stroke-dasharray:440;stroke-dashoffset:440;animation:slowGrowthReveal 18s linear infinite}
+.growth-path{stroke:url(#spaceGrowthGradient);stroke-width:3;fill:none;stroke-linecap:round;stroke-dasharray:440;stroke-dashoffset:440;animation:slowGrowthReveal 18s linear infinite}
+.growth-node{fill:#d9fff2;filter:drop-shadow(0 0 6px #8bea6f);opacity:0;animation:slowGrowthEnd 18s linear infinite}
+@keyframes slowGrowthReveal{0%{stroke-dashoffset:440}82%,100%{stroke-dashoffset:0}}
+@keyframes slowGrowthEnd{0%,79%{opacity:0}83%,96%{opacity:1}100%{opacity:.4}}
+.hero-visual .visual-card{z-index:5;animation:none;transform:translateY(0);background:linear-gradient(145deg,rgba(8,40,54,.85),rgba(6,25,36,.76));border-color:rgba(64,219,218,.30);box-shadow:0 18px 55px rgba(0,0,0,.25),inset 0 1px 0 rgba(255,255,255,.1),0 0 22px rgba(46,199,241,.08);transition:transform .65s cubic-bezier(.2,.75,.25,1),border-color .45s,box-shadow .65s}
+.hero-visual .visual-card:hover{transform:translateY(-7px) scale(1.02);border-color:rgba(139,234,111,.55);box-shadow:0 22px 60px rgba(0,0,0,.27),0 0 24px rgba(139,234,111,.14)}
+.hero-visual .visual-card.one{top:122px;left:10px}.hero-visual .visual-card.two{right:12px;top:295px}
+.hero-holo-tag{position:absolute;z-index:4;border:1px solid rgba(82,223,228,.23);border-radius:999px;padding:7px 11px;background:rgba(2,21,30,.75);color:#caf5f5;font-size:10px;font-weight:850;letter-spacing:.1em;box-shadow:0 0 22px rgba(46,199,241,.075);backdrop-filter:blur(8px)}
+.hero-tag-labor{top:245px;left:32px}.hero-tag-fed{top:250px;right:18px}.hero-tag-risk{bottom:90px;left:24px}
+.research-card{isolation:isolate}
+.research-chart{opacity:.76;top:130px;transition:transform .5s ease,opacity .5s ease;filter:drop-shadow(0 0 5px rgba(46,199,241,.21))}
+.research-card:hover .research-chart{opacity:1;transform:translateY(-6px) scale(1.035)}
+.research-card.green .research-chart{filter:drop-shadow(0 0 5px rgba(139,234,111,.22))}
+.research-chart .chart-glow{position:absolute;inset:30% 0 0;background:radial-gradient(ellipse,rgba(46,199,241,.15),transparent 70%);animation:miniChartBreath 6s ease-in-out infinite}
+.research-card.green .chart-glow{background:radial-gradient(ellipse,rgba(139,234,111,.15),transparent 70%)}
+@keyframes miniChartBreath{50%{transform:scale(1.2);opacity:.35}}
+.research-chart .chart-line{animation:miniLineWave 6s ease-in-out infinite}
+@keyframes miniLineWave{50%{transform:translateY(-4px)}}
+.research-chart .chart-bars i{animation-duration:3.5s;transform-origin:bottom}
+.thought-feature-visual{isolation:isolate;background:radial-gradient(ellipse at center,rgba(46,199,241,.095),transparent 62%)}
+.thought-halo{position:absolute;width:250px;height:250px;border-radius:50%;background:radial-gradient(circle,rgba(46,199,241,.22),rgba(139,234,111,.06) 35%,transparent 70%);filter:blur(16px);animation:thoughtHaloBreath 6s ease-in-out infinite}
+@keyframes thoughtHaloBreath{50%{transform:scale(1.25);opacity:.56}}
+.thought-scan{position:absolute;inset:6%;border-radius:50%;border:1px solid rgba(46,199,241,.06);animation:thoughtScanTurn 23s linear infinite}
+.thought-scan::before,.thought-scan::after{content:"";position:absolute;left:50%;top:0;height:100%;border-left:1px solid rgba(46,199,241,.08)}
+.thought-scan::after{transform:rotate(90deg)}@keyframes thoughtScanTurn{to{transform:rotate(360deg)}}
+.thought-feature .thought-orbit{border-width:1.5px;filter:drop-shadow(0 0 8px rgba(46,199,241,.25))}
+.thought-feature .thought-orbit.two{filter:drop-shadow(0 0 8px rgba(139,234,111,.25))}
+.thought-feature .thought-core{box-shadow:0 0 35px rgba(46,199,241,.12),inset 0 0 25px rgba(46,199,241,.06)}
+/* Entrance effects never hide content until JS opt-in */
+.space-motion-on .space-reveal{opacity:0;transform:translateY(24px);transition:opacity .85s ease,transform .85s cubic-bezier(.2,.72,.22,1);transition-delay:var(--reveal-delay,0ms)}
+.space-motion-on .space-reveal.space-visible{opacity:1;transform:none}
+@media(max-width:1000px){.hero-holo-stage{right:calc(50% - 305px);bottom:-145px}.hero-visual .visual-card.one{left:12%}.hero-visual .visual-card.two{right:10%}.hero-growth-line{right:11%}}
+@media(max-width:760px){.hero-holo-stage{transform:scale(.7);transform-origin:center bottom;right:calc(50% - 260px);bottom:-150px}.hero-visual .visual-card{width:155px;padding:12px}.hero-visual .visual-card.one{top:80px;left:5px}.hero-visual .visual-card.two{top:215px;right:5px}.hero-holo-tag{font-size:8px;padding:5px 7px}.hero-tag-labor{top:174px;left:7px}.hero-tag-fed{top:177px;right:7px}.hero-tag-risk{bottom:35px;left:7px}.hero-growth-line{top:14px;right:5px;width:225px}.research-chart{opacity:.38;top:140px}}
+@media(prefers-reduced-motion:reduce){.space-aura,.holo-earth,.earth-land,.holo-orbit,.holo-pedestal,.hero-growth-line .growth-path,.hero-growth-line .growth-shadow,.growth-node,.research-chart .chart-glow,.research-chart .chart-line,.thought-halo,.thought-scan{animation:none!important}.growth-path,.growth-shadow{stroke-dashoffset:0!important}.growth-node{opacity:1!important}.hero-visual .visual-card{transition:none!important}.space-motion-on .space-reveal{opacity:1!important;transform:none!important;transition:none!important}}
+
+
+/* =========================================================
+   LATEST RESEARCH · LUMINOUS EDITORIAL
+   Bright atmospheric glow + long slow light sweep.
+   No mini charts. No bouncing cards.
+   ========================================================= */
+.research-card{
+  --card-rgb:46,199,241;
+  isolation:isolate;
+  background:
+    radial-gradient(ellipse 64% 74% at 92% 15%,rgba(var(--card-rgb),.105),transparent 79%),
+    radial-gradient(ellipse 62% 66% at 8% 96%,rgba(var(--card-rgb),.065),transparent 78%),
+    linear-gradient(145deg,rgba(255,255,255,.047),rgba(255,255,255,.010));
+  border:1px solid rgba(var(--card-rgb),.25);
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.065),
+    inset 0 0 55px rgba(var(--card-rgb),.027),
+    0 18px 60px rgba(0,0,0,.22),
+    0 0 36px rgba(var(--card-rgb),.045);
+  transform:none;
+  transition:border-color .8s ease,box-shadow .8s ease,background .8s ease;
+  animation:researchAtmosphere 13s ease-in-out infinite alternate;
+}
+.research-card.green{
+  --card-rgb:139,234,111;
+  background:
+    radial-gradient(ellipse 64% 74% at 92% 15%,rgba(var(--card-rgb),.105),transparent 79%),
+    radial-gradient(ellipse 62% 66% at 8% 96%,rgba(var(--card-rgb),.065),transparent 78%),
+    linear-gradient(145deg,rgba(255,255,255,.047),rgba(255,255,255,.010));
+}
+@keyframes researchAtmosphere{
+  0%{box-shadow:inset 0 1px 0 rgba(255,255,255,.055),inset 0 0 45px rgba(var(--card-rgb),.019),0 18px 60px rgba(0,0,0,.22),0 0 20px rgba(var(--card-rgb),.028)}
+  100%{box-shadow:inset 0 1px 0 rgba(255,255,255,.075),inset 0 0 70px rgba(var(--card-rgb),.050),0 18px 60px rgba(0,0,0,.22),0 0 52px rgba(var(--card-rgb),.105)}
+}
+.research-card.green{animation-delay:-6.5s}
+.research-card::before{
+  content:"";
+  pointer-events:none;
+  position:absolute;
+  top:0;
+  left:-42%;
+  width:42%;
+  height:2px;
+  background:linear-gradient(90deg,transparent,rgba(var(--card-rgb),.1) 9%,rgba(var(--card-rgb),.95) 50%,rgba(var(--card-rgb),.1) 91%,transparent);
+  box-shadow:0 0 16px 2px rgba(var(--card-rgb),.35),0 0 40px rgba(var(--card-rgb),.15);
+  opacity:.75;
+  animation:researchLightSweep 16s linear infinite;
+}
+.research-card.green::before{animation-delay:-8s}
+@keyframes researchLightSweep{
+  0%{left:-42%;opacity:0}
+  12%{opacity:.85}
+  72%{opacity:.85}
+  86%,100%{left:105%;opacity:0}
+}
+/* The lower architectural curve remains subtle and static. */
+.research-card::after,.research-card.green::after{
+  opacity:.32;
+  border-top-width:1px;
+  border-color:rgba(var(--card-rgb),.32);
+  transition:opacity .7s ease;
+}
+.research-card:hover,.research-card.green:hover{
+  transform:none;
+  animation-play-state:paused;
+  border-color:rgba(var(--card-rgb),.64);
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.10),
+    inset 0 0 88px rgba(var(--card-rgb),.10),
+    0 25px 70px rgba(0,0,0,.30),
+    0 0 48px rgba(var(--card-rgb),.18),
+    0 0 3px rgba(var(--card-rgb),.6);
+}
+.research-card:hover::after{opacity:.65}
+.research-card:hover::before{animation-play-state:paused;opacity:1}
+.research-card .research-title,
+.research-card .research-copy,
+.research-card .research-meta,
+.research-card .research-values,
+.research-card .research-open{position:relative;z-index:2}
+.research-card .research-title{max-width:100%}
+.research-card .research-copy{max-width:510px}
+.research-card:focus-within{
+  border-color:rgba(var(--card-rgb),.65);
+  outline:2px solid rgba(var(--card-rgb),.45);
+  outline-offset:3px;
+}
+@media (prefers-reduced-motion:reduce){
+  .research-card,.research-card.green,.research-card::before,.research-card.green::before{
+    animation:none!important;
+    transition:none!important;
+  }
+}
+
+
+/* LATEST THOUGHTS · three responsive editorial cards */
+.thoughts-latest-grid{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:15px;
+  margin-top:15px;
+}
+.thoughts-latest-grid .latest-thought-card{
+  margin:0;
+  min-width:0;
+  display:flex;
+  flex-direction:column;
+  position:relative;
+  isolation:isolate;
+  transition:border-color .35s ease,box-shadow .35s ease,transform .35s ease;
+}
+.thoughts-latest-grid .latest-thought-card[href]:hover,
+.thoughts-latest-grid .latest-thought-card[href]:focus-visible{
+  border-color:rgba(139,234,111,.48);
+  box-shadow:0 20px 50px rgba(0,0,0,.24),0 0 28px rgba(46,199,241,.09);
+}
+.thoughts-latest-grid .latest-thought-card:focus-visible{
+  outline:2px solid var(--cyan);
+  outline-offset:3px;
+}
+.thoughts-latest-grid .thought-feature-visual{
+  min-height:180px;
+  height:180px;
+  flex:0 0 180px;
+  border-right:0;
+  border-bottom:1px solid var(--line2);
+}
+.thoughts-latest-grid .thought-orbit{width:min(80%,265px);height:88px;}
+.thoughts-latest-grid .thought-orbit.two{width:min(75%,245px);height:82px;}
+.thoughts-latest-grid .thought-core{width:90px;height:90px;}
+.thoughts-latest-grid .thought-feature-copy{
+  display:flex;
+  flex-direction:column;
+  flex:1;
+  padding:24px;
+}
+.thoughts-latest-grid .thought-title{font-size:clamp(20px,2vw,25px);margin:12px 0 0;}
+.thoughts-latest-grid .thought-copy{margin:12px 0 20px;}
+.thoughts-latest-grid .thought-link{margin-top:auto;align-items:center;}
+.thoughts-latest-grid .thought-link span{transition:transform .25s ease;}
+.thoughts-latest-grid a[href]:hover .thought-link span{transform:translateX(4px);}
+.thought-art{position:relative;width:100%;height:100%;max-width:300px;z-index:2;pointer-events:none;}
+.art-pulse{animation:latestArtPulse 3.8s ease-in-out infinite;transform-box:fill-box;transform-origin:center;}
+@keyframes latestArtPulse{50%{opacity:.45;transform:scale(1.3);}}
+.thoughts-latest-grid.is-locked{opacity:.48;}
+.thoughts-latest-grid.is-locked .latest-thought-card{cursor:default;}
+@media(max-width:1000px){
+  .thoughts-latest-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+}
+@media(max-width:620px){
+  .thoughts-latest-grid{grid-template-columns:1fr;}
+}
+@media(prefers-reduced-motion:reduce){
+  .thoughts-latest-grid .latest-thought-card,.thoughts-latest-grid .thought-link span{transition:none!important;}
+  .thoughts-latest-grid .art-pulse,.thoughts-latest-grid .thought-orbit,.thoughts-latest-grid .core-dot,.thoughts-latest-grid .data-point{animation:none!important;}
+}
+
+</style>
+
 </head>
+
 
 <body>
 
 
-  <!-- NAVIGATION -->
+<div class="page">
 
-  <nav class="site-nav">
+
+<header class="topbar">
+
+
+  <a
+    class="brand"
+    href="/"
+  >
+
+    <img
+      src="../logo.png"
+      alt="vikundey.crypto"
+    >
+
+    <div class="brand-name">
+      vikundey.crypto
+    </div>
+
+  </a>
+
+
+  <nav class="nav">
 
     <a
-      class="site-brand"
       href="/space/"
+      class="active"
     >
-     <img
-  class="site-brand-logo"
-  src="/logo.png"
-  alt="vikundey.crypto logo"
-/>
-      <span>vikundey.crypto</span>
+      Головна
     </a>
 
+    <a href="/nfp/access/">
+      NFP
+    </a>
 
-    <div class="site-links">
+    <a href="/cpi/access/">
+      CPI
+    </a>
 
-      <a href="/space/">
-        Головна
-      </a>
+    <a
+      href="/thoughts/access/"
+      id="navThoughts"
+    >
+      Thoughts
+    </a>
 
-      <a class="active" href="/nfp/access/">
-        NFP
-      </a>
+    <a href="/calculator/">
+      Calculator
+    </a>
 
-      <a href="/cpi/access/">
-        CPI
-      </a>
-
-      <a href="/thoughts/access/">
-        Thoughts
-      </a>
-
-      <a href="/calculator/">
-        Calculator
-      </a>
-
-      <a href="/profile/account/" aria-label="Мій профіль">
-        👤
-      </a>
-
-    </div>
+    <a
+      href="/profile/account/"
+      class="profile-link"
+      aria-label="Мій профіль"
+    >
+      👤
+    </a>
 
   </nav>
 
 
-  <main>
+</header>
 
 
-    <!-- HERO -->
+<div
+  class="loading"
+  id="loading"
+>
+  Завантажуємо Vikundey Space…
+</div>
 
-    <section class="hero">
 
-      <div class="wrap hero-grid">
+<div
+  class="error"
+  id="error"
+>
+  Не вдалося завантажити дані профілю.
+</div>
 
-        <div class="hero-main">
 
-          <div class="eyebrow">
-            <span class="dot"></span>
-            NFP · USD
-          </div>
+<div id="spaceContent">
 
-          <h1>
-            Nonfarm
-            <br>
-            <span class="accent">
-              Payrolls
-            </span>
-          </h1>
 
-          <p class="lead">
+<section class="hero">
 
-            Один із головних звітів ринку праці США.
-            NFP допомагає оцінити темпи створення
-            робочих місць, силу економіки
-            та потенційні зміни у політиці ФРС.
 
-          </p>
+  <div class="hero-copy-wrap">
 
-        </div>
 
+    <div class="eyebrow">
 
-        <div class="hero-side">
+      <span class="status-dot"></span>
 
-          <div>
+      Premium Research Environment
 
-            <div class="kicker">
-              Labor Market
-            </div>
+    </div>
 
-            <div class="hero-value accent">
-              NFP
-            </div>
 
-            <p>
+    <h1 class="hero-title">
 
-              Робочі місця → зарплати →
-              споживання → інфляція →
-              очікування щодо ставки ФРС →
-              USD → ризикові активи.
+      <span class="main-word">
+        Vikundey
+      </span>
 
-            </p>
+      <span class="accent">
+        Space
+      </span>
 
-          </div>
+    </h1>
 
-          <div class="hero-footer">
-            vikundey.crypto · Macro Research
-          </div>
 
-        </div>
+    <p class="hero-copy">
 
-      </div>
+      Твій приватний простір для макроекономічного
+      контексту, сценаріїв, архівних досліджень
+      та авторських матеріалів Vikundey.
 
-    </section>
+      Від окремого показника — до цілісного
+      розуміння ринкової картини.
 
+    </p>
 
-    <!-- FUNDAMENTAL -->
 
-    <section>
+    <div class="member-row">
 
-      <div class="wrap">
+      <span
+        class="member-pill green"
+        id="planPill"
+      >
+        Active
+      </span>
 
-        <div class="section-head">
+      <span
+        class="member-pill"
+        id="planLabel"
+      >
+        Vikundey Space
+      </span>
 
-          <div>
-            <div class="kicker">
-              01 · NFP
-            </div>
+      <a class="space-personal" href="/profile/account/" id="personalLink">
+        <span class="space-avatar" id="spaceAvatar" aria-hidden="true">👤</span>
+        <span class="space-personal-text" id="email">Мій профіль</span>
+      </a>
 
-            <h2>
-              Що показує NFP
-            </h2>
-          </div>
+    </div>
 
-          <p>
 
-            Nonfarm Payrolls показує зміну
-            кількості зайнятих у
-            несільськогосподарському секторі США.
-            Разом із безробіттям і зарплатами
-            звіт дає ширше розуміння стану
-            американського ринку праці.
+  </div>
 
-          </p>
 
-        </div>
+  <div class="hero-visual">
 
+    <div class="space-aura" aria-hidden="true"></div>
+    <svg class="hero-growth-line" viewBox="0 0 360 132" aria-hidden="true">
+      <defs><linearGradient id="spaceGrowthGradient" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#2ec7f1"/><stop offset="1" stop-color="#8bea6f"/></linearGradient></defs>
+      <path class="growth-shadow" d="M5 110 C55 103 67 78 100 86 S156 55 197 65 S261 34 298 39 S334 21 354 8"/>
+      <path class="growth-path" d="M5 110 C55 103 67 78 100 86 S156 55 197 65 S261 34 298 39 S334 21 354 8"/>
+      <circle class="growth-node" cx="354" cy="8" r="5"/>
+    </svg>
 
-        <div class="grid-3">
+    <div class="hero-holo-stage" aria-hidden="true">
+      <div class="holo-floor floor-a"></div><div class="holo-floor floor-b"></div>
+      <div class="holo-beam"></div>
+      <svg class="holo-earth" viewBox="0 0 520 520" role="img" aria-label="Декоративний голографічний глобус">
+        <defs>
+          <radialGradient id="holoBody"><stop offset="0" stop-color="#123f4e" stop-opacity=".68"/><stop offset=".74" stop-color="#0a2734" stop-opacity=".8"/><stop offset="1" stop-color="#051620" stop-opacity=".95"/></radialGradient>
+          <linearGradient id="holoRim" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#2ec7f1" stop-opacity=".9"/><stop offset=".45" stop-color="#79f0e1" stop-opacity=".3"/><stop offset="1" stop-color="#8bea6f" stop-opacity=".95"/></linearGradient>
+          <pattern id="holoDots" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.35" fill="#65e9e3" opacity=".79"/></pattern>
+          <clipPath id="holoClip"><circle cx="260" cy="254" r="168"/></clipPath>
+          <filter id="holoGlow"><feGaussianBlur stdDeviation="5"/></filter>
+        </defs>
+        <circle cx="260" cy="254" r="173" fill="none" stroke="#2ec7f1" stroke-width="7" opacity=".26" filter="url(#holoGlow)"/>
+        <circle cx="260" cy="254" r="168" fill="url(#holoBody)" stroke="url(#holoRim)" stroke-width="2"/>
+        <g clip-path="url(#holoClip)">
+          <g class="earth-grid" fill="none" stroke="#4ad8e2" stroke-width=".8" opacity=".27">
+            <ellipse cx="260" cy="254" rx="57" ry="168"/><ellipse cx="260" cy="254" rx="116" ry="168"/>
+            <path d="M92 254 H428"/><ellipse cx="260" cy="254" rx="168" ry="55"/><ellipse cx="260" cy="254" rx="168" ry="110"/>
+            <path d="M260 86V422"/>
+          </g>
+          <g class="earth-land" fill="url(#holoDots)">
+            <path d="M147 134l26-18 27 4 13-17 23 3 9 18-15 17 1 14-15 9-9 21-17 7-4 26-14 5-3-21-18-17-13-21-13-2-3-17 16-11z"/>
+            <path d="M192 227l17 4 24 16 13 18-7 17 5 24-10 28-8 34-19 24-17-12-4-28-18-20 8-23-7-22 12-18z"/>
+            <path d="M260 126l21-14 19 5 6 17 18 1 14 14 2 21 24 6-3 20-21 10-15-11-8 11-8-10-17 6-22-7-14-17 8-13z"/>
+            <path d="M286 225l33-14 27 8 10 18-13 26-5 28-22 36-9 24-18 12-13-25-10-35-10-22 14-27z"/>
+            <path d="M352 289l26 1 16 15-4 19-20 10-14-17z"/>
+          </g>
+          <ellipse cx="210" cy="190" rx="130" ry="143" fill="#2ec7f1" opacity=".045"/>
+          <path d="M130 170Q258 92 390 155" stroke="#9ceef0" stroke-opacity=".13" fill="none" stroke-width="2"/>
+        </g>
+        <circle cx="260" cy="254" r="169" fill="none" stroke="#d4fff5" stroke-opacity=".18" stroke-width=".7"/>
+      </svg>
+      <div class="holo-orbit holo-orbit-one"><i></i></div>
+      <div class="holo-orbit holo-orbit-two"><i></i></div>
+      <div class="holo-orbit holo-orbit-three"><i></i></div>
+      <div class="holo-pedestal"></div>
+    </div>
+    <div class="visual-card one"><div class="visual-label">Macro</div><div class="visual-title">Market Context</div><div class="visual-copy">Labor · Inflation · Fed · USD</div></div>
+    <div class="visual-card two"><div class="visual-label">Research</div><div class="visual-title">Scenario Logic</div><div class="visual-copy">Data → Context → Decision</div></div>
+    <span class="hero-holo-tag hero-tag-labor">US LABOR</span><span class="hero-holo-tag hero-tag-fed">FED</span><span class="hero-holo-tag hero-tag-risk">RISK</span>
+
+  </div>
+
+
+</section>
+
+
+<section class="section">
+
+
+  <div class="section-head">
 
-          <article class="card">
-
-            <div class="number">1</div>
-
-            <h3>
-              Nonfarm Payrolls
-            </h3>
-
-            <p>
-
-              Зміна кількості робочих місць
-              у несільськогосподарських
-              секторах економіки.
-
-            </p>
-
-          </article>
-
-
-          <article class="card">
-
-            <div class="number">2</div>
-
-            <h3>
-              Unemployment Rate
-            </h3>
-
-            <p>
-
-              Показує частку робочої сили,
-              яка не має роботи
-              та активно її шукає.
-
-            </p>
-
-          </article>
-
-
-          <article class="card">
-
-            <div class="number">3</div>
-
-            <h3>
-              Average Hourly Earnings
-            </h3>
-
-            <p>
-
-              Динаміка заробітних плат
-              допомагає оцінити потенційний
-              тиск на споживання та інфляцію.
-
-            </p>
-
-          </article>
-
-        </div>
-
-      </div>
-
-    </section>
-
-
-    <!-- MARKET LOGIC -->
-
-    <section>
-
-      <div class="wrap">
-
-        <div class="section-head">
-
-          <div>
-
-            <div class="kicker">
-              02 · Market Logic
-            </div>
-
-            <h2>
-              Як читати NFP
-            </h2>
-
-          </div>
-
-          <p>
-
-            Важливо оцінювати не одне число,
-            а весь звіт та його відхилення
-            від ринкових очікувань.
-
-          </p>
-
-        </div>
-
-
-        <div class="logic">
-
-          <div class="logic-row">
-            <div class="logic-num">1</div>
-            <div>
-              Виходять NFP, безробіття та зарплати.
-            </div>
-          </div>
-
-          <div class="logic-row">
-            <div class="logic-num">2</div>
-            <div>
-              Фактичні значення порівнюються з прогнозом.
-            </div>
-          </div>
-
-          <div class="logic-row">
-            <div class="logic-num">3</div>
-            <div>
-              Ринок переглядає очікування щодо політики ФРС.
-            </div>
-          </div>
-
-          <div class="logic-row">
-            <div class="logic-num">4</div>
-            <div>
-              Реагують USD, облігації, акції, золото та криптовалюти.
-            </div>
-          </div>
-
-        </div>
-
-      </div>
-
-    </section>
-
-
-    
-    <!-- CURRENT AUTHOR ANALYSIS -->
-
-    <section id="current-analysis">
-
-      <div class="wrap">
-
-        <div class="section-head analysis-intro">
-
-          <div>
-            <div class="kicker">
-              Vikundey Analysis
-            </div>
-
-            <h2>
-              Поточний аналіз NFP
-            </h2>
-          </div>
-
-          <p>
-            Pre-Fact аналіз, фактичні дані та результати
-            NFP USD 06.11.2026.
-          </p>
-
-        </div>
-
-        <div class="analysis">
-
-          <div class="kicker">
-            NFP USD · 06.11.2026 · POST-FACT
-          </div>
-
-          <h3>
-            Ключові значення релізу
-          </h3>
-
-          <div class="analysis-summary">
-            <div class="analysis-stat">
-              <span>Previous</span>
-              <strong>29K</strong>
-            </div>
-
-            <div class="analysis-stat">
-              <span>Forecast</span>
-              <strong>65K</strong>
-            </div>
-
-            <div class="analysis-stat">
-              <span>Actual</span>
-              <strong>165K</strong>
-            </div>
-          </div>
-
-          <div class="analysis-meta">
-            <div class="analysis-meta-card">
-              <span>Signal score</span>
-              <strong>25% LONG</strong>
-            </div>
-
-            <div class="analysis-meta-card">
-              <span>Predict</span>
-              <strong class="short-text">SHORT</strong>
-            </div>
-
-            <div class="analysis-meta-card">
-              <span>Result</span>
-              <strong class="win-text">WIN</strong>
-            </div>
-          </div>
-
-          <a
-            class="current-analysis-link"
-            href="/nfp/2026-11-06/"
-          >
-            Відкрити повний аналіз 06.11 →
-          </a>
-
-        </div>
-
-      </div>
-
-    </section>
-
-
-
-
-
-
-
-</main>
-
-
-    <!-- NFP ARCHIVE -->
-
-    <section class="archive-section" id="archive">
-
-      <div class="wrap">
-
-        <div class="section-head">
-
-          <div>
-            <div class="kicker">
-              Research History
-            </div>
-
-            <h2>
-              NFP Archive
-            </h2>
-          </div>
-
-          <p>
-            Історія попередніх NFP-релізів:
-            сигнали, очікування, авторський сценарій
-            та фактична реакція ринку.
-          </p>
-
-        </div>
-
-
-        <div class="archive-grid">
-
-          <a
-            class="archive-card"
-            href="/nfp/2026-10-02/"
-          >
-            <div class="archive-top">
-              <div>
-                <div class="archive-date">02.10</div>
-                <span class="archive-year">2026 · NFP USD</span>
-              </div>
-
-              <span class="archive-status skip">
-                RELEASED
-              </span>
-            </div>
-
-            <h3 class="archive-title">
-              NFP 02.10
-            </h3>
-
-            <p class="archive-copy">
-              Pre-fact сценарій із 17% LONG та SHORT expectation.
-              Фактичний NFP — 29K.
-            </p>
-
-            <div class="archive-metrics">
-              <div class="archive-metric">
-                <span>Previous</span>
-                <strong>162K</strong>
-              </div>
-
-              <div class="archive-metric">
-                <span>Forecast</span>
-                <strong>90K</strong>
-              </div>
-
-              <div class="archive-metric">
-                <span>Actual</span>
-                <strong>29K</strong>
-              </div>
-            </div>
-
-            <div class="archive-open">
-              Відкрити аналіз
-            </div>
-          </a>
-
-<a
-            class="archive-card"
-            href="/nfp/2026-09-04/"
-          >
-            <div class="archive-top">
-              <div>
-                <div class="archive-date">04.09</div>
-                <span class="archive-year">2026 · NFP USD</span>
-              </div>
-
-              <span class="archive-status lose">
-                LOSE
-              </span>
-            </div>
-
-            <h3 class="archive-title">
-              NFP 04.09
-            </h3>
-
-            <p class="archive-copy">
-              Pre-fact аналіз, Challenger Job Cuts, розбір XAU та Post-Fact: план не відпрацював.
-            </p>
-
-            <div class="archive-metrics">
-              <div class="archive-metric">
-                <span>Previous</span>
-                <strong>-23K</strong>
-              </div>
-
-              <div class="archive-metric">
-                <span>Forecast</span>
-                <strong>56K</strong>
-              </div>
-
-              <div class="archive-metric">
-                <span>Actual</span>
-                <strong>162K</strong>
-              </div>
-            </div>
-
-            <div class="archive-open">
-              Відкрити аналіз
-            </div>
-          </a>
-
-<a
-            class="archive-card"
-            href="/nfp/2026-08-07/"
-          >
-            <div class="archive-top">
-              <div>
-                <div class="archive-date">07.08</div>
-                <span class="archive-year">2026 · NFP USD</span>
-              </div>
-
-              <span class="archive-status lose">
-                LOSE
-              </span>
-            </div>
-
-            <h3 class="archive-title">
-              NFP 07.08
-            </h3>
-
-            <p class="archive-copy">
-              Несподіваний Actual -23K,
-              SHORT setup, пост-факт розбір
-              та аналіз реакції DXY / ринку.
-            </p>
-
-            <div class="archive-metrics">
-              <div class="archive-metric">
-                <span>Previous</span>
-                <strong>57K</strong>
-              </div>
-
-              <div class="archive-metric">
-                <span>Forecast</span>
-                <strong>80K</strong>
-              </div>
-
-              <div class="archive-metric">
-                <span>Actual</span>
-                <strong>-23K</strong>
-              </div>
-            </div>
-
-            <div class="archive-open">
-              Відкрити аналіз
-            </div>
-          </a>
-
-<a
-            class="archive-card"
-            href="/nfp/2026-07-02/"
-          >
-            <div class="archive-top">
-              <div>
-                <div class="archive-date">02.07</div>
-                <span class="archive-year">2026 · NFP USD</span>
-              </div>
-
-              <span class="archive-status win">
-                WIN
-              </span>
-            </div>
-
-            <h3 class="archive-title">
-              NFP 02.07
-            </h3>
-
-            <p class="archive-copy">
-              33% LONG, сценарій 50/50 та пропуск угоди через відсутність даних сфери послуг. Post-Fact — WIN.
-            </p>
-
-            <div class="archive-metrics">
-              <div class="archive-metric">
-                <span>Previous</span>
-                <strong>172K</strong>
-              </div>
-
-              <div class="archive-metric">
-                <span>Forecast</span>
-                <strong>110K</strong>
-              </div>
-
-              <div class="archive-metric">
-                <span>Actual</span>
-                <strong>57K</strong>
-              </div>
-            </div>
-
-            <div class="archive-open">
-              Відкрити аналіз
-            </div>
-          </a>
-
-<a
-            class="archive-card"
-            href="/nfp/2026-06-05/"
-          >
-            <div class="archive-top">
-              <div>
-                <div class="archive-date">05.06</div>
-                <span class="archive-year">2026 · NFP USD</span>
-              </div>
-
-              <span class="archive-status win">
-                WIN
-              </span>
-            </div>
-
-            <h3 class="archive-title">
-              NFP 05.06
-            </h3>
-
-            <p class="archive-copy">
-              Pre-fact сценарій, Macro Signals,
-              Vikundey Thinking та Market Shift
-              після виходу NFP.
-            </p>
-
-            <div class="archive-metrics">
-              <div class="archive-metric">
-                <span>Previous</span>
-                <strong>115K</strong>
-              </div>
-
-              <div class="archive-metric">
-                <span>Forecast</span>
-                <strong>85K</strong>
-              </div>
-
-              <div class="archive-metric">
-                <span>Actual</span>
-                <strong>172K</strong>
-              </div>
-            </div>
-
-            <div class="archive-open">
-              Відкрити аналіз
-            </div>
-          </a>
-
-        </div>
-
-      </div>
-
-    </section>
-
-
-
-
-  <footer class="wrap">
 
     <div>
 
-      <strong>
-        vikundey.crypto
-      </strong>
+      <div class="section-kicker">
+        Your Space
+      </div>
 
-      <br>
+      <h2 class="section-title">
+        Research modules
+      </h2>
 
-      <span class="tags">
-        #algo #macro
+    </div>
+
+
+    <p class="section-description">
+
+      Чотири напрями Vikundey Space:
+      labor market research, inflation research,
+      авторська бібліотека та risk-management tools.
+
+    </p>
+
+
+  </div>
+
+
+  <div class="modules">
+
+
+    <a
+      class="module"
+      id="moduleNfp"
+      href="/nfp/access/"
+    >
+
+
+      <div class="module-top">
+
+        <span class="module-label">
+          Labor Market
+        </span>
+
+        <span
+          class="access-badge"
+          id="nfpBadge"
+        >
+          ACCESS
+        </span>
+
+      </div>
+
+
+      <div class="module-title">
+        NFP
+      </div>
+
+
+      <div class="module-copy">
+
+        Ринок праці США, pre-fact макросигнали,
+        сценарії, реакція USD та архів попередніх
+        досліджень.
+
+      </div>
+
+
+      <div class="module-visual">
+
+        <div class="module-bars">
+
+          <i></i>
+          <i></i>
+          <i></i>
+          <i></i>
+
+        </div>
+
+      </div>
+
+
+      <div class="module-link">
+
+        Відкрити NFP Space
+
+        <span>
+          →
+        </span>
+
+      </div>
+
+
+    </a>
+
+
+    <a
+      class="module"
+      id="moduleCpi"
+      href="/cpi/access/"
+    >
+
+
+      <div class="module-top">
+
+        <span class="module-label">
+          Inflation
+        </span>
+
+        <span
+          class="access-badge"
+          id="cpiBadge"
+        >
+          ACCESS
+        </span>
+
+      </div>
+
+
+      <div class="module-title">
+        CPI
+      </div>
+
+
+      <div class="module-copy">
+
+        Інфляційні дані, очікування щодо ФРС,
+        yields, USD, risk assets
+        та історія CPI-релізів.
+
+      </div>
+
+
+      <div class="module-visual">
+
+        <div class="module-line">
+
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+
+        </div>
+
+      </div>
+
+
+      <div class="module-link">
+
+        Відкрити CPI Space
+
+        <span>
+          →
+        </span>
+
+      </div>
+
+
+    </a>
+
+
+    <a
+      class="module thoughts"
+      id="moduleThoughts"
+      href="/thoughts/access/"
+    >
+
+
+      <div class="module-top">
+
+        <span class="module-label">
+          Knowledge Library
+        </span>
+
+        <span
+          class="access-badge"
+          id="thoughtsBadge"
+        >
+          ACCESS
+        </span>
+
+      </div>
+
+
+      <div class="module-title">
+        Thoughts
+      </div>
+
+
+      <div class="module-copy">
+
+        Геополітика, економіка та освіта:
+        авторські матеріали для формування
+        цілісної макроекономічної логіки.
+
+      </div>
+
+
+      <div class="document-icon"></div>
+
+
+      <div
+        class="module-link"
+        id="thoughtsLinkText"
+      >
+
+        Відкрити Thoughts
+
+        <span>
+          →
+        </span>
+
+      </div>
+
+
+    </a>
+
+
+    <a
+      class="module calculator-tool"
+      id="moduleCalculator"
+      href="/calculator/"
+    >
+
+
+      <div class="module-top">
+
+        <span class="module-label">
+          Risk Tool
+        </span>
+
+        <span class="access-badge">
+          TOOL
+        </span>
+
+      </div>
+
+
+      <div class="module-title">
+        Calculator
+      </div>
+
+
+      <div class="module-copy">
+
+        Розрахунок lot size для EUR/USD та GBP/USD
+        на основі балансу, ризику та Stop Loss
+        із live market price.
+
+      </div>
+
+
+      <div class="calculator-visual">
+
+        <div class="calc-ring ring-one"></div>
+        <div class="calc-ring ring-two"></div>
+
+        <div class="calc-core">
+          <span>%</span>
+        </div>
+
+        <i class="calc-dot dot-one"></i>
+        <i class="calc-dot dot-two"></i>
+        <i class="calc-dot dot-three"></i>
+
+      </div>
+
+
+      <div class="module-link">
+
+        Відкрити Calculator
+
+        <span>
+          →
+        </span>
+
+      </div>
+
+
+    </a>
+
+
+  </div>
+
+
+</section>
+
+
+<section class="section">
+
+
+  <div class="section-head">
+
+
+    <div>
+
+      <div class="section-kicker">
+        Latest Research
+      </div>
+
+      <h2 class="section-title">
+        Актуальні матеріали
+      </h2>
+
+    </div>
+
+
+    <p class="section-description">
+
+      Швидкий доступ до останніх
+      макроекономічних досліджень
+      усередині Vikundey Space.
+
+    </p>
+
+
+  </div>
+
+
+  <div class="latest-grid">
+
+
+    <article class="research-card">
+
+
+      <div class="research-meta">
+
+        <span class="research-tag">
+          NFP · USD
+        </span>
+
+        <span class="research-status">
+          PRE-FACT
+        </span>
+
+      </div>
+
+
+      <h3 class="research-title">
+        NFP 04.12.2026
+      </h3>
+
+
+      <p class="research-copy">
+
+        Макросигнали, ринок праці та авторський LONG-сценарій EUR/USD. Очікуємо реліз.
+
+      </p>
+
+
+      
+
+
+      <div class="research-values">
+
+
+        <div class="research-value">
+
+          <span>
+            Previous
+          </span>
+
+          <strong>
+            165K
+          </strong>
+
+        </div>
+
+
+        <div class="research-value">
+
+          <span>
+            Forecast
+          </span>
+
+          <strong>
+            90K
+          </strong>
+
+        </div>
+
+
+        <div class="research-value">
+
+          <span>
+            Actual
+          </span>
+
+          <strong>
+            —
+          </strong>
+
+        </div>
+
+
+      </div>
+
+
+      <a
+        class="research-open"
+        href="/nfp/2026-12-04/"
+      >
+
+        Відкрити дослідження
+
+        <span>
+          →
+        </span>
+
+      </a>
+
+
+    </article>
+
+
+    <article class="research-card green">
+
+
+      <div class="research-meta">
+
+        <span class="research-tag">
+          CPI · USD
+        </span>
+
+        <span class="research-status">
+          WIN
+        </span>
+
+      </div>
+
+
+      <h3 class="research-title">
+        CPI 10.11.2026
+      </h3>
+
+
+      <p class="research-copy">
+
+        Останній аналіз CPI: макросигнали, інфляційний контекст, Vikundey Thinking та Post-Fact. Result — WIN.
+
+      </p>
+
+
+      
+
+
+      <div class="research-values">
+
+
+        <div class="research-value">
+
+          <span>
+            Previous
+          </span>
+
+          <strong>
+            3.7%
+          </strong>
+
+        </div>
+
+
+        <div class="research-value">
+
+          <span>
+            Forecast
+          </span>
+
+          <strong>
+            3.9%
+          </strong>
+
+        </div>
+
+
+        <div class="research-value">
+
+          <span>
+            Actual
+          </span>
+
+          <strong>
+            N/A
+          </strong>
+
+        </div>
+
+
+      </div>
+
+
+      <a
+        class="research-open"
+        href="/cpi/2026-11-10/"
+      >
+
+        Відкрити дослідження
+
+        <span>
+          →
+        </span>
+
+      </a>
+
+
+    </article>
+
+
+  </div>
+
+
+  <div class="thoughts-latest-grid" id="thoughtFeature">
+    <a class="thought-feature latest-thought-card" href="/thoughts/economics/brent/">
+      <div class="thought-feature-visual"><div class="thought-halo" aria-hidden="true"></div><div class="thought-scan" aria-hidden="true"></div>
+
+      <div class="thought-orbit"></div>
+
+      <div class="thought-orbit two"></div>
+
+
+      <div class="thought-core">
+
+        <span class="core-dot"></span>
+
+        <div class="core-ring ring-one"></div>
+
+        <div class="core-ring ring-two"></div>
+
+      </div>
+
+
+      <span class="data-point point-one"></span>
+
+      <span class="data-point point-two"></span>
+
+      <span class="data-point point-three"></span>
+
+
+      <span class="research-label label-one">
+        OIL
+      </span>
+
+      <span class="research-label label-two">
+        MACRO
+      </span>
+
+      <span class="research-label label-three">
+        CONTEXT
       </span>
 
     </div>
+      <div class="thought-feature-copy">
+        <div class="thought-kicker">ENERGY · BRENT</div>
+        <h3 class="thought-title">Нафта. Що очікувати? Гіпотеза.</h3>
+        <p class="thought-copy">Геополітичні ризики, потенційний шок пропозиції нафти та середньостроковий сценарій руху BRENT.</p>
+        <span class="thought-link">Читати матеріал <span aria-hidden="true">→</span></span>
+      </div>
+    </a>
 
-    <div>
-      NFP · Macro Research
+    <a class="thought-feature latest-thought-card" href="/thoughts/economics/crypto-tax-ukraine/">
+      <div class="thought-feature-visual" aria-hidden="true">
+      <div class="thought-halo"></div>
+      <svg class="thought-art" viewBox="0 0 300 170" fill="none">
+        <circle cx="150" cy="85" r="66" stroke="var(--cyan)" stroke-opacity=".22" stroke-dasharray="4 7"/>
+        <ellipse cx="150" cy="85" rx="112" ry="44" transform="rotate(-18 150 85)" stroke="var(--green)" stroke-opacity=".28"/>
+        <circle cx="150" cy="85" r="47" fill="#092832" stroke="var(--cyan)" stroke-opacity=".65"/>
+        <circle cx="150" cy="85" r="39" stroke="var(--green)" stroke-opacity=".24"/>
+        <text x="150" y="103" text-anchor="middle" fill="var(--green)" font-size="50" font-weight="800">₿</text>
+        <path d="M38 53H79L98 68M202 102L222 120H265" stroke="var(--cyan)" stroke-opacity=".48"/>
+        <circle class="art-pulse" cx="79" cy="53" r="4" fill="var(--cyan)"/>
+        <circle class="art-pulse" cx="222" cy="120" r="4" fill="var(--green)"/>
+      </svg>
+      <span class="research-label label-one">CRYPTO</span>
+      <span class="research-label label-three">TAX</span>
+    </div>
+      <div class="thought-feature-copy">
+        <div class="thought-kicker">CRYPTO · UKRAINE</div>
+        <h3 class="thought-title">Криптовалюта в Україні: нові правила</h3>
+        <p class="thought-copy">Оподаткування криптовалют, P2P, стейблкоїни та регулювання крипторинку в Україні.</p>
+        <span class="thought-link">Читати матеріал <span aria-hidden="true">→</span></span>
+      </div>
+    </a>
+
+    <a class="thought-feature latest-thought-card" href="/thoughts/economics/eurozone-recession-stagflation/">
+      <div class="thought-feature-visual" aria-hidden="true">
+      <div class="thought-halo"></div>
+      <svg class="thought-art" viewBox="0 0 300 170" fill="none">
+        <circle cx="150" cy="85" r="66" stroke="var(--cyan)" stroke-opacity=".19"/>
+        <circle cx="150" cy="85" r="54" stroke="var(--green)" stroke-opacity=".26" stroke-dasharray="3 8"/>
+        <path d="M38 130H262M38 45H262M38 85H262" stroke="var(--cyan)" stroke-opacity=".12" stroke-dasharray="3 6"/>
+        <path d="M42 105L75 80L102 94L132 55L166 78L198 69L230 105L258 96" stroke="var(--cyan)" stroke-opacity=".55" stroke-width="2"/>
+        <circle cx="150" cy="85" r="34" fill="#092832" stroke="var(--green)" stroke-opacity=".5"/>
+        <text x="150" y="103" text-anchor="middle" fill="var(--green)" font-size="48" font-weight="800">€</text>
+        <circle class="art-pulse" cx="258" cy="96" r="4" fill="var(--cyan)"/>
+      </svg>
+      <span class="research-label label-one">EURO AREA</span>
+      <span class="research-label label-three">MACRO</span>
+    </div>
+      <div class="thought-feature-copy">
+        <div class="thought-kicker">MACRO · EUROPE</div>
+        <h3 class="thought-title">ЄС на роздоріжжі: рецесія чи стагфляція?</h3>
+        <p class="thought-copy">Аналіз економік Франції, Німеччини, Італії та єврозони: інфляція, ВВП і ризики спаду.</p>
+        <span class="thought-link">Читати матеріал <span aria-hidden="true">→</span></span>
+      </div>
+    </a>
+
+  </div>
+
+</section>
+
+
+<section class="framework">
+
+
+  <div>
+
+    <div class="framework-kicker">
+      Vikundey Framework
     </div>
 
-  </footer>
+    <div class="framework-title">
+      Як ми працюємо з інформацією
+    </div>
+
+  </div>
 
 
-  <script>
-    const viewer = document.getElementById('viewer');
-    const viewerImg = document.getElementById('viewerImg');
-    const viewerTitle = document.getElementById('viewerTitle');
-    const closeBtn = document.getElementById('viewerClose');
-    document.querySelectorAll('.zoomable').forEach(img => img.addEventListener('click', () => {
-      viewerImg.src = img.src; viewerTitle.textContent = img.dataset.title || img.alt; viewer.classList.add('open');
-      viewer.scrollIntoView({behavior:'smooth', block:'start'});
-    }));
-    closeBtn.addEventListener('click', () => viewer.classList.remove('open'));
-  </script>
+  <div class="framework-flow">
+
+    <span class="framework-step">
+      DATA
+    </span>
+
+    <span class="framework-arrow">
+      →
+    </span>
+
+    <span class="framework-step">
+      CONTEXT
+    </span>
+
+    <span class="framework-arrow">
+      →
+    </span>
+
+    <span class="framework-step">
+      SCENARIO
+    </span>
+
+    <span class="framework-arrow">
+      →
+    </span>
+
+    <span class="framework-step">
+      DECISION
+    </span>
+
+  </div>
+
+
+</section>
+
+
+<section class="account-strip">
+
+
+  <div>
+
+    <div class="account-label">
+      Account & Access
+    </div>
+
+    <div class="account-title">
+      Керування твоїм Vikundey Space
+    </div>
+
+  </div>
+
+
+  <div class="account-actions">
+
+    <a
+      class="account-btn"
+      href="https://t.me/vikundeymanager"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      Support ↗
+    </a>
+
+    <a
+      class="account-btn"
+      href="https://secure.wayforpay.com/payment/vikundeyconsult"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      1:1 Consultation
+    </a>
+
+    <a
+      class="account-btn primary"
+      href="/profile/account/"
+    >
+      Мій профіль →
+    </a>
+
+  </div>
+
+
+</section>
+
+
+<footer class="footer">
+
+  <span>
+    © 2026 vikundey.crypto · Vikundey Space
+  </span>
+
+  <span>
+    No trading. No Bitcoin.
+  </span>
+
+</footer>
+
+
+</div>
+
+
+</div>
+
+
+<script>
+
+const el =
+  (id) =>
+    document.getElementById(id);
+
+
+
+function planLabel(plan){
+
+  if(plan === "full"){
+    return "Full Vikundey Space";
+  }
+
+  if(plan === "news"){
+    return "News Vikundey Space";
+  }
+
+  return "Vikundey Space";
+
+}
+
+
+
+function disableModule(
+  moduleId,
+  badgeId,
+  textId
+){
+
+  const module =
+    el(moduleId);
+
+  const badge =
+    el(badgeId);
+
+
+  module.classList.add(
+    "locked"
+  );
+
+
+  module.removeAttribute(
+    "href"
+  );
+
+
+  badge.textContent =
+    "LOCKED";
+
+
+  badge.classList.add(
+    "locked"
+  );
+
+
+  if(textId){
+
+    el(textId).innerHTML =
+      "Full access required";
+
+  }
+
+}
+
+
+
+async function loadSpace(){
+
+  const response =
+    await fetch(
+      "/api/profile",
+      {
+        method:"GET",
+
+        credentials:
+          "same-origin",
+
+        headers:{
+          "Accept":
+            "application/json"
+        }
+      }
+    );
+
+
+  if(!response.ok){
+
+    throw new Error(
+      "Profile API error"
+    );
+
+  }
+
+
+  const data =
+    await response.json();
+
+
+  if(!data.ok){
+
+    throw new Error(
+      data.error ||
+      "Profile error"
+    );
+
+  }
+
+
+  const avatarColors = {ocean:"linear-gradient(135deg,#2ec7f1,#8bea6f)",violet:"linear-gradient(135deg,#6396ff,#b19aff)",sunset:"linear-gradient(135deg,#ffbf69,#ff8282)",mint:"linear-gradient(135deg,#23bda9,#91ef6d)"};
+  const personal = data.personalization || {};
+  const name = personal.displayName || "";
+  const label = name ? "Вітаємо, " + name + "!" + (personal.username ? " · @" + personal.username : "") : "Мій профіль";
+  el("email").textContent = label;
+  el("personalLink").title = label;
+  if(name){
+    const initial = Array.from(name)[0].toUpperCase();
+    const gradient = avatarColors[personal.avatarColor] || avatarColors.ocean;
+    el("spaceAvatar").textContent = initial;
+    el("spaceAvatar").style.background = gradient;
+    const navProfile = document.querySelector(".profile-link");
+    if(navProfile){navProfile.textContent=initial;navProfile.style.background=gradient;navProfile.classList.add("personalized");}
+  }
+
+
+  el("planLabel").textContent =
+    planLabel(
+      data.plan
+    );
+
+
+  const active =
+    data.status ===
+    "active";
+
+
+  el("planPill").textContent =
+    active
+      ? "ACTIVE"
+      : "INACTIVE";
+
+
+  if(!active){
+
+    el("planPill").style.color =
+      "var(--amber)";
+
+  }
+
+
+  if(!data.access?.nfp){
+
+    disableModule(
+      "moduleNfp",
+      "nfpBadge"
+    );
+
+  }
+
+
+  if(!data.access?.cpi){
+
+    disableModule(
+      "moduleCpi",
+      "cpiBadge"
+    );
+
+  }
+
+
+  const thoughtsAccess =
+    !!data.access?.thoughts;
+
+
+  if(!thoughtsAccess){
+
+    disableModule(
+      "moduleThoughts",
+      "thoughtsBadge",
+      "thoughtsLinkText"
+    );
+
+
+    el("navThoughts").href =
+      "/thoughts/";
+
+
+    const thoughtGrid = el("thoughtFeature");
+    thoughtGrid.classList.add("is-locked");
+    thoughtGrid.querySelectorAll(".latest-thought-card").forEach(card => {
+      card.removeAttribute("href");
+      card.setAttribute("aria-disabled", "true");
+      card.querySelector(".thought-link").textContent = "Доступно у Full Vikundey Space";
+    });
+
+  }
+
+
+  el("loading").style.display =
+    "none";
+
+
+  el("spaceContent").style.display =
+    "block";
+
+}
+
+
+
+async function init(){
+
+  try{
+
+    await loadSpace();
+
+  }catch(error){
+
+    console.error(
+      error
+    );
+
+
+    el("loading").style.display =
+      "none";
+
+
+    el("error").style.display =
+      "block";
+
+  }
+
+}
+
+
+
+init();
+
+</script>
+
+
+
+<script>
+/* Premium scroll entrance only; optional decorative enhancement. */
+(function(){
+  if (!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const targets = document.querySelectorAll('.section-head, .module, .research-card, .thought-feature, .framework');
+  targets.forEach((item,i)=>{
+    item.classList.add('space-reveal');
+    if(item.classList.contains('module')) item.style.setProperty('--reveal-delay', (i%4)*75+'ms');
+  });
+  const observer=new IntersectionObserver(entries=>{
+    entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('space-visible');observer.unobserve(entry.target);}});
+  },{rootMargin:'0px 0px -20px 0px',threshold:.035});
+  targets.forEach(item=>observer.observe(item));
+  document.body.classList.add('space-motion-on');
+})();
+</script>
 
 </body>
+
 </html>
