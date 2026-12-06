@@ -1,39 +1,7 @@
 {
-  "status": "ok",
-  "updated_at": "2026-12-06T15:18:17.553905+02:00",
+  "status": "no_recent_event",
+  "updated_at": "2026-12-06T23:20:33.345656+02:00",
   "timezone": "Europe/Kyiv",
-  "event": {
-    "name": "Average Hourly Earnings m/m",
-    "impact": "high",
-    "released_at": "2026-12-04T15:30:00+02:00"
-  },
-  "assets": {
-    "EURUSD": {
-      "symbol": "EUR/USD",
-      "release_price": 1.08267,
-      "m15_price": 1.08472,
-      "m15_change_pct": 0.1893,
-      "h1_price": 1.08231,
-      "h1_change_pct": -0.0333,
-      "status": "ok"
-    },
-    "XAUUSD": {
-      "symbol": "XAU/USD",
-      "release_price": 3665.07042,
-      "m15_price": 3706.18848,
-      "m15_change_pct": 1.1219,
-      "h1_price": 3718.89224,
-      "h1_change_pct": 1.4685,
-      "status": "ok"
-    },
-    "BTC": {
-      "symbol": "BTC/USD",
-      "release_price": 52460.7,
-      "m15_price": 52509.91,
-      "m15_change_pct": 0.0938,
-      "h1_price": 51796.5,
-      "h1_change_pct": -1.2661,
-      "status": "ok"
-    }
-  }
+  "event": null,
+  "assets": {}
 }
