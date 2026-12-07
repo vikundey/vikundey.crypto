@@ -1,0 +1,27 @@
+/* Vikundey Adaptive Theme — public home pilot. Dark styles remain native. */
+.vk-theme-toggle{display:inline-grid;place-items:center;flex:0 0 40px;width:40px;height:40px;border-radius:13px;border:1px solid rgba(46,199,241,.25);background:rgba(46,199,241,.08);color:#f2d77b;cursor:pointer;padding:0;font:inherit}
+.vk-theme-toggle svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.vk-theme-toggle:focus-visible{outline:2px solid #0085a0;outline-offset:3px}
+html[data-vk-theme="light"]{color-scheme:light}
+html[data-vk-theme="light"] .vk-theme-toggle{background:#e8f1f5;color:#174b62;border-color:#b9d4df}
+html[data-vk-theme="light"] body{--bg:#f0f5f7;--bg2:#e7eff3;--panel:#fff;--panel2:#f6fafb;--text:#142b38;--muted:#4a6573;--muted2:#526c7a;--line:#c9dce3;--line2:#dce7eb;--cyan:#007b96;--green:#287a37;--red:#b53b39;--amber:#8a5a08;--shadow:0 18px 55px rgba(28,64,82,.09);color:var(--text);background:radial-gradient(circle at 8% 4%,#d5f1f7,transparent 32%),radial-gradient(circle at 95% 15%,#e2f5de,transparent 32%),#f0f5f7}
+html[data-vk-theme="light"] body::before{background-image:linear-gradient(rgba(35,86,108,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(35,86,108,.035) 1px,transparent 1px)}
+html[data-vk-theme="light"] :is(.site-nav,.topbar){background:#ffffffef;border-color:var(--line);box-shadow:var(--shadow)}
+html[data-vk-theme="light"] :is(.site-links,.nav) a{color:var(--text)}
+html[data-vk-theme="light"] :is(.site-links,.nav) a:hover{background:#e6eff3;color:var(--text)}
+html[data-vk-theme="light"] :is(.site-links,.nav) :is(a.active,.profile-link),html[data-vk-theme="light"] :is(.filter-btn.active,.market-chip.primary,.election-meta-chip.primary,.result-banner,.public-research-cta){background:linear-gradient(135deg,#40cce5,#91e77d);color:#102530}
+html[data-vk-theme="light"] :is(.hero-main,.hero-side,.research-card,.logic-row,.midterms-shell,.public-research-card,.market-reaction-shell,#economic-calendar,.calendar-shell){background:linear-gradient(135deg,#fff,#f1f9fa 60%,#e8f5e7);border-color:var(--line);box-shadow:var(--shadow)}
+html[data-vk-theme="light"] :is(.calendar-top,.calendar-day,.market-card,.result-card,.reaction-metric,.filter-btn,.market-chip,.election-meta-chip,.site-footer-socials a){background:#f8fbfc;border-color:var(--line);box-shadow:none;color:var(--text)}
+html[data-vk-theme="light"] :is(.filter-btn.active,.market-chip.primary,.election-meta-chip.primary){background:linear-gradient(135deg,#40cce5,#91e77d);color:#102530}
+html[data-vk-theme="light"] :is(.event-row:hover,.market-card:hover){background:#e8f4f6}
+html[data-vk-theme="light"] :is(.hero-copy,.site-footer-tagline,.site-footer-bottom,.calendar-footer,.calendar-footer a,.market-note,.market-edit-hint,.market-live-label,.market-reaction-head,.market-reaction-time,.reaction-pending,.research-premium-note,.metric span,.reaction-metric span,.result-heading span,.result-card span,.result-card small,footer,.site-footer-links a){color:var(--muted)}
+html[data-vk-theme="light"] :is(.research-open,.day-title,.metric strong,.market-price,.midterms-title,.result-heading strong,.result-card strong,footer strong,#economic-calendar .section-head h2){color:var(--text)}
+html[data-vk-theme="light"] #economic-calendar .section-head p{color:var(--muted)}
+html[data-vk-theme="light"] #economic-calendar .kicker{color:var(--cyan);background:#e3f5f8}
+html[data-vk-theme="light"] :is(.live-pill,.premium-badge,.market-change.up,.reaction-metric strong.up,.metric.actual strong:not(:empty)){color:var(--green)}
+html[data-vk-theme="light"] :is(.market-change.down,.reaction-metric strong.down,.market-card.error .market-price){color:var(--red)}
+html[data-vk-theme="light"] :is(.market-change.flat,.reaction-metric strong.flat,.impact-holiday){color:var(--muted)}
+html[data-vk-theme="light"] :is(.accent,.midterms-title .accent-date){background:linear-gradient(90deg,#007b96,#287a37);background-clip:text;-webkit-background-clip:text;color:transparent}
+html[data-vk-theme="light"] #economic-calendar::after{color:#102530;background:linear-gradient(135deg,#c7f2fa,#91e77d)}
+html[data-vk-theme="light"] .site-footer-socials a:hover{color:var(--cyan)}
+@media(max-width:650px){.vk-theme-toggle{width:34px;height:34px;flex-basis:34px}.vk-theme-toggle svg{width:17px;height:17px}}
