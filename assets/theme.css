@@ -678,3 +678,237 @@ html[data-vk-theme="light"]
   }
 
 }
+
+
+/* ==================================================
+   VIKUNDEY ADAPTIVE THEME v1.2
+   Visual Upgrade & Contrast Fix
+================================================== */
+
+/* BACKGROUND GRID */
+
+html[data-vk-theme="light"] body::before {
+  opacity: .35;
+}
+
+
+/* GRADIENT TYPOGRAPHY */
+
+html[data-vk-theme="light"] .hero .hero-subtitle {
+  background: linear-gradient(
+    90deg,
+    #007b96,
+    #287a37
+  ) !important;
+
+  background-clip: text !important;
+  -webkit-background-clip: text !important;
+  color: transparent !important;
+}
+
+
+/* PLANET / GLOBE */
+
+html[data-vk-theme="light"] :is(.planet, .globe) {
+  background:
+    radial-gradient(
+      circle at 28% 20%,
+      #ffffff,
+      transparent 45%
+    ),
+    linear-gradient(
+      160deg,
+      #e0f5f7,
+      #a9dce3 60%,
+      #73b9c6
+    ) !important;
+
+  border-color: rgba(0,123,150,.32) !important;
+
+  box-shadow:
+    0 0 45px rgba(0,123,150,.10),
+    inset 0 0 35px rgba(255,255,255,.45);
+}
+
+html[data-vk-theme="light"]
+:is(.planet, .globe)::before {
+  border-color: rgba(0,123,150,.30) !important;
+}
+
+html[data-vk-theme="light"]
+:is(.planet, .globe)::after {
+  border-color: rgba(40,122,55,.30) !important;
+}
+
+
+/* ORBIT EFFECTS */
+
+html[data-vk-theme="light"] .orbit {
+  border-color: rgba(0,123,150,.48) !important;
+}
+
+html[data-vk-theme="light"] .orbit.two {
+  border-color: rgba(40,122,55,.42) !important;
+}
+
+
+/* MARKET BARS */
+
+html[data-vk-theme="light"] .chart-bars {
+  opacity: .85 !important;
+}
+
+html[data-vk-theme="light"]
+:is(.chart-bars span, .chart-bars i,
+    .market-bars span, .module-bars i) {
+
+  background: linear-gradient(
+    180deg,
+    rgba(40,122,55,.75),
+    rgba(0,123,150,.20)
+  ) !important;
+}
+
+
+/* SVG TREND LINE */
+
+html[data-vk-theme="light"]
+#trendGradient stop:first-child {
+  stop-color: #007b96;
+}
+
+html[data-vk-theme="light"]
+#trendGradient stop:last-child {
+  stop-color: #287a37;
+}
+
+html[data-vk-theme="light"] .trend path {
+  stroke-width: 3.5;
+}
+
+html[data-vk-theme="light"] .trend circle {
+  fill: #ffffff;
+  stroke: #007b96;
+  stroke-width: 1.8;
+}
+
+
+/* INFORMATION CARDS */
+
+html[data-vk-theme="light"]
+:is(.flow-card, .content-card, .logic, .final-cta) {
+
+  background: linear-gradient(
+    145deg,
+    #ffffff,
+    #f5fafb 65%,
+    #eef7ee
+  ) !important;
+
+  color: #142b38 !important;
+  border-color: #c9dce3 !important;
+
+  box-shadow:
+    0 12px 32px rgba(28,64,82,.06) !important;
+}
+
+html[data-vk-theme="light"]
+:is(.flow-card, .content-card) h3 {
+  color: #142b38 !important;
+}
+
+html[data-vk-theme="light"]
+:is(.flow-card, .content-card, .logic) p {
+  color: #4a6573 !important;
+}
+
+
+/* CONTENT LISTS */
+
+html[data-vk-theme="light"] .content-item {
+  color: #304b59 !important;
+}
+
+html[data-vk-theme="light"] .content-item .check {
+  color: #287a37 !important;
+}
+
+
+/* MACRO TO MARKET LOGIC */
+
+html[data-vk-theme="light"] .logic-step {
+  background: #f5fafb !important;
+  color: #142b38 !important;
+  border-color: #c9dce3 !important;
+}
+
+html[data-vk-theme="light"]
+:is(.logic-title, .content-label, .flow-number) {
+  color: #007b96 !important;
+}
+
+
+/* CONTACTS SECTION */
+
+html[data-vk-theme="light"] .vc-contacts {
+
+  background:
+    radial-gradient(
+      circle at 10% 0%,
+      rgba(46,199,241,.08),
+      transparent 38%
+    ),
+    radial-gradient(
+      circle at 90% 100%,
+      rgba(139,234,111,.12),
+      transparent 38%
+    ),
+    #ffffff !important;
+
+  border-color: #c9dce3 !important;
+
+  box-shadow:
+    0 12px 32px rgba(28,64,82,.06);
+}
+
+html[data-vk-theme="light"] .vc-contacts h2 {
+  color: #142b38 !important;
+}
+
+html[data-vk-theme="light"] .vc-contacts-kicker {
+  color: #007b96 !important;
+}
+
+html[data-vk-theme="light"] .vc-contact-link {
+  background: #f5fafb !important;
+  border-color: #c9dce3 !important;
+  color: #142b38 !important;
+}
+
+html[data-vk-theme="light"] .vc-contact-link svg {
+  color: #007b96 !important;
+}
+
+html[data-vk-theme="light"]
+.vc-contact-link:is(:hover, :focus-visible) {
+
+  background: #e8f5ef !important;
+  border-color: #83ba9b !important;
+
+  box-shadow:
+    0 8px 24px rgba(40,122,55,.10);
+}
+
+html[data-vk-theme="light"]
+.vc-contact-link:is(:hover, :focus-visible) svg {
+  color: #287a37 !important;
+}
+
+
+/* FOOTER */
+
+html[data-vk-theme="light"] .footer {
+  color: #526c7a !important;
+}
+
+/* END ADAPTIVE THEME v1.2 */
