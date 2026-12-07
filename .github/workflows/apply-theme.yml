@@ -1,0 +1,64 @@
+
+name: Vikundey Adaptive Theme
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Theme deployment mode"
+        required: true
+        default: "preview"
+        type: choice
+        options:
+          - preview
+          - apply
+
+permissions:
+  contents: write
+
+jobs:
+  apply-theme:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Preview theme changes
+        if: inputs.mode == 'preview'
+        run: |
+          python scripts/apply_theme.py --all
+
+      - name: Apply theme system
+        if: inputs.mode == 'apply'
+        run: |
+          python scripts/apply_theme.py --all --apply
+
+      - name: Show changes
+        if: inputs.mode == 'apply'
+        run: |
+          git diff --stat
+          git diff
+
+      - name: Create review branch
+        if: inputs.mode == 'apply'
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "No changes needed."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          BRANCH="theme-update-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+
+          git checkout -b "$BRANCH"
+          git add -- '*.html'
+          git commit -m "Apply Vikundey Adaptive Theme"
+          git push origin "$BRANCH"
