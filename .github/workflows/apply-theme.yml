@@ -4,6 +4,12 @@ name: Vikundey Adaptive Theme
 on:
   workflow_dispatch:
     inputs:
+      version:
+        description: "CSS Theme Version"
+        required: true
+        default: "1.2"
+        type: string
+
       mode:
         description: "Theme deployment mode"
         required: true
@@ -20,6 +26,9 @@ jobs:
   apply-theme:
     runs-on: ubuntu-latest
 
+    env:
+      THEME_VERSION: ${{ inputs.version }}
+
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -32,12 +41,12 @@ jobs:
       - name: Preview theme changes
         if: inputs.mode == 'preview'
         run: |
-          python scripts/apply_theme.py --all
+          python scripts/apply_theme.py --all --version "$THEME_VERSION"
 
       - name: Apply theme system
         if: inputs.mode == 'apply'
         run: |
-          python scripts/apply_theme.py --all --apply
+          python scripts/apply_theme.py --all --apply --version "$THEME_VERSION"
 
       - name: Show changes
         if: inputs.mode == 'apply'
@@ -56,9 +65,9 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          BRANCH="theme-update-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          BRANCH="theme-v${THEME_VERSION}-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
 
           git checkout -b "$BRANCH"
           git add -- '*.html'
-          git commit -m "Apply Vikundey Adaptive Theme"
+          git commit -m "Update Adaptive Theme to v${THEME_VERSION}"
           git push origin "$BRANCH"
