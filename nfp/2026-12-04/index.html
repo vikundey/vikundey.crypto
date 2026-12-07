@@ -40,7 +40,7 @@
     .metric strong { display:block; font-size:clamp(24px,4vw,36px); letter-spacing:-.04em; }
     .score { display:flex; justify-content:space-between; gap:10px; flex-wrap:wrap; margin:24px 0 8px; font-weight:800; }
     .meter { display:flex; height:12px; border-radius:20px; overflow:hidden; background:#ff8f8833; }
-    .meter span { width:42%; background:linear-gradient(90deg,var(--cyan),var(--green)); }
+    .meter span { width:33%; background:linear-gradient(90deg,var(--cyan),var(--green)); }
     .long { color:var(--green); } .short { color:var(--red); } .pending { color:var(--amber); }
     .tablewrap { overflow-x:auto; }
     table { width:100%; border-collapse:collapse; font-size:14px; min-width:620px; }
@@ -73,17 +73,18 @@
     </header>
     <main>
       <div class="hero">
-        <div class="kicker">US Labor Market · Pre-Fact Research</div>
+        <div class="kicker">US Labor Market · Post-Fact Research</div>
         <h1>🇺🇸 NFP <span class="accent">04.12.2026</span></h1>
         <p>Макросигнали, ринок праці, ділова активність та авторський сценарій реакції EUR/USD.</p>
         <div class="grid">
           <div class="metric"><small>Previous</small><strong>165K</strong></div>
           <div class="metric"><small>Forecast</small><strong>90K</strong></div>
-          <div class="metric"><small>Actual</small><strong class="pending">—</strong></div>
+          <div class="metric"><small>Actual</small><strong class="short">−6K</strong></div>
         </div>
-        <div class="score"><span>Signal Score</span><span><span class="long">42% LONG</span> / <span class="short">58% SHORT</span></span></div>
-        <div class="meter" role="img" aria-label="42% LONG, 58% SHORT"><span></span></div>
-        <p class="note">5 LONG / 7 SHORT · частка сигналів, не ймовірність результату. Авторський сценарій: EUR/USD LONG, якщо факт нижчий за консенсус.</p>
+        <div class="score"><span>Signal Score</span><span><span class="long">33% LONG</span> / <span class="short">67% SHORT</span></span></div>
+        <div class="meter" role="img" aria-label="33% LONG, 67% SHORT"><span></span></div>
+        <div class="grid"><div class="metric"><small>Predict · EUR/USD</small><strong class="long">LONG</strong></div><div class="metric"><small>Result</small><strong class="long">WIN</strong></div><div class="metric"><small>Release status</small><strong>POST-FACT</strong></div></div>
+        <p class="note">4 LONG / 8 SHORT · частка сигналів, не ймовірність результату. Авторський сценарій: EUR/USD LONG, якщо факт нижчий за консенсус.</p>
       </div>
       <section>
         <div class="kicker">01 · Macro Signals</div>
@@ -97,10 +98,10 @@
               <tr><td>IJC 3W</td><td>202</td><td>200</td><td>189</td><td><span class="signal short">SHORT</span></td></tr>
               <tr><td>IJC 4W</td><td>191</td><td>195</td><td>181</td><td><span class="signal short">SHORT</span></td></tr>
               <tr><td>ISM PMI Manufacturing</td><td>55.5</td><td>55</td><td>55.4</td><td><span class="signal short">SHORT</span></td></tr>
-              <tr><td>ISM Manufacturing Employment</td><td>52.4</td><td>—</td><td>52.2</td><td><span class="signal long">LONG</span></td></tr>
+              <tr><td>ISM Manufacturing Employment</td><td>52.4</td><td>—</td><td>54.2</td><td><span class="signal long">LONG</span></td></tr>
               <tr><td>ISM Manufacturing New Orders</td><td>55.5</td><td>—</td><td>56.9</td><td><span class="signal short">SHORT</span></td></tr>
               <tr><td>Michigan Consumer Sentiment</td><td>48</td><td>51.5</td><td>51.5</td><td><span class="signal short">SHORT</span></td></tr>
-              <tr><td>ISM Non-Manufacturing PMI</td><td>54.9</td><td>54.8</td><td>54.5</td><td><span class="signal long">LONG</span></td></tr>
+              <tr><td>ISM Non-Manufacturing PMI</td><td>54.5</td><td>54.5</td><td>55.8</td><td><span class="signal short">SHORT</span></td></tr>
               <tr><td>ISM Services Employment</td><td>51.4</td><td>—</td><td>48.9</td><td><span class="signal long">LONG</span></td></tr>
               <tr><td>ISM Services New Orders</td><td>55.9</td><td>—</td><td>61.9</td><td><span class="signal short">SHORT</span></td></tr>
               <tr><td>Previous NFP</td><td>60</td><td>65</td><td>165</td><td><span class="signal short">SHORT</span></td></tr>
@@ -112,6 +113,7 @@
       <section>
         <div class="kicker">02 · Vikundey Thinking</div>
         <h2>Vikundey Thinking</h2>
+        <p class="note">Збережений Pre-Fact контекст. Оновлена таблиця містить уточнені значення: Manufacturing Employment 54.2 та Services PMI 55.8; вони відрізняються від чисел у первинному аналізі.</p>
         <h3>Ринок праці · IJC та Challenger Job Cuts</h3>
         <p>За місячний відрізок IJC знизилися з 191K до 181K. Попри зростання на окремих тижнях, подальше зниження компенсувало цей рух. Авторка оцінює загальний вплив IJC на долар як позитивний: менший потік нових заявок може свідчити про меншу кількість звільнень.</p>
         <p>Водночас Challenger Job Cuts, за авторським оглядом, зросли майже вдвічі. Авторка припускає, що частина оголошених скорочень могла відобразитися в IJC та показниках зайнятості Manufacturing і Services. Загальна оцінка ринку праці — негативний тиск на NFP та DXY.</p>
@@ -136,8 +138,8 @@
       </section>
       <section>
         <div class="kicker">04 · Post-Fact</div>
-        <h2 class="pending">Очікуємо реліз</h2>
-        <p>Actual, реакція ринку та оцінка WIN / LOSE будуть додані після отримання фактичних даних.</p>
+        <h2 class="long">Result · WIN</h2>
+        <p>Фактичний NFP: −6K проти консенсусу 90K (відхилення −96K). Реалізувалася умова авторського LONG-сценарію. У документі результат позначено WIN. Графік фактичної реакції EUR/USD та дані угоди не надано.</p>
       </section>
       <a class="back" href="/nfp/access/">← До бібліотеки NFP</a>
     </main>
