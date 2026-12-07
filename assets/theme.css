@@ -1,27 +1,680 @@
-/* Vikundey Adaptive Theme — public home pilot. Dark styles remain native. */
-.vk-theme-toggle{display:inline-grid;place-items:center;flex:0 0 40px;width:40px;height:40px;border-radius:13px;border:1px solid rgba(46,199,241,.25);background:rgba(46,199,241,.08);color:#f2d77b;cursor:pointer;padding:0;font:inherit}
-.vk-theme-toggle svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.vk-theme-toggle:focus-visible{outline:2px solid #0085a0;outline-offset:3px}
-html[data-vk-theme="light"]{color-scheme:light}
-html[data-vk-theme="light"] .vk-theme-toggle{background:#e8f1f5;color:#174b62;border-color:#b9d4df}
-html[data-vk-theme="light"] body{--bg:#f0f5f7;--bg2:#e7eff3;--panel:#fff;--panel2:#f6fafb;--text:#142b38;--muted:#4a6573;--muted2:#526c7a;--line:#c9dce3;--line2:#dce7eb;--cyan:#007b96;--green:#287a37;--red:#b53b39;--amber:#8a5a08;--shadow:0 18px 55px rgba(28,64,82,.09);color:var(--text);background:radial-gradient(circle at 8% 4%,#d5f1f7,transparent 32%),radial-gradient(circle at 95% 15%,#e2f5de,transparent 32%),#f0f5f7}
-html[data-vk-theme="light"] body::before{background-image:linear-gradient(rgba(35,86,108,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(35,86,108,.035) 1px,transparent 1px)}
-html[data-vk-theme="light"] :is(.site-nav,.topbar){background:#ffffffef;border-color:var(--line);box-shadow:var(--shadow)}
-html[data-vk-theme="light"] :is(.site-links,.nav) a{color:var(--text)}
-html[data-vk-theme="light"] :is(.site-links,.nav) a:hover{background:#e6eff3;color:var(--text)}
-html[data-vk-theme="light"] :is(.site-links,.nav) :is(a.active,.profile-link),html[data-vk-theme="light"] :is(.filter-btn.active,.market-chip.primary,.election-meta-chip.primary,.result-banner,.public-research-cta){background:linear-gradient(135deg,#40cce5,#91e77d);color:#102530}
-html[data-vk-theme="light"] :is(.hero-main,.hero-side,.research-card,.logic-row,.midterms-shell,.public-research-card,.market-reaction-shell,#economic-calendar,.calendar-shell){background:linear-gradient(135deg,#fff,#f1f9fa 60%,#e8f5e7);border-color:var(--line);box-shadow:var(--shadow)}
-html[data-vk-theme="light"] :is(.calendar-top,.calendar-day,.market-card,.result-card,.reaction-metric,.filter-btn,.market-chip,.election-meta-chip,.site-footer-socials a){background:#f8fbfc;border-color:var(--line);box-shadow:none;color:var(--text)}
-html[data-vk-theme="light"] :is(.filter-btn.active,.market-chip.primary,.election-meta-chip.primary){background:linear-gradient(135deg,#40cce5,#91e77d);color:#102530}
-html[data-vk-theme="light"] :is(.event-row:hover,.market-card:hover){background:#e8f4f6}
-html[data-vk-theme="light"] :is(.hero-copy,.site-footer-tagline,.site-footer-bottom,.calendar-footer,.calendar-footer a,.market-note,.market-edit-hint,.market-live-label,.market-reaction-head,.market-reaction-time,.reaction-pending,.research-premium-note,.metric span,.reaction-metric span,.result-heading span,.result-card span,.result-card small,footer,.site-footer-links a){color:var(--muted)}
-html[data-vk-theme="light"] :is(.research-open,.day-title,.metric strong,.market-price,.midterms-title,.result-heading strong,.result-card strong,footer strong,#economic-calendar .section-head h2){color:var(--text)}
-html[data-vk-theme="light"] #economic-calendar .section-head p{color:var(--muted)}
-html[data-vk-theme="light"] #economic-calendar .kicker{color:var(--cyan);background:#e3f5f8}
-html[data-vk-theme="light"] :is(.live-pill,.premium-badge,.market-change.up,.reaction-metric strong.up,.metric.actual strong:not(:empty)){color:var(--green)}
-html[data-vk-theme="light"] :is(.market-change.down,.reaction-metric strong.down,.market-card.error .market-price){color:var(--red)}
-html[data-vk-theme="light"] :is(.market-change.flat,.reaction-metric strong.flat,.impact-holiday){color:var(--muted)}
-html[data-vk-theme="light"] :is(.accent,.midterms-title .accent-date){background:linear-gradient(90deg,#007b96,#287a37);background-clip:text;-webkit-background-clip:text;color:transparent}
-html[data-vk-theme="light"] #economic-calendar::after{color:#102530;background:linear-gradient(135deg,#c7f2fa,#91e77d)}
-html[data-vk-theme="light"] .site-footer-socials a:hover{color:var(--cyan)}
-@media(max-width:650px){.vk-theme-toggle{width:34px;height:34px;flex-basis:34px}.vk-theme-toggle svg{width:17px;height:17px}}
+
+/* ==================================================
+   VIKUNDEY ADAPTIVE THEME v1.1
+   Global Dark / Light Mode
+   Dark theme remains native.
+================================================== */
+
+/* THEME TOGGLE */
+
+.vk-theme-toggle {
+  display: inline-grid;
+  place-items: center;
+  flex: 0 0 40px;
+  width: 40px;
+  height: 40px;
+  border-radius: 13px;
+  border: 1px solid rgba(46,199,241,.25);
+  background: rgba(46,199,241,.08);
+  color: #f2d77b;
+  cursor: pointer;
+  padding: 0;
+  font: inherit;
+}
+
+.vk-theme-toggle svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.vk-theme-toggle:focus-visible {
+  outline: 2px solid #0085a0;
+  outline-offset: 3px;
+}
+
+
+/* ==================================================
+   LIGHT THEME VARIABLES
+================================================== */
+
+html[data-vk-theme="light"] {
+  color-scheme: light;
+}
+
+html[data-vk-theme="light"] body {
+  --bg: #f0f5f7;
+  --bg2: #e7eff3;
+  --panel: #ffffff;
+  --panel2: #f6fafb;
+
+  --text: #142b38;
+  --muted: #4a6573;
+  --muted2: #526c7a;
+
+  --line: #c9dce3;
+  --line2: #dce7eb;
+
+  --cyan: #007b96;
+  --green: #287a37;
+  --red: #b53b39;
+  --amber: #8a5a08;
+
+  --shadow: 0 18px 55px rgba(28,64,82,.09);
+
+  color: var(--text);
+
+  background:
+    radial-gradient(
+      circle at 8% 4%,
+      #d5f1f7,
+      transparent 32%
+    ),
+    radial-gradient(
+      circle at 95% 15%,
+      #e2f5de,
+      transparent 32%
+    ),
+    #f0f5f7;
+}
+
+html[data-vk-theme="light"] body::before {
+  background-image:
+    linear-gradient(
+      rgba(35,86,108,.035) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      90deg,
+      rgba(35,86,108,.035) 1px,
+      transparent 1px
+    );
+}
+
+
+/* ==================================================
+   NAVIGATION
+================================================== */
+
+html[data-vk-theme="light"] .vk-theme-toggle {
+  background: #e8f1f5;
+  color: #174b62;
+  border-color: #b9d4df;
+}
+
+html[data-vk-theme="light"]
+:is(.site-nav, .topbar) {
+  background: #ffffffef !important;
+  border-color: var(--line);
+  box-shadow: var(--shadow);
+}
+
+html[data-vk-theme="light"]
+:is(.site-links, .nav, .topbar nav, .site-nav) a {
+  color: var(--text) !important;
+}
+
+html[data-vk-theme="light"]
+:is(.brand, .brand-name, .brand-text) {
+  color: var(--text) !important;
+}
+
+html[data-vk-theme="light"]
+:is(.site-links, .nav, .topbar nav) a:hover {
+  background: #e6eff3;
+  color: var(--text);
+}
+
+html[data-vk-theme="light"]
+:is(
+  .site-links,
+  .nav,
+  .topbar nav,
+  .site-nav
+)
+:is(a.active, .profile-link) {
+  background: linear-gradient(
+    135deg,
+    #40cce5,
+    #91e77d
+  ) !important;
+
+  color: #102530 !important;
+}
+
+
+/* ==================================================
+   TYPOGRAPHY
+================================================== */
+
+html[data-vk-theme="light"]
+:is(
+  h1, h2, h3, h4, h5,
+  .hero-title,
+  .section-title,
+  .module-title,
+  .research-title,
+  .article-title,
+  .thought-title,
+  .framework-title,
+  .visual-title,
+  .card-title,
+  .feature-title,
+  .archive-title,
+  .analysis-title,
+  .step-title,
+  .day-title
+) {
+  color: var(--text) !important;
+}
+
+html[data-vk-theme="light"]
+:is(
+  p,
+  .hero-copy,
+  .hero-description,
+  .hero-subtitle,
+  .section-description,
+  .section-head p,
+  .module-copy,
+  .research-copy,
+  .thought-copy,
+  .article-copy,
+  .article-description,
+  .card-copy,
+  .card-description,
+  .feature-copy,
+  .visual-copy,
+  .step-copy,
+  .muted,
+  .note,
+  .subtitle,
+  .description
+) {
+  color: var(--muted) !important;
+}
+
+html[data-vk-theme="light"]
+:is(
+  .kicker,
+  .eyebrow,
+  .section-kicker,
+  .module-label,
+  .research-tag,
+  .visual-label,
+  .framework-kicker
+) {
+  color: var(--cyan) !important;
+}
+
+html[data-vk-theme="light"]
+:is(
+  .thought-kicker,
+  .research-card.green .research-tag,
+  .module.thoughts .module-label
+) {
+  color: var(--green) !important;
+}
+
+
+/* ==================================================
+   HERO SECTIONS
+================================================== */
+
+html[data-vk-theme="light"]
+:is(
+  .hero,
+  .hero-shell,
+  .hero-main,
+  .hero-side,
+  .hero-panel,
+  .hero-left,
+  .hero-right,
+  .hero-copy-wrap,
+  .hero-content,
+  .hero-visual
+) {
+  background:
+    linear-gradient(
+      135deg,
+      #ffffff,
+      #f1f9fa 60%,
+      #e8f5e7
+    ) !important;
+
+  color: var(--text);
+  border-color: var(--line);
+}
+
+html[data-vk-theme="light"]
+:is(
+  .hero-copy-wrap,
+  .hero-content,
+  .hero-left,
+  .hero-right,
+  .hero-visual
+) {
+  background: transparent !important;
+}
+
+html[data-vk-theme="light"]
+:is(.hero, .hero-shell, .hero-main, .hero-side) {
+  box-shadow: var(--shadow);
+}
+
+html[data-vk-theme="light"]
+:is(.globe, .thought-core, .calc-core) {
+  background:
+    radial-gradient(
+      circle,
+      rgba(46,199,241,.13),
+      rgba(139,234,111,.07),
+      transparent 75%
+    );
+}
+
+
+/* ==================================================
+   CARDS AND PANELS
+================================================== */
+
+html[data-vk-theme="light"]
+:is(
+  .research-card,
+  .module,
+  .module.calculator-tool,
+  .thought-feature,
+  .thought-card,
+  .article-card,
+  .feature-card,
+  .info-card,
+  .step-card,
+  .visual-card,
+  .archive-card,
+  .analysis-card,
+  .review-card,
+  .scenario,
+  .scenario-card,
+  .reaction-card,
+  .factcard,
+  .factbox,
+  .thinking-copy,
+  .result-card,
+  .metric,
+  .analysis-stat,
+  .framework,
+  .account-strip,
+  .contact-card,
+  .logic-row,
+  .midterms-shell,
+  .public-research-card,
+  .market-reaction-shell,
+  #economic-calendar,
+  .calendar-shell
+) {
+  background:
+    linear-gradient(
+      135deg,
+      #ffffff,
+      #f1f9fa 60%,
+      #e8f5e7
+    ) !important;
+
+  color: var(--text);
+  border-color: var(--line) !important;
+  box-shadow: var(--shadow);
+}
+
+html[data-vk-theme="light"]
+:is(
+  .module:hover,
+  .research-card:hover,
+  .thought-card:hover,
+  .article-card:hover,
+  .archive-card:hover
+) {
+  border-color: rgba(0,123,150,.38) !important;
+  box-shadow: 0 20px 50px rgba(28,64,82,.12);
+}
+
+html[data-vk-theme="light"]
+:is(
+  .calendar-top,
+  .calendar-day,
+  .market-card,
+  .result-card,
+  .reaction-metric,
+  .analysis-stat,
+  .factcard,
+  .filter-btn,
+  .market-chip,
+  .election-meta-chip,
+  .site-footer-socials a
+) {
+  background: #f8fbfc !important;
+  border-color: var(--line);
+  box-shadow: none;
+  color: var(--text);
+}
+
+
+/* ==================================================
+   METRICS AND TABLES
+================================================== */
+
+html[data-vk-theme="light"]
+:is(
+  .metric strong,
+  .metric-value,
+  .analysis-stat strong,
+  .research-value strong,
+  .result-heading strong,
+  .result-card strong,
+  .factcard strong,
+  .market-price
+) {
+  color: var(--text);
+}
+
+html[data-vk-theme="light"]
+:is(
+  .metric span,
+  .metric small,
+  .analysis-stat small,
+  .research-value span,
+  .reaction-metric span,
+  .result-heading span,
+  .result-card span,
+  .result-card small,
+  .factcard small
+) {
+  color: var(--muted) !important;
+}
+
+html[data-vk-theme="light"] table {
+  color: var(--text);
+  background: #ffffff;
+  border-color: var(--line);
+}
+
+html[data-vk-theme="light"] th {
+  color: var(--muted) !important;
+  background: #e7f0f3;
+  border-color: var(--line);
+}
+
+html[data-vk-theme="light"] td {
+  color: var(--text);
+  border-color: var(--line);
+}
+
+html[data-vk-theme="light"] tbody tr:hover {
+  background: #edf6f8;
+}
+
+
+/* ==================================================
+   BUTTONS AND LINKS
+================================================== */
+
+html[data-vk-theme="light"]
+:is(
+  .module-link,
+  .research-open,
+  .article-link,
+  .thought-link,
+  .card-link,
+  .archive-link,
+  .back,
+  .back-link,
+  .read-link
+) {
+  color: var(--text) !important;
+}
+
+html[data-vk-theme="light"]
+:is(
+  .btn-primary,
+  .primary-btn,
+  .button-primary,
+  .cta-primary,
+  .public-research-cta,
+  .filter-btn.active,
+  .market-chip.primary,
+  .election-meta-chip.primary,
+  .result-banner
+) {
+  background:
+    linear-gradient(
+      135deg,
+      #40cce5,
+      #91e77d
+    ) !important;
+
+  color: #102530 !important;
+}
+
+html[data-vk-theme="light"]
+:is(
+  .btn-secondary,
+  .secondary-btn,
+  .button-secondary,
+  .cta-secondary,
+  .ghost-btn,
+  .btn-outline,
+  .category-link,
+  .category-btn
+) {
+  background: #f8fbfc !important;
+  color: var(--text) !important;
+  border-color: var(--line) !important;
+}
+
+
+/* ==================================================
+   SIGNALS AND STATUS COLORS
+================================================== */
+
+html[data-vk-theme="light"]
+:is(
+  .long,
+  .win,
+  .positive,
+  .reaction-long,
+  .pill.win,
+  .signal.long,
+  .market-change.up,
+  .reaction-metric strong.up,
+  .premium-badge,
+  .live-pill
+) {
+  color: #287a37 !important;
+}
+
+html[data-vk-theme="light"]
+:is(
+  .short,
+  .lose,
+  .negative,
+  .actual-negative,
+  .reaction-short,
+  .pill.lose,
+  .signal.short,
+  .market-change.down,
+  .reaction-metric strong.down,
+  .market-card.error .market-price
+) {
+  color: #b53b39 !important;
+}
+
+html[data-vk-theme="light"]
+:is(.pending, .warning, .impact-medium) {
+  color: #8a5a08 !important;
+}
+
+html[data-vk-theme="light"]
+:is(.pill.win, .signal.long) {
+  background: #e5f4e5;
+  border-color: #b9dbba;
+}
+
+html[data-vk-theme="light"]
+:is(.pill.lose, .signal.short) {
+  background: #fceaea;
+  border-color: #efc5c5;
+}
+
+html[data-vk-theme="light"]
+:is(
+  .market-change.flat,
+  .reaction-metric strong.flat,
+  .impact-holiday
+) {
+  color: var(--muted);
+}
+
+
+/* ==================================================
+   GRADIENT TEXT
+================================================== */
+
+html[data-vk-theme="light"]
+:is(
+  .accent,
+  .midterms-title .accent-date
+) {
+  background:
+    linear-gradient(
+      90deg,
+      #007b96,
+      #287a37
+    ) !important;
+
+  background-clip: text !important;
+  -webkit-background-clip: text !important;
+  color: transparent !important;
+}
+
+
+/* ==================================================
+   ECONOMIC CALENDAR AND MARKET PULSE
+================================================== */
+
+html[data-vk-theme="light"]
+:is(.event-row:hover, .market-card:hover) {
+  background: #e8f4f6;
+}
+
+html[data-vk-theme="light"]
+#economic-calendar .section-head h2 {
+  color: var(--text);
+}
+
+html[data-vk-theme="light"]
+#economic-calendar .section-head p {
+  color: var(--muted);
+}
+
+html[data-vk-theme="light"]
+#economic-calendar .kicker {
+  color: var(--cyan);
+  background: #e3f5f8;
+}
+
+html[data-vk-theme="light"]
+#economic-calendar::after {
+  color: #102530;
+  background: linear-gradient(
+    135deg,
+    #c7f2fa,
+    #91e77d
+  );
+}
+
+html[data-vk-theme="light"]
+:is(
+  .calendar-footer,
+  .calendar-footer a,
+  .market-note,
+  .market-edit-hint,
+  .market-live-label,
+  .market-reaction-head,
+  .market-reaction-time,
+  .reaction-pending,
+  .research-premium-note
+) {
+  color: var(--muted);
+}
+
+
+/* ==================================================
+   FORM CONTROLS
+================================================== */
+
+html[data-vk-theme="light"]
+:is(
+  input:not([type="checkbox"]):not([type="radio"])
+    :not([type="range"]):not([type="hidden"])
+    :not([type="submit"]):not([type="button"]),
+  select,
+  textarea
+) {
+  background: #ffffff;
+  color: var(--text);
+  border-color: var(--line);
+}
+
+html[data-vk-theme="light"] ::placeholder {
+  color: #647985;
+  opacity: 1;
+}
+
+
+/* ==================================================
+   FOOTER
+================================================== */
+
+html[data-vk-theme="light"]
+:is(
+  footer,
+  .site-footer,
+  .site-footer-tagline,
+  .site-footer-bottom,
+  .site-footer-links a
+) {
+  color: var(--muted);
+  border-color: var(--line);
+}
+
+html[data-vk-theme="light"] footer strong {
+  color: var(--text);
+}
+
+html[data-vk-theme="light"]
+.site-footer-socials a:hover {
+  color: var(--cyan);
+}
+
+
+/* ==================================================
+   MOBILE
+================================================== */
+
+@media(max-width:650px) {
+
+  .vk-theme-toggle {
+    width: 34px;
+    height: 34px;
+    flex-basis: 34px;
+  }
+
+  .vk-theme-toggle svg {
+    width: 17px;
+    height: 17px;
+  }
+
+}
