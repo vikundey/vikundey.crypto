@@ -1,10 +1,10 @@
 {
   "source": "Forex Factory + FRED",
   "timezone": "Europe/Kyiv",
-  "updated_at": "2026-12-08T04:56:22.535058+02:00",
+  "updated_at": "2026-12-08T18:47:36.501895+02:00",
   "week_start": "2026-12-07",
   "week_end": "2026-12-11",
-  "event_count": 28,
+  "event_count": 29,
   "events": [
     {
       "title": "Consumer Credit m/m",
@@ -41,14 +41,14 @@
       "country": "USD",
       "impact": "Low",
       "forecast": "",
-      "previous": "",
+      "previous": "21.0K",
       "actual": "",
       "actual_source": "",
-      "date_iso": "2026-12-08T15:15:00+02:00",
+      "date_iso": "2026-12-08T15:14:00+02:00",
       "date": "2026-12-08",
       "day": "TUE",
-      "time": "15:15",
-      "timestamp": 1796735700,
+      "time": "15:14",
+      "timestamp": 1796735640,
       "impact_rank": 1
     },
     {
@@ -56,14 +56,14 @@
       "country": "USD",
       "impact": "Low",
       "forecast": "",
-      "previous": "21.0K",
+      "previous": "16.5K",
       "actual": "",
       "actual_source": "",
-      "date_iso": "2026-12-08T15:16:00+02:00",
+      "date_iso": "2026-12-08T15:15:00+02:00",
       "date": "2026-12-08",
       "day": "TUE",
-      "time": "15:16",
-      "timestamp": 1796735760,
+      "time": "15:15",
+      "timestamp": 1796735700,
       "impact_rank": 1
     },
     {
@@ -110,6 +110,21 @@
       "time": "15:30",
       "timestamp": 1796736600,
       "impact_rank": 1
+    },
+    {
+      "title": "Treasury Sec Bessent Speaks",
+      "country": "USD",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "",
+      "actual": "",
+      "actual_source": "",
+      "date_iso": "2026-12-08T16:30:00+02:00",
+      "date": "2026-12-08",
+      "day": "TUE",
+      "time": "16:30",
+      "timestamp": 1796740200,
+      "impact_rank": 2
     },
     {
       "title": "10-y Bond Auction",
