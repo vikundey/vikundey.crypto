@@ -1956,3 +1956,355 @@ html[data-vk-theme="light"][data-vk-page="thoughts-article"] :focus-visible {out
 /* Fallback toolbar for future articles without an existing navbar. */
 html[data-vk-page="thoughts-article"] .vk-article-toolbar {display:flex;justify-content:flex-end;gap:12px;align-items:center;padding:10px 0;}
 /* END v1.8 */
+
+/* =========================================================
+   Adaptive Theme v1.9 — Light Glow Accents
+   Додати в самий кінець assets/theme.css
+   ========================================================= */
+
+html[data-vk-theme="light"] {
+  --vk-glow-cyan: rgba(46, 199, 241, 0.18);
+  --vk-glow-green: rgba(139, 234, 111, 0.18);
+  --vk-glow-blue: rgba(64, 170, 255, 0.12);
+  --vk-glow-soft: 0 18px 40px rgba(40, 95, 120, 0.10);
+  --vk-glow-strong: 0 24px 60px rgba(46, 199, 241, 0.14);
+  --vk-accent-gradient: linear-gradient(135deg, #2ec7f1 0%, #8bea6f 100%);
+}
+
+/* -----------------------------------------
+   1. Живіший фон
+----------------------------------------- */
+html[data-vk-theme="light"] body {
+  position: relative;
+  overflow-x: hidden;
+}
+
+html[data-vk-theme="light"] body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  background:
+    radial-gradient(circle at 12% 18%, rgba(46,199,241,.16), transparent 24%),
+    radial-gradient(circle at 85% 12%, rgba(139,234,111,.14), transparent 22%),
+    radial-gradient(circle at 22% 72%, rgba(64,170,255,.10), transparent 20%),
+    radial-gradient(circle at 78% 68%, rgba(139,234,111,.10), transparent 20%);
+  animation: vkLightAmbient 16s ease-in-out infinite alternate;
+}
+
+@keyframes vkLightAmbient {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1);
+    opacity: 0.95;
+  }
+  50% {
+    transform: translate3d(0, -8px, 0) scale(1.03);
+    opacity: 1;
+  }
+  100% {
+    transform: translate3d(0, 6px, 0) scale(1.05);
+    opacity: 0.92;
+  }
+}
+
+/* Щоб контент був поверх glow */
+html[data-vk-theme="light"] main,
+html[data-vk-theme="light"] .site-shell,
+html[data-vk-theme="light"] .page-shell,
+html[data-vk-theme="light"] .layout-shell {
+  position: relative;
+  z-index: 1;
+}
+
+/* -----------------------------------------
+   2. Hero / великі секції
+----------------------------------------- */
+html[data-vk-theme="light"] :is(
+  .hero-main,
+  .hero-side,
+  .research-card,
+  .logic-row,
+  .midterms-shell,
+  .public-research-card,
+  .market-reaction-shell,
+  #economic-calendar,
+  .calendar-shell
+) {
+  position: relative;
+  overflow: hidden;
+  box-shadow: var(--vk-glow-soft);
+}
+
+html[data-vk-theme="light"] :is(
+  .hero-main,
+  .hero-side,
+  .research-card,
+  .logic-row,
+  .midterms-shell,
+  .public-research-card,
+  .market-reaction-shell,
+  #economic-calendar,
+  .calendar-shell
+)::before {
+  content: "";
+  position: absolute;
+  inset: -20% auto auto -10%;
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  background: radial-gradient(circle, var(--vk-glow-cyan) 0%, transparent 68%);
+  pointer-events: none;
+  animation: vkOrbFloat 10s ease-in-out infinite alternate;
+}
+
+html[data-vk-theme="light"] :is(
+  .hero-main,
+  .hero-side,
+  .research-card,
+  .logic-row,
+  .midterms-shell,
+  .public-research-card,
+  .market-reaction-shell,
+  #economic-calendar,
+  .calendar-shell
+)::after {
+  content: "";
+  position: absolute;
+  right: -60px;
+  bottom: -60px;
+  width: 240px;
+  height: 240px;
+  border-radius: 50%;
+  background: radial-gradient(circle, var(--vk-glow-green) 0%, transparent 70%);
+  pointer-events: none;
+  animation: vkOrbFloat 12s ease-in-out infinite alternate-reverse;
+}
+
+@keyframes vkOrbFloat {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1);
+    opacity: 0.65;
+  }
+  100% {
+    transform: translate3d(10px, -12px, 0) scale(1.08);
+    opacity: 0.95;
+  }
+}
+
+/* -----------------------------------------
+   3. Кнопки та CTA
+----------------------------------------- */
+html[data-vk-theme="light"] :is(
+  .public-research-cta,
+  .research-open,
+  .market-chip.primary,
+  .filter-btn.active,
+  .election-meta-chip.primary,
+  .site-links a.active,
+  .nav a.active,
+  .profile-link
+) {
+  position: relative;
+  box-shadow:
+    0 10px 24px rgba(46,199,241,.18),
+    0 8px 20px rgba(139,234,111,.14);
+  transition: transform .25s ease, box-shadow .25s ease, filter .25s ease;
+}
+
+html[data-vk-theme="light"] :is(
+  .public-research-cta,
+  .research-open,
+  .market-chip.primary,
+  .filter-btn.active,
+  .election-meta-chip.primary,
+  .site-links a.active,
+  .nav a.active,
+  .profile-link
+):hover {
+  transform: translateY(-1px);
+  box-shadow:
+    0 14px 30px rgba(46,199,241,.24),
+    0 12px 24px rgba(139,234,111,.18);
+  filter: saturate(1.04);
+}
+
+/* shimmer sweep */
+html[data-vk-theme="light"] :is(
+  .public-research-cta,
+  .research-open
+) {
+  overflow: hidden;
+}
+
+html[data-vk-theme="light"] :is(
+  .public-research-cta,
+  .research-open
+)::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 60%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255,255,255,.18) 45%,
+    rgba(255,255,255,.42) 50%,
+    transparent 100%
+  );
+  transform: skewX(-20deg);
+  animation: vkShimmer 4.5s ease-in-out infinite;
+}
+
+@keyframes vkShimmer {
+  0%, 70% { left: -120%; }
+  100% { left: 140%; }
+}
+
+/* -----------------------------------------
+   4. Картки
+----------------------------------------- */
+html[data-vk-theme="light"] :is(
+  .calendar-day,
+  .market-card,
+  .result-card,
+  .reaction-metric,
+  .site-footer-socials a
+) {
+  transition:
+    transform .25s ease,
+    box-shadow .25s ease,
+    border-color .25s ease,
+    background .25s ease;
+}
+
+html[data-vk-theme="light"] :is(
+  .calendar-day,
+  .market-card,
+  .result-card,
+  .reaction-metric,
+  .site-footer-socials a
+):hover {
+  transform: translateY(-2px);
+  border-color: rgba(46, 199, 241, 0.25);
+  box-shadow:
+    0 12px 28px rgba(46,199,241,.10),
+    0 10px 18px rgba(139,234,111,.08);
+}
+
+/* -----------------------------------------
+   5. Маленькі badge / pills
+----------------------------------------- */
+html[data-vk-theme="light"] :is(
+  .premium-badge,
+  .live-pill,
+  .kicker
+) {
+  box-shadow: 0 0 0 rgba(46,199,241,0);
+  animation: vkPulseSoft 3.2s ease-in-out infinite;
+}
+
+@keyframes vkPulseSoft {
+  0%, 100% {
+    box-shadow: 0 0 0 rgba(46,199,241,0);
+  }
+  50% {
+    box-shadow: 0 0 16px rgba(46,199,241,.16);
+  }
+}
+
+/* -----------------------------------------
+   6. Підсвітка заголовків секцій
+----------------------------------------- */
+html[data-vk-theme="light"] :is(
+  .section-head h2,
+  .day-title,
+  .midterms-title,
+  .result-heading strong
+) {
+  position: relative;
+}
+
+html[data-vk-theme="light"] :is(
+  .section-head h2,
+  .day-title,
+  .midterms-title,
+  .result-heading strong
+)::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -8px;
+  width: 72px;
+  height: 3px;
+  border-radius: 999px;
+  background: var(--vk-accent-gradient);
+  opacity: 0.7;
+  box-shadow: 0 0 14px rgba(46,199,241,.25);
+}
+
+/* -----------------------------------------
+   7. Thoughts articles — універсально
+----------------------------------------- */
+html[data-vk-theme="light"][data-vk-page="thoughts-article"] :is(
+  .vk-article-section,
+  .article-section,
+  .article-card,
+  .insight-card,
+  .content-card,
+  .chart-card,
+  .toc-card
+) {
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 16px 40px rgba(30, 72, 92, 0.08);
+  transition: box-shadow .25s ease, transform .25s ease, border-color .25s ease;
+}
+
+html[data-vk-theme="light"][data-vk-page="thoughts-article"] :is(
+  .vk-article-section,
+  .article-section,
+  .article-card,
+  .insight-card,
+  .content-card,
+  .chart-card,
+  .toc-card
+):hover {
+  box-shadow:
+    0 18px 44px rgba(46,199,241,.10),
+    0 12px 28px rgba(139,234,111,.08);
+  border-color: rgba(46,199,241,.18);
+}
+
+html[data-vk-theme="light"][data-vk-page="thoughts-article"] :is(
+  .vk-article-section,
+  .article-section,
+  .article-card,
+  .insight-card,
+  .content-card,
+  .chart-card,
+  .toc-card
+)::before {
+  content: "";
+  position: absolute;
+  top: -80px;
+  right: -80px;
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(46,199,241,.10), transparent 70%);
+  pointer-events: none;
+}
+
+html[data-vk-theme="light"][data-vk-page="thoughts-article"] :is(
+  .vk-gradient,
+  .accent,
+  .gradient-text
+) {
+  background: linear-gradient(90deg, #1299c7 0%, #34c6bf 42%, #67d96f 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
