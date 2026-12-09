@@ -1829,3 +1829,130 @@ html[data-vk-theme="light"] body:has(.library-section#geopolitics .category-pane
 
 
 /* END ADAPTIVE THEME v1.7 */
+
+/* ==================================================
+   VIKUNDEY ADAPTIVE THEME v1.8 — THOUGHTS ARTICLES
+   Scope: html[data-vk-page="thoughts-article"] (theme.js)
+   All overrides apply only to light mode.
+================================================== */
+html[data-vk-theme="light"][data-vk-page="thoughts-article"] body {
+  --ink: #142b38;
+  --white: #142b38;
+  --bg-2: #e7eff3;
+  --panel-2: #f6fafb;
+  --muted-2: #526c7a;
+  --vk-article-surface: linear-gradient(145deg,#fff,#f5fafb 65%,#eef7ee);
+  --vk-article-shadow: 0 12px 32px rgba(28,64,82,.07);
+  --vk-brand: linear-gradient(90deg,#2ec7f1,#8bea6f);
+}
+
+/* Navigation variants, including the older article templates. */
+html[data-vk-theme="light"][data-vk-page="thoughts-article"] :is(header:not(.hero):has(> .nav), .wrap > nav, .topbar, .site-nav, .vk-article-toolbar) {
+  background: #fff !important;
+  color: var(--text) !important;
+  border-color: var(--line) !important;
+  box-shadow: var(--vk-article-shadow) !important;
+}
+html[data-vk-theme="light"][data-vk-page="thoughts-article"] :is(nav, header > .nav) a {
+  color: var(--text) !important;
+}
+html[data-vk-theme="light"][data-vk-page="thoughts-article"] :is(nav,header > .nav) a.active {
+  background: var(--vk-brand) !important;
+  color: #102530 !important;
+}
+html[data-vk-theme="light"][data-vk-page="thoughts-article"] :is(.toc a,.back,.back-link,.category-nav a) {
+  color: var(--text) !important;
+  border-color: var(--line) !important;
+}
+html[data-vk-theme="light"][data-vk-page="thoughts-article"] :is(.toc a,.back):hover {
+  background: #e4f4f6 !important;
+}
+
+/* Article shells; do not paint structural grids or wrappers. */
+html[data-vk-theme="light"][data-vk-page="thoughts-article"] :is(.article-hero,.hero,.panel,.block,.section,article > section,main > section:not(.hero),.vk-article-section,.sidebar-inner) {
+  background: var(--vk-article-surface) !important;
+  color: var(--text) !important;
+  border-color: var(--line) !important;
+  box-shadow: var(--vk-article-shadow) !important;
+}
+/* The two education templates deliberately have unboxed heroes. */
+html[data-vk-theme="light"][data-vk-page="thoughts-article"] body:has(.article > .section) .hero {
+  background: transparent !important;
+  box-shadow: none !important;
+  border-color: transparent !important;
+}
+html[data-vk-theme="light"][data-vk-page="thoughts-article"] :is(.layout > aside,.sidebar-inner,.vk-article-toc) {
+  background: #fff !important;
+  color: var(--text) !important;
+  border-color: var(--line) !important;
+}
+html[data-vk-theme="light"][data-vk-page="thoughts-article"] :is(.sidebar-links a,.layout > aside a) {color: var(--muted) !important;}
+html[data-vk-theme="light"][data-vk-page="thoughts-article"] :is(.sidebar-links a,.layout > aside a):is(:hover,.active) {color: var(--cyan) !important; background: #edf7f8;}
+
+/* Text: explicit legacy white text and list colors. */
+html[data-vk-theme="light"][data-vk-page="thoughts-article"] :is(h1,h2,h3,h4,h5,h6,.highlight,.structure-title,.party,.expectation-title,.conclusion-title,.sidebar-title,.scenario-title,.us-label,.card strong,.conclusion-card strong,.flow-item b,.take strong,.take b,.step,.check,.vk-article-heading) {
+  color: var(--text) !important;
+  text-shadow: none !important;
+}
+html[data-vk-theme="light"][data-vk-page="thoughts-article"] :is(p,li,ul,ol,.lead,.meta,.structure-copy,.sidebar-note,.scenario-result,.source-note,.note,.legend,figcaption,.flow-item,.dxy-label,.flow-arrow,.vk-article-copy) {
+  color: var(--muted) !important;
+}
+html[data-vk-theme="light"][data-vk-page="thoughts-article"] :is(.section-number,.kicker,.eyebrow,.tag,.sidebar-label,.ticker,.arrow) {color: var(--cyan) !important; text-shadow: none !important;}
+html[data-vk-theme="light"][data-vk-page="thoughts-article"] :is(.section-label,.us-year,.stat strong,.stats strong,.pos,.no) {color: var(--green) !important;}
+html[data-vk-theme="light"][data-vk-page="thoughts-article"] :is(.neg,.yes,.dxy-impact.down,.scenario-result.negative,.step.risk) {color: var(--red) !important;}
+html[data-vk-theme="light"][data-vk-page="thoughts-article"] :is(.dxy-impact.up,.scenario-result.positive) {color: var(--green) !important;}
+html[data-vk-theme="light"][data-vk-page="thoughts-article"] .dxy-impact.vol {color: var(--cyan) !important;}
+html[data-vk-theme="light"][data-vk-page="thoughts-article"] .warning {color: var(--amber) !important;}
+html[data-vk-theme="light"][data-vk-page="thoughts-article"] :is(.hero h1 > span,.article-hero h1 > .accent,.vk-gradient) {
+  background: var(--vk-brand) !important;
+  background-clip: text !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+  color: transparent !important;
+}
+
+/* Nested cards, tables, callouts, and semantic states. */
+html[data-vk-theme="light"][data-vk-page="thoughts-article"] :is(.card,.structure-card,.dxy-card,.conclusion-card,.scenario,.stat,.stats > div,.impact,.flow-item,.step,.flow-box,.metric,.vk-article-card) {
+  background: linear-gradient(145deg,#fff,#f2f9f7) !important;
+  color: var(--text) !important;
+  border-color: var(--line) !important;
+  box-shadow: none !important;
+}
+html[data-vk-theme="light"][data-vk-page="thoughts-article"] :is(.card,.structure-card,.dxy-card,.conclusion-card,.scenario,.stat,.stats > div,.impact,.flow-item,.step,.flow-box,.metric,.vk-article-card):hover {border-color: #9bcbd2 !important;}
+html[data-vk-theme="light"][data-vk-page="thoughts-article"] :is(.stat small,.stats > div,.metric small,.pill,.meta-pill) {color: var(--muted) !important;}
+html[data-vk-theme="light"][data-vk-page="thoughts-article"] :is(.pill,.meta-pill) {background:#f6fafb !important; border-color:var(--line) !important;}
+html[data-vk-theme="light"][data-vk-page="thoughts-article"] :is(.highlight,.card strong,.flow-item b,.conclusion-card strong) {color:var(--text) !important;}
+html[data-vk-theme="light"][data-vk-page="thoughts-article"] :is(.note,.take,.expectation,.vk-article-note) {background:#eaf5f8 !important;color:var(--text) !important;border-color:#8bc8d5 !important;}
+html[data-vk-theme="light"][data-vk-page="thoughts-article"] .step.risk {background:#fceaea !important; border-color:#e6b6b6 !important; color:var(--red) !important;}
+html[data-vk-theme="light"][data-vk-page="thoughts-article"] .flow-box:first-child {color:var(--cyan) !important;}
+html[data-vk-theme="light"][data-vk-page="thoughts-article"] .flow-box:last-child {color:var(--green) !important;}
+html[data-vk-theme="light"][data-vk-page="thoughts-article"] :is(.structure-icon,.progress,.conclusion-line) {background:var(--vk-brand) !important;}
+html[data-vk-theme="light"][data-vk-page="thoughts-article"] .structure-icon {color:#102530 !important;}
+html[data-vk-theme="light"][data-vk-page="thoughts-article"] .us-ring {border-color:rgba(0,123,150,.35) !important;}
+html[data-vk-theme="light"][data-vk-page="thoughts-article"] .us-ring.two {border-color:rgba(40,122,55,.32) !important;}
+html[data-vk-theme="light"][data-vk-page="thoughts-article"] .us-grid {border-color:#c9dce3 !important;}
+html[data-vk-theme="light"][data-vk-page="thoughts-article"] .us-visual .node {background:#2ec7f1 !important;}
+html[data-vk-theme="light"][data-vk-page="thoughts-article"] :is(.tablewrap,.table-wrap) {border-color:var(--line) !important;}
+html[data-vk-theme="light"][data-vk-page="thoughts-article"] :is(th,td) {border-color:var(--line) !important;}
+html[data-vk-theme="light"][data-vk-page="thoughts-article"] td.yes {color:var(--red) !important;}
+html[data-vk-theme="light"][data-vk-page="thoughts-article"] td.no {color:var(--green) !important;}
+
+/* Eurozone chart backgrounds and labels; preserve series fills/strokes. */
+html[data-vk-theme="light"][data-vk-page="thoughts-article"] :is(.chart,.vk-article-chart) {
+  background:#fff !important; color:var(--text) !important; border-color:var(--line) !important;
+}
+html[data-vk-theme="light"][data-vk-page="thoughts-article"] :is(.chart,.vk-article-chart) svg text {fill:#374e5c !important;}
+html[data-vk-theme="light"][data-vk-page="thoughts-article"] .chart svg line[stroke="#29434e"] {stroke:#d5e2e7 !important;}
+html[data-vk-theme="light"][data-vk-page="thoughts-article"] .chart svg line[stroke="#748b97"] {stroke:#91a5af !important;}
+html[data-vk-theme="light"][data-vk-page="thoughts-article"] .chart svg line[stroke="#91a5af"] {stroke:#647985 !important;}
+html[data-vk-theme="light"][data-vk-page="thoughts-article"] .chart svg circle[stroke="#081722"] {stroke:#fff !important;}
+html[data-vk-theme="light"][data-vk-page="thoughts-article"] .tooltip {background:#fff !important;color:var(--text) !important;border-color:var(--line) !important;box-shadow:var(--vk-article-shadow);}
+html[data-vk-theme="light"][data-vk-page="thoughts-article"] :is(button:not(.vk-theme-toggle),.contacts a,.vk-article-button) {background:#f8fbfc !important;color:var(--text) !important;border-color:var(--line) !important;}
+html[data-vk-theme="light"][data-vk-page="thoughts-article"] .vk-article-button.primary {background:var(--vk-brand) !important;color:#102530 !important;}
+html[data-vk-theme="light"][data-vk-page="thoughts-article"] input[type="checkbox"] {accent-color:#287a37;}
+html[data-vk-theme="light"][data-vk-page="thoughts-article"] .check:has(input:checked) {color:var(--muted) !important;}
+html[data-vk-theme="light"][data-vk-page="thoughts-article"] :focus-visible {outline:2px solid #007b96;outline-offset:3px;}
+
+/* Fallback toolbar for future articles without an existing navbar. */
+html[data-vk-page="thoughts-article"] .vk-article-toolbar {display:flex;justify-content:flex-end;gap:12px;align-items:center;padding:10px 0;}
+/* END v1.8 */
