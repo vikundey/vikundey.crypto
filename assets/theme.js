@@ -6,6 +6,13 @@
   const pathParts = location.pathname.split('/').filter(Boolean).filter(part => part !== 'index.html');
   const isArticle = pathParts[0] === 'thoughts' && pathParts.length >= 3;
   if (isArticle) root.dataset.vkPage = 'thoughts-article';
+  const isCpiAccess = pathParts[0] === 'cpi' && pathParts.length === 2 && pathParts[1] === 'access';
+  const isCpiResearch = pathParts[0] === 'cpi' && /^\d{4}-\d{2}-\d{2}$/.test(pathParts[1] || '') && pathParts.length === 2;
+  if (isCpiAccess) root.dataset.vkPage = 'cpi-access';
+  if (isCpiResearch) root.dataset.vkPage = 'cpi-research';
+  const isNfpResearch = pathParts[0] === 'nfp' && pathParts.length === 2 && /^\d{4}-\d{2}-\d{2}$/.test(pathParts[1] || '');
+  if (isNfpResearch) root.dataset.vkPage = 'nfp-research';
+  if (isArticle || isCpiResearch || isNfpResearch) root.dataset.vkPublication = 'true';
   let theme = 'dark';
   try { if (localStorage.getItem(key) === 'light') theme = 'light'; } catch (_) {}
   root.dataset.vkTheme = theme;
@@ -15,7 +22,8 @@
   };
   function init() {
     let nav = document.querySelector('.site-nav .site-links, .topbar .nav, .topbar nav, .site-nav, .topbar');
-    if (!nav && isArticle) {
+    if (isCpiAccess) nav = document.querySelector('.site-nav .nav-links') || nav;
+    if (!nav && (isArticle || isCpiResearch || isNfpResearch)) {
       nav = document.querySelector('header:not(.hero) > .nav, .wrap > nav, nav:has(.brand)');
       if (!nav) {
         nav = document.createElement('div');
@@ -38,7 +46,7 @@
       try { localStorage.setItem(key, theme); } catch (_) {}
       render();
     });
-    const profile = nav.querySelector('.profile-link');
+    const profile = nav.querySelector(isCpiAccess || isCpiResearch || isNfpResearch ? '.profile-link, a[aria-label="Мій профіль"]' : '.profile-link');
     if (profile && profile.parentNode === nav) nav.insertBefore(button, profile); else nav.appendChild(button);
     render();
     window.addEventListener('storage', function (e) {
