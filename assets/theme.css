@@ -1240,3 +1240,592 @@ html[data-vk-theme="light"]
   box-shadow: none !important;
   border: none !important;
 }
+
+
+/* ==================================================
+   VIKUNDEY ADAPTIVE THEME v1.7
+   Premium Access — isolated light-mode corrections
+   Existing v1.1–v1.6 rules retained.
+================================================== */
+
+
+/* 01 / PRIVATE PROFILE */
+
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) .profile-hero {
+  background:linear-gradient(135deg,#fff,#f1f9fa 60%,#e8f5e7) !important;
+  border-color:var(--line);
+  color:var(--text);
+  box-shadow:0 12px 32px rgba(28,64,82,.08);
+}
+
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) .personal-name,
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) .email,
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) .plan-box .value,
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) .overview-title,
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) .overview-name,
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) .access-head-title,
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) .access-title,
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) .cta-title,
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) .account-actions-title,
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) .instagram-link {
+  color:var(--text) !important;
+}
+
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) #email,
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) .member-note,
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) .overview-copy,
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) .access-head-sub,
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) .access-sub,
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) .account-actions-note,
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) .account-btn small,
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) #profileNotice {
+  color:var(--muted) !important;
+}
+
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) .plan-box .label {
+  color:var(--muted) !important;
+}
+
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) .plan-box,
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) .space-overview,
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) .access-card,
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) .research-cta,
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) .account-actions,
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) .cta {
+  background:linear-gradient(145deg,#fff,#f1f9f8) !important;
+  border-color:var(--line) !important;
+  box-shadow:0 12px 32px rgba(28,64,82,.08);
+}
+
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) .access-card:hover {
+  border-color:#83bbc6 !important;
+}
+
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) .active-pill {
+  color:#287a37;
+  background:#e5f4e5;
+}
+
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) .active-pill.inactive {
+  color:#b53b39;
+  background:#fceaea;
+}
+
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) .active-dot,
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) .eyebrow-dot {
+  background:#8bea6f;
+}
+
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) .active-pill.inactive .active-dot {
+  background:#b53b39;
+  box-shadow:none;
+}
+
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) .access-state {
+  color:#287a37;
+}
+
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) .access-state.no {
+  color:var(--muted);
+}
+
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) .access-icon,
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) .account-btn:not(.logout) .account-btn-icon,
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) .cta-link.primary,
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) .cta a,
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) .float-icon {
+  background:linear-gradient(135deg,#2ec7f1,#8bea6f) !important;
+  color:#102530 !important;
+}
+
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) .cta-link,
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) .account-btn {
+  background:#fff;
+  border-color:var(--line);
+  color:var(--text);
+}
+
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) .account-btn.consult {
+  background:#edf8f2;
+  border-color:#b9dbba;
+}
+
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) .account-btn.logout .account-btn-icon {
+  background:#e8eff2;
+  border-color:var(--line);
+  color:var(--text);
+}
+
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) .account-btn:hover,
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) .cta-link:not(.primary):hover {
+  background:#e7f3f5;
+  border-color:#83bbc6;
+}
+
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) .pipe-step {
+  color:var(--text);
+}
+
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) .pipe-step.cyan {
+  color:var(--cyan);
+}
+
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) .pipe-step.green {
+  color:var(--green);
+}
+
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) .pipe-arrow,
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) .note-separator {
+  color:#647985;
+}
+
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) .flow-line {
+  background:linear-gradient(135deg,#2ec7f1,#8bea6f);
+}
+
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) .visual .globe {
+  background:none !important;
+  border:0 !important;
+  box-shadow:none !important;
+}
+
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) .visual .globe-svg {
+  filter:drop-shadow(0 0 12px rgba(0,123,150,.12));
+}
+
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) #vgSphere stop:nth-child(1) {
+  stop-color:#ffffff;
+  stop-opacity:1;
+}
+
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) #vgSphere stop:nth-child(2) {
+  stop-color:#d6f1f2;
+  stop-opacity:1;
+}
+
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) #vgSphere stop:nth-child(3) {
+  stop-color:#a6dce2;
+  stop-opacity:1;
+}
+
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) #vgSphere stop:nth-child(4) {
+  stop-color:#75bdc8;
+  stop-opacity:1;
+}
+
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) .globe-grid ellipse {
+  stroke:#007b96;
+  stroke-opacity:.35;
+}
+
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) .globe-land circle {
+  fill:#007f83;
+}
+
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) .visual .globe-land {
+  filter:none;
+}
+
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) .visual .orbit.one {
+  border-color:transparent !important;
+  border-top-color:#2ec7f1 !important;
+  border-bottom-color:rgba(46,199,241,.65) !important;
+}
+
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) .visual .orbit.two {
+  border-color:transparent !important;
+  border-top-color:#8bea6f !important;
+  border-bottom-color:rgba(40,122,55,.45) !important;
+}
+
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) .visual .market-bars {
+  opacity:.85;
+}
+
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) .visual .market-bars span {
+  background:linear-gradient(180deg,#8bea6f,rgba(46,199,241,.22)) !important;
+}
+
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) .visual .topic-label {
+  background:rgba(255,255,255,.92);
+  color:#174b62;
+  border-color:#b9d4df;
+}
+
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) .visual .node {
+  border:1px solid #007b96;
+}
+
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) .edit-profile {
+  background:#e8f5f8;
+  color:#007b96;
+  border-color:#b9d4df;
+}
+
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) .profile-dialog {
+  background:#fff;
+  color:var(--text);
+  border-color:var(--line);
+  box-shadow:0 24px 70px rgba(28,64,82,.2);
+}
+
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) .profile-dialog input {
+  background:#f8fbfc;
+  color:var(--text);
+  border-color:#b9d4df;
+}
+
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) .profile-dialog input:focus {
+  outline:2px solid #007b96;
+  outline-offset:2px;
+}
+
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) .profile-dialog .dialog-actions button {
+  background:#edf4f6;
+  color:var(--text);
+  border-color:var(--line);
+}
+
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) .profile-dialog .dialog-actions button[type="submit"] {
+  background:linear-gradient(135deg,#2ec7f1,#8bea6f);
+  color:#102530;
+}
+
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) .profile-dialog .avatar-options button[aria-pressed="true"] {
+  border-color:#142b38;
+}
+
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) #profileMessage {
+  color:#b53b39;
+}
+
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) .loading,
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) .error {
+  background:#fff;
+  border-color:var(--line);
+  color:var(--muted);
+}
+
+html[data-vk-theme="light"] body:has(#profileContent.profile-hero) .error {
+  color:#b53b39;
+}
+
+
+/* 02 / LOT SIZE CALCULATOR */
+
+html[data-vk-theme="light"] body:has(.calculator > .inputs-panel) .hero {
+  background:transparent !important;
+  box-shadow:none !important;
+  border:none !important;
+}
+
+html[data-vk-theme="light"] body:has(.calculator > .inputs-panel) .hero h1 {
+  text-shadow:none;
+}
+
+html[data-vk-theme="light"] body:has(.calculator > .inputs-panel) .hero h1 .accent {
+  background:linear-gradient(90deg,#2ec7f1,#64d9ff,#45d8cf,#a7ed92,#8bea6f) !important;
+  background-size:200% 100% !important;
+  background-clip:text !important;
+  -webkit-background-clip:text !important;
+  color:transparent !important;
+  -webkit-text-fill-color:transparent !important;
+}
+
+html[data-vk-theme="light"] body:has(.calculator > .inputs-panel) .hero-note,
+html[data-vk-theme="light"] body:has(.calculator > .inputs-panel) .calculator .panel {
+  background:linear-gradient(145deg,#fff,#f1f9f8) !important;
+  border-color:var(--line) !important;
+  box-shadow:0 12px 32px rgba(28,64,82,.08);
+}
+
+html[data-vk-theme="light"] body:has(.calculator > .inputs-panel) .hero-note strong {
+  color:#287a37 !important;
+}
+
+html[data-vk-theme="light"] body:has(.calculator > .inputs-panel) .calculator .panel:hover {
+  border-color:#83bbc6 !important;
+  box-shadow:0 16px 42px rgba(28,64,82,.12);
+}
+
+html[data-vk-theme="light"] body:has(.calculator > .inputs-panel) .panel-label,
+html[data-vk-theme="light"] body:has(.calculator > .inputs-panel) .live-kicker,
+html[data-vk-theme="light"] body:has(.calculator > .inputs-panel) .live-updated,
+html[data-vk-theme="light"] body:has(.calculator > .inputs-panel) .field label,
+html[data-vk-theme="light"] body:has(.calculator > .inputs-panel) .field label small,
+html[data-vk-theme="light"] body:has(.calculator > .inputs-panel) .input-wrap .prefix,
+html[data-vk-theme="light"] body:has(.calculator > .inputs-panel) .input-wrap .suffix,
+html[data-vk-theme="light"] body:has(.calculator > .inputs-panel) .result-hero span,
+html[data-vk-theme="light"] body:has(.calculator > .inputs-panel) .lot-sub {
+  color:var(--muted) !important;
+}
+
+html[data-vk-theme="light"] body:has(.calculator > .inputs-panel) .instrument-btn,
+html[data-vk-theme="light"] body:has(.calculator > .inputs-panel) .refresh-btn {
+  background:#fff;
+  color:var(--text);
+  border-color:var(--line);
+}
+
+html[data-vk-theme="light"] body:has(.calculator > .inputs-panel) .instrument-btn span {
+  color:var(--muted);
+}
+
+html[data-vk-theme="light"] body:has(.calculator > .inputs-panel) .instrument-btn.active,
+html[data-vk-theme="light"] body:has(.calculator > .inputs-panel) .risk-mode button.active {
+  background:linear-gradient(135deg,#2ec7f1,#8bea6f) !important;
+  color:#102530 !important;
+  border-color:transparent;
+}
+
+html[data-vk-theme="light"] body:has(.calculator > .inputs-panel) .instrument-btn.active span {
+  color:#25424a;
+}
+
+html[data-vk-theme="light"] body:has(.calculator > .inputs-panel) .live-card {
+  background:#f5fbfc;
+  border-color:#b9d4df;
+  box-shadow:none;
+}
+
+html[data-vk-theme="light"] body:has(.calculator > .inputs-panel) .live-card:has(.live-dot.offline) {
+  border-color:#d9b66b;
+}
+
+html[data-vk-theme="light"] body:has(.calculator > .inputs-panel) .live-card:has(.live-dot.offline) .live-kicker {
+  color:#8a5a08 !important;
+}
+
+html[data-vk-theme="light"] body:has(.calculator > .inputs-panel) .live-price,
+html[data-vk-theme="light"] body:has(.calculator > .inputs-panel) .lot-value {
+  color:var(--text);
+  text-shadow:none;
+}
+
+html[data-vk-theme="light"] body:has(.calculator > .inputs-panel) .live-dot:not(.offline) {
+  background:#8bea6f;
+}
+
+html[data-vk-theme="light"] body:has(.calculator > .inputs-panel) .calculator input[type="number"] {
+  background:#fff !important;
+  color:var(--text) !important;
+  border-color:#b9d4df;
+  box-shadow:none;
+}
+
+html[data-vk-theme="light"] body:has(.calculator > .inputs-panel) .calculator input[type="number"]:focus {
+  background:#fff !important;
+  border-color:#007b96;
+  box-shadow:0 0 0 3px rgba(46,199,241,.18);
+}
+
+html[data-vk-theme="light"] body:has(.calculator > .inputs-panel) .risk-mode {
+  background:#e5eff2;
+  border-color:var(--line);
+}
+
+html[data-vk-theme="light"] body:has(.calculator > .inputs-panel) .risk-mode button {
+  color:var(--muted);
+}
+
+html[data-vk-theme="light"] body:has(.calculator > .inputs-panel) .use-live-btn {
+  color:#007b96;
+}
+
+html[data-vk-theme="light"] body:has(.calculator > .inputs-panel) .validation {
+  color:#8a5a08;
+}
+
+html[data-vk-theme="light"] body:has(.calculator > .inputs-panel) .result-hero {
+  background:linear-gradient(135deg,#fff,#e5f5e7);
+  border-color:#b9dbba;
+  box-shadow:none;
+}
+
+html[data-vk-theme="light"] body:has(.calculator > .inputs-panel) .lot-value small {
+  color:#287a37;
+  text-shadow:none;
+}
+
+html[data-vk-theme="light"] body:has(.calculator > .inputs-panel) .calculator .metric {
+  background:#fff !important;
+  box-shadow:none;
+  border-color:var(--line) !important;
+}
+
+html[data-vk-theme="light"] body:has(.calculator > .inputs-panel) .calculator .metric strong {
+  color:var(--text);
+  text-shadow:none;
+}
+
+html[data-vk-theme="light"] body:has(.calculator > .inputs-panel) .calculator .metric strong.cyan {
+  color:#007b96;
+}
+
+html[data-vk-theme="light"] body:has(.calculator > .inputs-panel) .calculator .metric strong.green {
+  color:#287a37;
+}
+
+html[data-vk-theme="light"] body:has(.calculator > .inputs-panel) .disclaimer {
+  background:#f7fbfc;
+  border-color:var(--line);
+  color:var(--muted);
+}
+
+html[data-vk-theme="light"] body:has(.calculator > .inputs-panel) .calculator button:focus-visible {
+  outline:2px solid #007b96;
+  outline-offset:3px;
+}
+
+html[data-vk-theme="light"] body:has(.calculator > .inputs-panel) .refresh-btn:disabled {
+  opacity:.6;
+  cursor:wait;
+}
+
+
+/* 03 / THOUGHTS ACCESS */
+
+html[data-vk-theme="light"] body:has(.library-section#geopolitics .category-panel) .hero {
+  background:transparent !important;
+  box-shadow:none !important;
+  border:none !important;
+}
+
+html[data-vk-theme="light"] body:has(.library-section#geopolitics .category-panel) .hero-title .line {
+  color:var(--text) !important;
+  -webkit-text-fill-color:var(--text);
+  text-shadow:none;
+}
+
+html[data-vk-theme="light"] body:has(.library-section#geopolitics .category-panel) .hero-title .accent {
+  background:linear-gradient(90deg,#25c9f3 0%,#45d8cf 48%,#91ef6d 100%) !important;
+  background-clip:text !important;
+  -webkit-background-clip:text !important;
+  color:transparent !important;
+  -webkit-text-fill-color:transparent !important;
+}
+
+html[data-vk-theme="light"] body:has(.library-section#geopolitics .category-panel) .hero-side {
+  background:linear-gradient(145deg,#fff,#f1f9f8) !important;
+  border-color:var(--line);
+  box-shadow:0 12px 32px rgba(28,64,82,.08);
+}
+
+html[data-vk-theme="light"] body:has(.library-section#geopolitics .category-panel) .hero-side:hover {
+  box-shadow:0 16px 42px rgba(28,64,82,.12);
+}
+
+html[data-vk-theme="light"] body:has(.library-section#geopolitics .category-panel) .hero-side-label,
+html[data-vk-theme="light"] body:has(.library-section#geopolitics .category-panel) .consultation-note .note-label {
+  color:#287a37;
+  text-shadow:none;
+}
+
+html[data-vk-theme="light"] body:has(.library-section#geopolitics .category-panel) .category-nav a {
+  background:#fff;
+  color:var(--text);
+  border-color:var(--line);
+}
+
+html[data-vk-theme="light"] body:has(.library-section#geopolitics .category-panel) .category-nav a:hover {
+  color:var(--text);
+  background:#e5f4f5;
+  box-shadow:0 8px 20px rgba(28,64,82,.08);
+}
+
+html[data-vk-theme="light"] body:has(.library-section#geopolitics .category-panel) .section-desc {
+  color:var(--muted);
+}
+
+html[data-vk-theme="light"] body:has(.library-section#geopolitics .category-panel) #geopolitics .category-panel {
+  background:linear-gradient(145deg,#e9f5f8,#f5faf8) !important;
+}
+
+html[data-vk-theme="light"] body:has(.library-section#geopolitics .category-panel) #economy .category-panel {
+  background:linear-gradient(145deg,#e9f5e9,#f1f8fa) !important;
+}
+
+html[data-vk-theme="light"] body:has(.library-section#geopolitics .category-panel) #education .category-panel {
+  background:linear-gradient(145deg,#f4f8fa,#e8f4f7) !important;
+}
+
+html[data-vk-theme="light"] body:has(.library-section#geopolitics .category-panel) .category-panel {
+  border-color:var(--line);
+  box-shadow:0 12px 32px rgba(28,64,82,.08);
+}
+
+html[data-vk-theme="light"] body:has(.library-section#geopolitics .category-panel) .category-panel .article-card {
+  background:#fff !important;
+  border-color:#c9dce3 !important;
+  box-shadow:0 8px 22px rgba(28,64,82,.05);
+}
+
+html[data-vk-theme="light"] body:has(.library-section#geopolitics .category-panel) .category-panel .article-card.featured {
+  background:linear-gradient(145deg,#fff,#f0f9f2) !important;
+  border-color:#b9dbba !important;
+}
+
+html[data-vk-theme="light"] body:has(.library-section#geopolitics .category-panel) .category-panel .article-card:hover {
+  box-shadow:0 14px 32px rgba(28,64,82,.11) !important;
+  border-color:#83bbc6 !important;
+}
+
+html[data-vk-theme="light"] body:has(.library-section#geopolitics .category-panel) .article-card .tag {
+  color:#287a37;
+  text-shadow:none;
+}
+
+html[data-vk-theme="light"] body:has(.library-section#geopolitics .category-panel) .article-card .status {
+  background:#eaf0f3;
+  color:#4a6573;
+}
+
+html[data-vk-theme="light"] body:has(.library-section#geopolitics .category-panel) .article-card.featured .status {
+  background:#e3f5f8;
+  color:#007b96;
+}
+
+html[data-vk-theme="light"] body:has(.library-section#geopolitics .category-panel) .read-more {
+  color:var(--text);
+}
+
+html[data-vk-theme="light"] body:has(.library-section#geopolitics .category-panel) .read-more span {
+  color:#007b96;
+}
+
+html[data-vk-theme="light"] body:has(.library-section#geopolitics .category-panel) .empty-card {
+  background:rgba(255,255,255,.55);
+  border-color:#b9cfd8;
+}
+
+html[data-vk-theme="light"] body:has(.library-section#geopolitics .category-panel) .empty-card strong {
+  color:var(--text);
+}
+
+html[data-vk-theme="light"] body:has(.library-section#geopolitics .category-panel) .empty-card span {
+  color:var(--muted);
+}
+
+html[data-vk-theme="light"] body:has(.library-section#geopolitics .category-panel) .consultation-note {
+  background:linear-gradient(145deg,#fff,#f1f9f8);
+  border-color:#b9dbba;
+  box-shadow:0 12px 32px rgba(28,64,82,.08);
+}
+
+html[data-vk-theme="light"] body:has(.library-section#geopolitics .category-panel) .consult-btn {
+  background:linear-gradient(135deg,#2ec7f1,#8bea6f);
+  color:#102530;
+  border-color:transparent;
+}
+
+html[data-vk-theme="light"] body:has(.library-section#geopolitics .category-panel) .consult-btn span {
+  color:#102530;
+}
+
+html[data-vk-theme="light"] body:has(.library-section#geopolitics .category-panel) .consult-btn:hover {
+  background:linear-gradient(135deg,#2ec7f1,#8bea6f);
+  box-shadow:0 10px 28px rgba(46,199,241,.18);
+}
+
+
+/* END ADAPTIVE THEME v1.7 */
