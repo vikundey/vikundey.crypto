@@ -2673,3 +2673,142 @@ html[data-vk-theme="light"]
 }
 
 /* END Adaptive Theme v2.2 */
+
+/* ==================================================
+   VIKUNDEY ADAPTIVE THEME v2.3
+   NFP Research & Color Glow — light mode only
+   v1.1–v2.2 retained. No layout or data changes.
+================================================== */
+@keyframes vkNfpGradient {
+  from { background-position:0% 50%; }
+  to { background-position:100% 50%; }
+}
+@keyframes vkNfpGlow {
+  from {filter:drop-shadow(0 0 2px rgba(46,199,241,.12));}
+  to {filter:drop-shadow(0 0 9px rgba(46,199,241,.18)) drop-shadow(0 0 7px rgba(139,234,111,.16));}
+}
+/* Shared NFP tokens */
+html[data-vk-theme="light"] body:has(.site-links a.active[href="/nfp/access/"]):has(#current-analysis .analysis):has(#archive .archive-grid), html[data-vk-theme="light"][data-vk-page="nfp-research"] {
+  --vk-nfp-brand:linear-gradient(105deg,#2ec7f1,#42d6ce,#8bea6f,#2ec7f1);
+  --vk-nfp-surface:linear-gradient(145deg,#fff,#f1fafb 57%,#e9f7e5);
+  --vk-nfp-shadow:0 12px 32px rgba(35,76,94,.08),0 0 22px rgba(46,199,241,.10);
+  --vk-nfp-hover:0 16px 34px rgba(35,76,94,.10),0 0 25px rgba(46,199,241,.23),0 0 18px rgba(139,234,111,.20);
+}
+/* 01 — NFP Access: remove outer backplates only */
+html[data-vk-theme="light"] body:has(.site-links a.active[href="/nfp/access/"]):has(#current-analysis .analysis):has(#archive .archive-grid) {isolation:isolate;}
+html[data-vk-theme="light"] body:has(.site-links a.active[href="/nfp/access/"]):has(#current-analysis .analysis):has(#archive .archive-grid)::after {z-index:-1;}
+html[data-vk-theme="light"] body:has(.site-links a.active[href="/nfp/access/"]):has(#current-analysis .analysis):has(#archive .archive-grid) .hero, html[data-vk-theme="light"] body:has(.site-links a.active[href="/nfp/access/"]):has(#current-analysis .analysis):has(#archive .archive-grid) .logic {
+  background:transparent !important;
+  border-color:transparent !important;
+  box-shadow:none !important;
+}
+html[data-vk-theme="light"] body:has(.site-links a.active[href="/nfp/access/"]):has(#current-analysis .analysis):has(#archive .archive-grid) :is(.hero-main,.hero-side,#current-analysis .analysis,.grid-3 > .card,.logic-row,.archive-card) {
+  background:var(--vk-nfp-surface) !important;
+  border-color:#c1dce2 !important;
+  box-shadow:var(--vk-nfp-shadow) !important;
+  transition:box-shadow .3s ease,border-color .3s ease,transform .25s ease;
+}
+html[data-vk-theme="light"] body:has(.site-links a.active[href="/nfp/access/"]):has(#current-analysis .analysis):has(#archive .archive-grid) :is(.hero-main,.hero-side,#current-analysis .analysis) {
+  animation:vkNfpGlow 8s ease-in-out infinite alternate;
+  box-shadow:var(--vk-nfp-shadow);
+}
+/* Avoid overriding existing hero content or creating opaque layers */
+html[data-vk-theme="light"] body:has(.site-links a.active[href="/nfp/access/"]):has(#current-analysis .analysis):has(#archive .archive-grid) .hero-side::after {
+  inset:auto -60px -60px auto;
+  background:radial-gradient(circle,rgba(139,234,111,.32),transparent 70%);
+  filter:none; opacity:.85; pointer-events:none;
+}
+html[data-vk-theme="light"] body:has(.site-links a.active[href="/nfp/access/"]):has(#current-analysis .analysis):has(#archive .archive-grid) :is(.hero-main h1 .accent,.hero-value.accent),
+html[data-vk-theme="light"][data-vk-page="nfp-research"] .hero h1 .accent {
+  background:var(--vk-nfp-brand) !important;
+  background-size:220% 100% !important;
+  -webkit-background-clip:text !important; background-clip:text !important;
+  -webkit-text-fill-color:transparent !important; color:transparent !important;
+  animation:vkNfpGradient 9s ease-in-out infinite alternate;
+}
+html[data-vk-theme="light"] body:has(.site-links a.active[href="/nfp/access/"]):has(#current-analysis .analysis):has(#archive .archive-grid) :is(.grid-3 .number,.logic-num) {
+  background:linear-gradient(135deg,#2ec7f1,#8bea6f) !important;
+  color:#102530 !important;
+  box-shadow:0 0 16px rgba(46,199,241,.27),0 0 10px rgba(139,234,111,.23);
+  animation:vkNfpGlow 6s ease-in-out infinite alternate;
+}
+html[data-vk-theme="light"] body:has(.site-links a.active[href="/nfp/access/"]):has(#current-analysis .analysis):has(#archive .archive-grid) .logic-row:nth-child(even) .logic-num {animation-delay:-3s;}
+html[data-vk-theme="light"] body:has(.site-links a.active[href="/nfp/access/"]):has(#current-analysis .analysis):has(#archive .archive-grid) :is(.logic-row,.grid-3 > .card,.archive-card):is(:hover,:focus-visible) {
+  border-color:#79c5cf !important;
+  box-shadow:var(--vk-nfp-hover) !important;
+}
+html[data-vk-theme="light"] body:has(.site-links a.active[href="/nfp/access/"]):has(#current-analysis .analysis):has(#archive .archive-grid) .eyebrow .dot {background:#69d65a;box-shadow:0 0 12px rgba(85,199,71,.6);}
+html[data-vk-theme="light"] body:has(.site-links a.active[href="/nfp/access/"]):has(#current-analysis .analysis):has(#archive .archive-grid) #current-analysis :is(.analysis-stat,.analysis-meta-card) {
+  background:linear-gradient(145deg,#fff,#eff9f4) !important;
+  border-color:#c4dfe2 !important;
+  box-shadow:0 6px 18px rgba(46,199,241,.09) !important;
+}
+html[data-vk-theme="light"] body:has(.site-links a.active[href="/nfp/access/"]):has(#current-analysis .analysis):has(#archive .archive-grid) .analysis-meta-card:first-child {border-color:#a1d6dc !important;background:linear-gradient(135deg,#e5f8fd,#e6f7df) !important;}
+html[data-vk-theme="light"] body:has(.site-links a.active[href="/nfp/access/"]):has(#current-analysis .analysis):has(#archive .archive-grid) .analysis-meta-card .long-text {color:var(--green) !important;}
+html[data-vk-theme="light"] body:has(.site-links a.active[href="/nfp/access/"]):has(#current-analysis .analysis):has(#archive .archive-grid) .analysis-meta-card .short-text, html[data-vk-theme="light"] body:has(.site-links a.active[href="/nfp/access/"]):has(#current-analysis .analysis):has(#archive .archive-grid) .analysis-stat .actual-negative {color:#b53b39 !important;}
+html[data-vk-theme="light"] body:has(.site-links a.active[href="/nfp/access/"]):has(#current-analysis .analysis):has(#archive .archive-grid) .pending-text {color:var(--amber) !important;}
+html[data-vk-theme="light"] body:has(.site-links a.active[href="/nfp/access/"]):has(#current-analysis .analysis):has(#archive .archive-grid) .current-analysis-link {
+  background:var(--vk-nfp-brand) !important; background-size:220% 100% !important;
+  border-color:#9ccfc9 !important; color:#102530 !important;
+  animation:vkNfpGradient 8s ease-in-out infinite alternate;
+  box-shadow:0 8px 20px rgba(46,199,241,.19);
+}
+html[data-vk-theme="light"] body:has(.site-links a.active[href="/nfp/access/"]):has(#current-analysis .analysis):has(#archive .archive-grid) .current-analysis-link:hover {box-shadow:var(--vk-nfp-hover);}
+html[data-vk-theme="light"] body:has(.site-links a.active[href="/nfp/access/"]):has(#current-analysis .analysis):has(#archive .archive-grid) .archive-open {color:#007b96 !important;}
+html[data-vk-theme="light"] body:has(.site-links a.active[href="/nfp/access/"]):has(#current-analysis .analysis):has(#archive .archive-grid) .archive-card:has(.archive-status.win) {border-color:#b7ddbc !important;}
+html[data-vk-theme="light"] body:has(.site-links a.active[href="/nfp/access/"]):has(#current-analysis .analysis):has(#archive .archive-grid) .archive-card:has(.archive-status.lose) {border-color:#e7c9c9 !important;}
+html[data-vk-theme="light"] body:has(.site-links a.active[href="/nfp/access/"]):has(#current-analysis .analysis):has(#archive .archive-grid) .archive-card:is(:hover,:focus-visible) {border-color:#79c5cf !important;}
+html[data-vk-theme="light"] body:has(.site-links a.active[href="/nfp/access/"]):has(#current-analysis .analysis):has(#archive .archive-grid) .archive-card .archive-status.win {color:#287a37 !important;background:#e4f6e5 !important;border-color:#b7ddbc !important;}
+html[data-vk-theme="light"] body:has(.site-links a.active[href="/nfp/access/"]):has(#current-analysis .analysis):has(#archive .archive-grid) .archive-card .archive-status.lose {color:#b53b39 !important;background:#fceaea !important;border-color:#e7c9c9 !important;}
+html[data-vk-theme="light"] body:has(.site-links a.active[href="/nfp/access/"]):has(#current-analysis .analysis):has(#archive .archive-grid) .archive-card .archive-status.skip {color:#007b96 !important;background:#e4f6fb !important;border-color:#b4dae4 !important;}
+html[data-vk-theme="light"] body:has(.site-links a.active[href="/nfp/access/"]):has(#current-analysis .analysis):has(#archive .archive-grid) .archive-card {animation:vkNfpGlow 10s ease-in-out infinite alternate;}
+html[data-vk-theme="light"] body:has(.site-links a.active[href="/nfp/access/"]):has(#current-analysis .analysis):has(#archive .archive-grid) .archive-card:nth-child(even) {animation-delay:-5s;}
+/* 02 — Research: restrained enhancement, no changes to existing geometry */
+html[data-vk-theme="light"][data-vk-page="nfp-research"] :is(.hero-main,.hero-side,.thought-card,.review-card,.factbox,.thinking-copy,.scenario,.metric,.vk-publication-card) {
+  box-shadow:var(--vk-nfp-shadow) !important;
+}
+html[data-vk-theme="light"][data-vk-page="nfp-research"] :is(.hero-main,.hero-side,.thought-card,.review-card,.factbox,.thinking-copy,.scenario,.metric,.vk-publication-card):hover {
+  box-shadow:var(--vk-nfp-hover) !important;
+  border-color:#9bcbd2 !important;
+}
+html[data-vk-theme="light"][data-vk-page="nfp-research"] :is(.hero-main,.hero-side,.hero .metric,.scenario.preferred) {animation:vkNfpGlow 9s ease-in-out infinite alternate;}
+html[data-vk-theme="light"][data-vk-page="nfp-research"] .meter > span {background:var(--vk-nfp-brand) !important;background-size:220% 100% !important;animation:vkNfpGradient 7s ease-in-out infinite alternate;}
+/* No width, display, or position changes to meters, charts, or viewers. */
+html[data-vk-theme="light"][data-vk-page="nfp-research"] :is(.pill,.dir,.signal).long, html[data-vk-theme="light"][data-vk-page="nfp-research"] :is(.pill,.dir,.signal).win {
+  color:#287a37 !important;background:#e4f6e5 !important;border-color:#b7ddbc !important;
+}
+html[data-vk-theme="light"][data-vk-page="nfp-research"] :is(.pill,.dir,.signal).short, html[data-vk-theme="light"][data-vk-page="nfp-research"] :is(.pill,.dir,.signal).lose {
+  color:#b53b39 !important;background:#fceaea !important;border-color:#e7c9c9 !important;
+}
+html[data-vk-theme="light"][data-vk-page="nfp-research"] :is(.pill,.dir,.signal):is(.blue,.neutral,.heli,.helicopter,.skip) {
+  color:#007b96 !important;background:#e4f6fb !important;border-color:#b4dae4 !important;
+}
+/* 03 — Modern NFP publication template (04.12 and future matching pages) */
+html[data-vk-theme="light"][data-vk-page="nfp-research"] .page > main:has(> .hero):has(> section .thinking-layout) > section {
+  background:var(--vk-nfp-surface) !important;
+  border-color:#c4dfe2 !important;
+  color:var(--text) !important;
+  box-shadow:var(--vk-nfp-shadow) !important;
+}
+html[data-vk-theme="light"][data-vk-page="nfp-research"] .page > main:has(> .hero):has(> section .thinking-layout) > .hero {box-shadow:var(--vk-nfp-hover) !important;}
+html[data-vk-theme="light"][data-vk-page="nfp-research"] .page > main:has(> .hero):has(> section .thinking-layout) > .hero::before {background:linear-gradient(90deg,transparent,#2ec7f1,#8bea6f,transparent);}
+html[data-vk-theme="light"][data-vk-page="nfp-research"] .page > main:has(> .hero):has(> section .thinking-layout) :is(.tablewrap,.release-shot) {background:#fff !important;border-color:var(--line) !important;}
+html[data-vk-theme="light"][data-vk-page="nfp-research"] .page > main:has(> .hero):has(> section .thinking-layout) .tablewrap {border-radius:12px;}
+html[data-vk-theme="light"][data-vk-page="nfp-research"] .page > main:has(> .hero):has(> section .thinking-layout) .release-caption {background:#f2f9fa !important;color:var(--muted) !important;}
+html[data-vk-theme="light"][data-vk-page="nfp-research"] .page > main:has(> .hero):has(> section .thinking-layout) .thinking-copy h3 {color:#007b96 !important;}
+html[data-vk-theme="light"][data-vk-page="nfp-research"] .page > main:has(> .hero):has(> section .thinking-layout) .factcard {background:linear-gradient(145deg,#fff,#eef9f5) !important;border-color:#c4dfe2 !important;}
+html[data-vk-theme="light"][data-vk-page="nfp-research"] .page > main:has(> .hero):has(> section .thinking-layout) .scenario.preferred {background:linear-gradient(145deg,#fff,#e3f6e2) !important;border-color:#9bd2a3 !important;box-shadow:0 0 23px rgba(139,234,111,.24) !important;}
+html[data-vk-theme="light"][data-vk-page="nfp-research"] .page > main:has(> .hero):has(> section .thinking-layout) .scenario:has(h3.short) {background:linear-gradient(145deg,#fff,#fcf0ef) !important;border-color:#e7c9c9 !important;}
+html[data-vk-theme="light"][data-vk-page="nfp-research"] .page > main:has(> .hero):has(> section .thinking-layout) .kicker {animation:none !important;box-shadow:none !important;}
+/* Preserve semantic heading colors against global heading rules */
+html[data-vk-theme="light"][data-vk-page="nfp-research"] .page > main:has(> .hero):has(> section .thinking-layout) :is(h2,h3).long {color:var(--green) !important;}
+html[data-vk-theme="light"][data-vk-page="nfp-research"] .page > main:has(> .hero):has(> section .thinking-layout) :is(h2,h3).short {color:var(--red) !important;}
+/* 04 — Accessible motion and keyboard focus; light theme only */
+html[data-vk-theme="light"] body:has(.site-links a.active[href="/nfp/access/"]):has(#current-analysis .analysis):has(#archive .archive-grid) :is(a,button):focus-visible, html[data-vk-theme="light"][data-vk-page="nfp-research"] :is(a,button,summary,.chart):focus-visible {outline:2px solid #007b96;outline-offset:3px;}
+@media(prefers-reduced-motion:reduce) {
+  html[data-vk-theme="light"] body:has(.site-links a.active[href="/nfp/access/"]):has(#current-analysis .analysis):has(#archive .archive-grid) *, html[data-vk-theme="light"] body:has(.site-links a.active[href="/nfp/access/"]):has(#current-analysis .analysis):has(#archive .archive-grid) *::before, html[data-vk-theme="light"] body:has(.site-links a.active[href="/nfp/access/"]):has(#current-analysis .analysis):has(#archive .archive-grid) *::after, html[data-vk-theme="light"] body:has(.site-links a.active[href="/nfp/access/"]):has(#current-analysis .analysis):has(#archive .archive-grid)::after,
+  html[data-vk-theme="light"][data-vk-page="nfp-research"] *, html[data-vk-theme="light"][data-vk-page="nfp-research"] *::before, html[data-vk-theme="light"][data-vk-page="nfp-research"] *::after {
+    animation:none !important;transition:none !important;scroll-behavior:auto !important;
+  }
+}
+/* END Adaptive Theme v2.3 */
