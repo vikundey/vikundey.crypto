@@ -3250,3 +3250,15 @@ html[data-vk-theme="light"] #spaceContent a:focus-visible {
   outline-offset:2px;
 }
 /* END Adaptive Theme v2.5 */
+
+/* ==================================================
+   VIKUNDEY ADAPTIVE THEME v2.6
+   Universal Navbar Typography Fix
+================================================== */
+
+:is(.site-nav, .topbar)
+:is(.nav, .nav-links, .site-links, .vk-nav-center) a {
+  font-weight: 850 !important;
+}
+
+/* END Adaptive Theme v2.6 */
