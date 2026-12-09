@@ -912,3 +912,38 @@ html[data-vk-theme="light"] .footer {
 }
 
 /* END ADAPTIVE THEME v1.2 */
+
+/* Thoughts page — light theme fixes */
+html[data-vk-theme="light"] .hero-note{
+  background:#f8fbfc;
+  border:1px solid var(--line);
+  color:var(--muted);
+}
+
+html[data-vk-theme="light"] .hero-note strong{
+  color:var(--text) !important;
+}
+
+html[data-vk-theme="light"] .hero-note-icon{
+  background:linear-gradient(135deg,#40cce5,#91e77d);
+  color:#102530;
+  opacity:1;
+  filter:none;
+  box-shadow:none;
+}
+
+html[data-vk-theme="light"] .hero-copy,
+html[data-vk-theme="light"] .value-copy,
+html[data-vk-theme="light"] .visual-copy{
+  color:var(--muted);
+}
+
+html[data-vk-theme="light"] .value-title,
+html[data-vk-theme="light"] .visual-title{
+  color:var(--text);
+}
+
+html[data-vk-theme="light"] .value-number,
+html[data-vk-theme="light"] .visual-kicker{
+  color:var(--cyan);
+}
