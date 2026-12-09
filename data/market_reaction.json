@@ -1,7 +1,39 @@
 {
-  "status": "no_recent_event",
-  "updated_at": "2026-12-09T09:55:31.085346+02:00",
+  "status": "ok",
+  "updated_at": "2026-12-10T00:58:16.694614+02:00",
   "timezone": "Europe/Kyiv",
-  "event": null,
-  "assets": {}
+  "event": {
+    "name": "FOMC Press Conference",
+    "impact": "high",
+    "released_at": "2026-12-09T21:30:00+02:00"
+  },
+  "assets": {
+    "EURUSD": {
+      "symbol": "EUR/USD",
+      "release_price": 1.08264,
+      "m15_price": 1.08671,
+      "m15_change_pct": 0.3759,
+      "h1_price": 1.0871,
+      "h1_change_pct": 0.412,
+      "status": "ok"
+    },
+    "XAUUSD": {
+      "symbol": "XAU/USD",
+      "release_price": 3732.00857,
+      "m15_price": 3768.47814,
+      "m15_change_pct": 0.9772,
+      "h1_price": 3771.04212,
+      "h1_change_pct": 1.0459,
+      "status": "ok"
+    },
+    "BTC": {
+      "symbol": "BTC/USD",
+      "release_price": 49583.38,
+      "m15_price": 49779.82,
+      "m15_change_pct": 0.3962,
+      "h1_price": 49791.31,
+      "h1_change_pct": 0.4194,
+      "status": "ok"
+    }
+  }
 }
