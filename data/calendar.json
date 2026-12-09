@@ -1,7 +1,7 @@
 {
   "source": "Forex Factory + FRED",
   "timezone": "Europe/Kyiv",
-  "updated_at": "2026-12-09T02:02:23.033447+02:00",
+  "updated_at": "2026-12-09T21:00:58.747597+02:00",
   "week_start": "2026-12-07",
   "week_end": "2026-12-11",
   "event_count": 29,
@@ -160,7 +160,7 @@
       "title": "Existing Home Sales",
       "country": "USD",
       "impact": "Low",
-      "forecast": "3.65B",
+      "forecast": "3.65M",
       "previous": "3.75M",
       "actual": "",
       "actual_source": "",
