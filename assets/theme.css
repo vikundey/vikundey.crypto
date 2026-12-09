@@ -1231,3 +1231,12 @@ html[data-vk-theme="light"] .chart-bars span {
 }
 
 /* END ADAPTIVE THEME v1.5 */
+
+/* Adaptive Theme v1.6 — Home Hero Fix */
+
+html[data-vk-theme="light"]
+.hero:has(> .hero-main):has(> .hero-side) {
+  background: transparent !important;
+  box-shadow: none !important;
+  border: none !important;
+}
