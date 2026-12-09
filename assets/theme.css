@@ -2607,3 +2607,69 @@ html[data-vk-page="nfp-research"] .vk-article-toolbar {display:flex;justify-cont
   html[data-vk-theme="light"][data-vk-publication="true"] *::after {animation:none !important;transition:none !important;scroll-behavior:auto !important;}
 }
 /* END v2.1 */
+
+/* ==================================================
+   VIKUNDEY ADAPTIVE THEME v2.2
+   Universal Accent Line Fix — Light Mode Only
+================================================== */
+
+html[data-vk-theme="light"] :is(
+  .section-head h2,
+  .day-title,
+  .midterms-title,
+  .result-heading strong
+)::after {
+  content: "";
+  position: static !important;
+  display: block !important;
+
+  width: 72px;
+  height: 3px;
+
+  margin-top: 10px;
+  margin-bottom: 12px;
+
+  border-radius: 999px;
+
+  background: linear-gradient(
+    90deg,
+    #2ec7f1,
+    #8bea6f
+  );
+
+  opacity: .85;
+
+  box-shadow:
+    0 0 12px rgba(46,199,241,.25);
+
+  pointer-events: none;
+}
+
+/* Universal class for future publications */
+
+html[data-vk-theme="light"]
+.vk-accent-underline::after {
+  content: "";
+  position: static !important;
+  display: block !important;
+
+  width: 72px;
+  height: 3px;
+
+  margin: 10px 0 12px;
+
+  border-radius: 999px;
+
+  background: linear-gradient(
+    90deg,
+    #2ec7f1,
+    #8bea6f
+  );
+
+  box-shadow:
+    0 0 12px rgba(46,199,241,.25);
+
+  pointer-events: none;
+}
+
+/* END Adaptive Theme v2.2 */
