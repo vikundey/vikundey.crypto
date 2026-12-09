@@ -947,3 +947,42 @@ html[data-vk-theme="light"] .value-number,
 html[data-vk-theme="light"] .visual-kicker{
   color:var(--cyan);
 }
+
+
+/* ==================================================
+   VIKUNDEY ADAPTIVE THEME v1.4
+   Access Section & Original Brand Gradient
+================================================== */
+
+/* ACCESS SECTION */
+
+html[data-vk-theme="light"] .access-section .access-title {
+  color: #142b38 !important;
+}
+
+html[data-vk-theme="light"] .access-section .access-copy {
+  color: #4a6573 !important;
+}
+
+html[data-vk-theme="light"] .access-section .access-kicker {
+  color: #287a37 !important;
+}
+
+
+/* ORIGINAL BRAND GRADIENT */
+
+html[data-vk-theme="light"] .hero h1 .accent,
+html[data-vk-theme="light"] .hero .hero-subtitle {
+  background: linear-gradient(
+    90deg,
+    #2ec7f1,
+    #8bea6f
+  ) !important;
+
+  background-clip: text !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+  color: transparent !important;
+}
+
+/* END ADAPTIVE THEME v1.4 */
