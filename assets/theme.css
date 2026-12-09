@@ -986,3 +986,248 @@ html[data-vk-theme="light"] .hero .hero-subtitle {
 }
 
 /* END ADAPTIVE THEME v1.4 */
+
+
+/* ==================================================
+   VIKUNDEY ADAPTIVE THEME v1.5
+   Profile, Home & NFP Visual Improvements
+================================================== */
+
+
+/* ==================================================
+   01. PROFILE — FLOATING INFOGRAPHIC CARDS
+================================================== */
+
+html[data-vk-theme="light"] .float-card {
+  background: linear-gradient(
+    145deg,
+    #ffffff,
+    #edf8f5
+  ) !important;
+
+  border-color: #c9dce3 !important;
+
+  box-shadow:
+    0 12px 30px rgba(28,64,82,.09) !important;
+}
+
+html[data-vk-theme="light"] .float-title {
+  color: #142b38 !important;
+}
+
+html[data-vk-theme="light"] .float-copy {
+  color: #4a6573 !important;
+}
+
+
+/* ==================================================
+   02. PROFILE — INVITATION CODE
+================================================== */
+
+html[data-vk-theme="light"] .invite-divider {
+  background: #c9dce3 !important;
+}
+
+html[data-vk-theme="light"] .invite-divider span {
+  background: #f5fafb !important;
+  border-color: #c9dce3 !important;
+  color: #4a6573 !important;
+}
+
+html[data-vk-theme="light"] .invite-box {
+  background: linear-gradient(
+    135deg,
+    #ffffff,
+    #edf8f5
+  ) !important;
+
+  border-color: #c9dce3 !important;
+}
+
+html[data-vk-theme="light"] .invite-title {
+  color: #142b38 !important;
+}
+
+html[data-vk-theme="light"] .invite-copy {
+  color: #4a6573 !important;
+}
+
+html[data-vk-theme="light"] input.invite-input {
+  background: #ffffff !important;
+  color: #142b38 !important;
+  border-color: #b9d4df !important;
+}
+
+html[data-vk-theme="light"] input.invite-input::placeholder {
+  color: #647985 !important;
+  opacity: 1;
+}
+
+html[data-vk-theme="light"] input.invite-input:focus {
+  border-color: #2ec7f1 !important;
+
+  box-shadow:
+    0 0 0 3px rgba(46,199,241,.15) !important;
+}
+
+html[data-vk-theme="light"] .invite-message.error {
+  color: #b53b39 !important;
+}
+
+html[data-vk-theme="light"] .invite-message.success {
+  color: #287a37 !important;
+}
+
+
+/* ==================================================
+   03. ORIGINAL BRAND ICONS
+================================================== */
+
+html[data-vk-theme="light"]
+:is(
+  .login-icon,
+  .login-note-icon,
+  .invite-icon,
+  .float-icon,
+  .value-icon,
+  .plan-mark,
+  .hero-note-icon
+) {
+  background: linear-gradient(
+    135deg,
+    #2ec7f1,
+    #8bea6f
+  ) !important;
+
+  color: #102530 !important;
+  filter: none;
+  opacity: 1;
+}
+
+html[data-vk-theme="light"]
+:is(.plan-mark, .float-icon, .value-icon) svg {
+  color: #102530 !important;
+}
+
+
+/* ==================================================
+   04. PROFILE — SUBSCRIPTION PLANS
+================================================== */
+
+html[data-vk-theme="light"] .plan-card {
+  background: linear-gradient(
+    145deg,
+    #ffffff,
+    #f1f9f6
+  ) !important;
+
+  border-color: #c9dce3 !important;
+}
+
+html[data-vk-theme="light"] .plan-name {
+  color: #142b38 !important;
+}
+
+html[data-vk-theme="light"] .plan-copy,
+html[data-vk-theme="light"] .access-purchase-note {
+  color: #4a6573 !important;
+}
+
+html[data-vk-theme="light"] .value-title {
+  color: #142b38 !important;
+}
+
+html[data-vk-theme="light"] .value-copy {
+  color: #4a6573 !important;
+}
+
+
+/* ==================================================
+   05. PROFILE — ORIGINAL CTA GRADIENT
+================================================== */
+
+html[data-vk-theme="light"]
+:is(
+  .invite-button,
+  .access-purchase-btn
+) {
+  background: linear-gradient(
+    135deg,
+    #2ec7f1,
+    #8bea6f
+  ) !important;
+
+  color: #102530 !important;
+}
+
+html[data-vk-theme="light"]
+:is(
+  .invite-button:hover:not(:disabled),
+  .access-purchase-btn:hover
+) {
+  box-shadow:
+    0 8px 24px rgba(46,199,241,.20) !important;
+}
+
+
+/* ==================================================
+   06. HOME — ORIGINAL BRAND TYPOGRAPHY
+================================================== */
+
+html[data-vk-theme="light"] .hero-main .accent,
+html[data-vk-theme="light"] .midterms-title .accent-date,
+html[data-vk-theme="light"] .public-research-card .accent,
+html[data-vk-theme="light"] .hero h1 .accent,
+html[data-vk-theme="light"] .hero .hero-subtitle {
+
+  background: linear-gradient(
+    90deg,
+    #2ec7f1,
+    #8bea6f
+  ) !important;
+
+  background-clip: text !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+
+  color: transparent !important;
+}
+
+
+/* ==================================================
+   07. NFP — ORIGINAL INFOGRAPHIC COLORS
+================================================== */
+
+html[data-vk-theme="light"]
+#trendGradient stop:first-child {
+  stop-color: #2ec7f1 !important;
+}
+
+html[data-vk-theme="light"]
+#trendGradient stop:last-child {
+  stop-color: #8bea6f !important;
+}
+
+html[data-vk-theme="light"] .trend path {
+  stroke-width: 3.5;
+}
+
+html[data-vk-theme="light"] .trend circle {
+  fill: #ffffff;
+  stroke: #2ec7f1;
+  stroke-width: 1.8;
+}
+
+html[data-vk-theme="light"] .chart-bars {
+  opacity: .85 !important;
+}
+
+html[data-vk-theme="light"] .chart-bars span {
+  background: linear-gradient(
+    180deg,
+    #8bea6f,
+    rgba(46,199,241,.22)
+  ) !important;
+}
+
+/* END ADAPTIVE THEME v1.5 */
