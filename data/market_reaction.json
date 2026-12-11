@@ -1,38 +1,38 @@
 {
   "status": "ok",
-  "updated_at": "2026-12-10T13:00:20.691379+02:00",
+  "updated_at": "2026-12-11T06:11:53.330505+02:00",
   "timezone": "Europe/Kyiv",
   "event": {
-    "name": "FOMC Press Conference",
+    "name": "Core CPI m/m",
     "impact": "high",
-    "released_at": "2026-12-09T21:30:00+02:00"
+    "released_at": "2026-12-10T15:30:00+02:00"
   },
   "assets": {
     "EURUSD": {
       "symbol": "EUR/USD",
-      "release_price": 1.08264,
-      "m15_price": 1.08671,
-      "m15_change_pct": 0.3759,
-      "h1_price": 1.0871,
-      "h1_change_pct": 0.412,
+      "release_price": 1.08631,
+      "m15_price": 1.08475,
+      "m15_change_pct": -0.1436,
+      "h1_price": 1.08334,
+      "h1_change_pct": -0.2734,
       "status": "ok"
     },
     "XAUUSD": {
       "symbol": "XAU/USD",
-      "release_price": 3732.00857,
-      "m15_price": 3768.47814,
-      "m15_change_pct": 0.9772,
-      "h1_price": 3771.04212,
-      "h1_change_pct": 1.0459,
+      "release_price": 3810.07873,
+      "m15_price": 3785.63422,
+      "m15_change_pct": -0.6416,
+      "h1_price": 3787.69543,
+      "h1_change_pct": -0.5875,
       "status": "ok"
     },
     "BTC": {
       "symbol": "BTC/USD",
-      "release_price": 49583.38,
-      "m15_price": 49779.82,
-      "m15_change_pct": 0.3962,
-      "h1_price": 49791.31,
-      "h1_change_pct": 0.4194,
+      "release_price": 48138.61,
+      "m15_price": 48138.77,
+      "m15_change_pct": 0.0003,
+      "h1_price": 48542.78,
+      "h1_change_pct": 0.8396,
       "status": "ok"
     }
   }
