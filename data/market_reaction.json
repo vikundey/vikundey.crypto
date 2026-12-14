@@ -1,39 +1,7 @@
 {
-  "status": "ok",
-  "updated_at": "2026-12-13T18:21:23.871804+02:00",
+  "status": "no_recent_event",
+  "updated_at": "2026-12-14T08:32:59.010672+02:00",
   "timezone": "Europe/Kyiv",
-  "event": {
-    "name": "Core CPI m/m",
-    "impact": "high",
-    "released_at": "2026-12-10T15:30:00+02:00"
-  },
-  "assets": {
-    "EURUSD": {
-      "symbol": "EUR/USD",
-      "release_price": 1.08631,
-      "m15_price": 1.08475,
-      "m15_change_pct": -0.1436,
-      "h1_price": 1.08334,
-      "h1_change_pct": -0.2734,
-      "status": "ok"
-    },
-    "XAUUSD": {
-      "symbol": "XAU/USD",
-      "release_price": 3810.07873,
-      "m15_price": 3785.63422,
-      "m15_change_pct": -0.6416,
-      "h1_price": 3787.69543,
-      "h1_change_pct": -0.5875,
-      "status": "ok"
-    },
-    "BTC": {
-      "symbol": "BTC/USD",
-      "release_price": 48138.61,
-      "m15_price": 48138.77,
-      "m15_change_pct": 0.0003,
-      "h1_price": 48542.78,
-      "h1_change_pct": 0.8396,
-      "status": "ok"
-    }
-  }
+  "event": null,
+  "assets": {}
 }
