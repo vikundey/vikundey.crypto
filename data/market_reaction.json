@@ -1,7 +1,39 @@
 {
-  "status": "no_recent_event",
-  "updated_at": "2026-12-15T04:35:05.747733+02:00",
+  "status": "ok",
+  "updated_at": "2026-12-16T00:04:33.452145+02:00",
   "timezone": "Europe/Kyiv",
-  "event": null,
-  "assets": {}
+  "event": {
+    "name": "Core PPI m/m",
+    "impact": "high",
+    "released_at": "2026-12-15T15:30:00+02:00"
+  },
+  "assets": {
+    "EURUSD": {
+      "symbol": "EUR/USD",
+      "release_price": 1.07353,
+      "m15_price": 1.07349,
+      "m15_change_pct": -0.0037,
+      "h1_price": 1.07448,
+      "h1_change_pct": 0.0885,
+      "status": "ok"
+    },
+    "XAUUSD": {
+      "symbol": "XAU/USD",
+      "release_price": 3705.05089,
+      "m15_price": 3690.55768,
+      "m15_change_pct": -0.3912,
+      "h1_price": 3682.86871,
+      "h1_change_pct": -0.5987,
+      "status": "ok"
+    },
+    "BTC": {
+      "symbol": "BTC/USD",
+      "release_price": 45701.13,
+      "m15_price": 45816.17,
+      "m15_change_pct": 0.2517,
+      "h1_price": 45247.19,
+      "h1_change_pct": -0.9933,
+      "status": "ok"
+    }
+  }
 }
