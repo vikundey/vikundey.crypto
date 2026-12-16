@@ -1,38 +1,38 @@
 {
   "status": "ok",
-  "updated_at": "2026-12-16T11:47:06.176260+02:00",
+  "updated_at": "2026-12-16T21:39:48.799050+02:00",
   "timezone": "Europe/Kyiv",
   "event": {
-    "name": "Core PPI m/m",
+    "name": "Core Retail Sales m/m",
     "impact": "high",
-    "released_at": "2026-12-15T15:30:00+02:00"
+    "released_at": "2026-12-16T15:30:00+02:00"
   },
   "assets": {
     "EURUSD": {
       "symbol": "EUR/USD",
-      "release_price": 1.07353,
-      "m15_price": 1.07349,
-      "m15_change_pct": -0.0037,
-      "h1_price": 1.07448,
-      "h1_change_pct": 0.0885,
+      "release_price": 1.0707,
+      "m15_price": 1.07054,
+      "m15_change_pct": -0.0149,
+      "h1_price": 1.07097,
+      "h1_change_pct": 0.0252,
       "status": "ok"
     },
     "XAUUSD": {
       "symbol": "XAU/USD",
-      "release_price": 3705.05089,
-      "m15_price": 3690.55768,
-      "m15_change_pct": -0.3912,
-      "h1_price": 3682.86871,
-      "h1_change_pct": -0.5987,
+      "release_price": 3636.58395,
+      "m15_price": 3631.57119,
+      "m15_change_pct": -0.1378,
+      "h1_price": 3643.32613,
+      "h1_change_pct": 0.1854,
       "status": "ok"
     },
     "BTC": {
       "symbol": "BTC/USD",
-      "release_price": 45701.13,
-      "m15_price": 45816.17,
-      "m15_change_pct": 0.2517,
-      "h1_price": 45247.19,
-      "h1_change_pct": -0.9933,
+      "release_price": 43881.28,
+      "m15_price": 43835.6,
+      "m15_change_pct": -0.1041,
+      "h1_price": 43545.94,
+      "h1_change_pct": -0.7642,
       "status": "ok"
     }
   }
