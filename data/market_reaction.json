@@ -1,39 +1,7 @@
 {
-  "status": "ok",
-  "updated_at": "2026-12-20T09:08:52.717097+02:00",
+  "status": "no_recent_event",
+  "updated_at": "2026-12-20T15:12:53.315223+02:00",
   "timezone": "Europe/Kyiv",
-  "event": {
-    "name": "Core Retail Sales m/m",
-    "impact": "high",
-    "released_at": "2026-12-16T15:30:00+02:00"
-  },
-  "assets": {
-    "EURUSD": {
-      "symbol": "EUR/USD",
-      "release_price": 1.0707,
-      "m15_price": 1.07054,
-      "m15_change_pct": -0.0149,
-      "h1_price": 1.07097,
-      "h1_change_pct": 0.0252,
-      "status": "ok"
-    },
-    "XAUUSD": {
-      "symbol": "XAU/USD",
-      "release_price": 3636.58395,
-      "m15_price": 3631.57119,
-      "m15_change_pct": -0.1378,
-      "h1_price": 3643.32613,
-      "h1_change_pct": 0.1854,
-      "status": "ok"
-    },
-    "BTC": {
-      "symbol": "BTC/USD",
-      "release_price": 43881.28,
-      "m15_price": 43835.6,
-      "m15_change_pct": -0.1041,
-      "h1_price": 43545.94,
-      "h1_change_pct": -0.7642,
-      "status": "ok"
-    }
-  }
+  "event": null,
+  "assets": {}
 }
