@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-20T15:12:53.170403+02:00",
+  "updated_at": "2026-12-20T19:48:05.722519+02:00",
   "timezone": "Europe/Kyiv",
   "assets": {
     "EURUSD": {
       "symbol": "EUR/USD",
-      "price": 1.06716,
+      "price": 1.06672,
       "status": "ok"
     },
     "GBPUSD": {
       "symbol": "GBP/USD",
-      "price": 1.2769,
+      "price": 1.2776,
       "status": "ok"
     },
     "XAUUSD": {
       "symbol": "XAU/USD",
-      "price": 3653.98381,
+      "price": 3656.93824,
       "status": "ok"
     },
     "BTC": {
       "symbol": "BTC/USD",
-      "price": 47061.58,
+      "price": 46782.15,
       "status": "ok"
     }
   }
