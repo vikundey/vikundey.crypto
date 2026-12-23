@@ -1,7 +1,39 @@
 {
-  "status": "no_recent_event",
-  "updated_at": "2026-12-23T09:31:44.709376+02:00",
+  "status": "ok",
+  "updated_at": "2026-12-23T17:06:08.269528+02:00",
   "timezone": "Europe/Kyiv",
-  "event": null,
-  "assets": {}
+  "event": {
+    "name": "Core PCE Price Index m/m",
+    "impact": "high",
+    "released_at": "2026-12-23T15:30:00+02:00"
+  },
+  "assets": {
+    "EURUSD": {
+      "symbol": "EUR/USD",
+      "release_price": 1.06766,
+      "m15_price": 1.06761,
+      "m15_change_pct": -0.0047,
+      "h1_price": 1.06679,
+      "h1_change_pct": -0.0815,
+      "status": "ok"
+    },
+    "XAUUSD": {
+      "symbol": "XAU/USD",
+      "release_price": 3602.83351,
+      "m15_price": 3588.86407,
+      "m15_change_pct": -0.3877,
+      "h1_price": 3577.59126,
+      "h1_change_pct": -0.7006,
+      "status": "ok"
+    },
+    "BTC": {
+      "symbol": "BTC/USD",
+      "release_price": 47262.46,
+      "m15_price": 46828.86,
+      "m15_change_pct": -0.9174,
+      "h1_price": 46607.74,
+      "h1_change_pct": -1.3853,
+      "status": "ok"
+    }
+  }
 }
