@@ -1730,6 +1730,166 @@ body::after{
 </style>
 <link rel="stylesheet" href="/assets/theme.css?v=2.6">
 <script src="/assets/theme.js?v=2.6"></script>
+<style id="vk-command-grid">
+/* VIKUNDEY SPACE — Command Grid / profile only
+   Keep this block after the shared Adaptive Theme stylesheet. */
+#profileContent.profile-hero {
+  --cg-surface:#0b2330;
+  --cg-surface-2:#091b27;
+  --cg-border:rgba(69,191,216,.24);
+  --cg-ink:#f1faff;
+  --cg-muted:#a4becb;
+  --cg-aqua:#2ec7f1;
+  --cg-lime:#8bea6f;
+  --cg-grid:rgba(46,199,241,.065);
+  --cg-glow:rgba(46,199,241,.13);
+  display:grid;
+  grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);
+  align-items:center;
+  gap:24px 28px;
+  min-height:0;
+  padding:clamp(20px,3.4vw,42px);
+}
+#profileContent > .profile-left {width:100%; min-width:0;}
+#profileContent > .visual {
+  position:relative; top:auto; right:auto; transform:none;
+  width:100%; height:410px; min-height:0; align-self:center;
+  margin:0; isolation:isolate;
+}
+#profileContent > :is(.space-overview,.access-area,.pipeline,.research-cta,.account-actions) {
+  grid-column:1/-1; position:relative; inset:auto; width:100%; min-width:0;
+}
+#profileContent .personal-name {white-space:normal;overflow-wrap:anywhere;}
+#profileContent .plan-row {
+  display:grid; grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:12px; max-width:none; margin-top:25px;
+}
+#profileContent :is(.plan-box,.space-overview,.access-area,.overview-item,.access-card) {
+  position:relative; isolation:isolate; overflow:hidden; min-width:0;
+  border:1px solid var(--cg-border); border-radius:15px;
+  background:linear-gradient(145deg,var(--cg-surface),var(--cg-surface-2));
+  box-shadow:0 9px 26px rgba(0,0,0,.12), inset 0 1px 0 rgba(255,255,255,.035);
+}
+#profileContent .plan-box {
+  min-height:142px; padding:18px 16px 17px;
+  display:flex; flex-direction:column; align-items:flex-start;
+}
+#profileContent .plan-box .label {font-size:11px; letter-spacing:.13em; padding-right:28px;color:var(--cg-muted);}
+#profileContent .plan-box .value {color:var(--cg-ink);font-size:clamp(19px,2vw,25px);line-height:1.16;overflow-wrap:anywhere;margin:12px 0 0;}
+#profileContent .plan-box .active-pill {margin-top:auto;padding:6px 10px;font-size:11px;transform:translateY(4px);}
+#profileContent .plan-box .cg-plan-icon {position:absolute;top:15px;right:13px;width:23px;height:23px;color:var(--cg-aqua);opacity:.8;}
+#profileContent .plan-box.status .cg-plan-icon {color:var(--cg-lime);}
+#profileContent .plan-box::after {width:90px;height:90px;top:-35px;right:-35px;z-index:-1;}
+#profileContent .active-pill.inactive .active-dot {background:#ed7777;box-shadow:none;}
+#profileContent .space-overview {margin:0;max-width:none;padding:22px;}
+#profileContent .overview-title,
+#profileContent .access-head-title {display:flex;gap:10px;align-items:center;color:var(--cg-ink);font-size:13px;letter-spacing:.16em;line-height:1.4;}
+#profileContent :is(.overview-title,.access-head-title)::before {
+  content:"";width:8px;height:8px;flex:none;transform:rotate(45deg);
+  border:1px solid var(--cg-aqua);box-shadow:0 0 10px var(--cg-glow);border-radius:1px;
+}
+#profileContent .overview-title {margin:0 0 17px;}
+#profileContent .overview-flow {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-items:stretch;}
+#profileContent .flow-line,#profileContent .overview-num {display:none;}
+#profileContent .overview-item {
+  padding:18px 15px 19px; min-height:111px;
+  background:linear-gradient(130deg,var(--cg-surface-2),var(--cg-surface));
+}
+#profileContent .overview-name {font-size:20px;line-height:1.15;margin:0;color:var(--cg-ink);}
+#profileContent .overview-copy {font-size:13px;line-height:1.4;color:var(--cg-muted);margin-top:7px;}
+#profileContent .overview-item > :is(.overview-name,.overview-copy) {position:relative;z-index:2;max-width:65%;}
+#profileContent .cg-trace {
+  position:absolute;right:9px;bottom:10px;width:36%;height:60px;
+  color:var(--cg-aqua);opacity:.65;pointer-events:none;z-index:0;
+}
+#profileContent .overview-item:nth-of-type(3) .cg-trace {color:var(--cg-lime);}
+#profileContent .overview-item .cg-trace svg {width:100%;height:100%;}
+#profileContent .overview-item::before {
+  content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background:linear-gradient(var(--cg-grid) 1px,transparent 1px),linear-gradient(90deg,var(--cg-grid) 1px,transparent 1px);
+  background-size:19px 19px;mask-image:linear-gradient(90deg,transparent 25%,black);
+}
+#profileContent .access-area {padding:22px;}
+#profileContent .access-head {margin:0 0 17px;gap:10px;flex-wrap:wrap;}
+#profileContent .access-head-sub {font-size:12px;color:var(--cg-muted);}
+#profileContent .access-strip {grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;}
+#profileContent .access-card {
+  min-height:150px;display:grid;grid-template-columns:48px minmax(0,1fr);
+  align-items:start;gap:13px;padding:19px 15px 24px;
+  transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease;
+}
+#profileContent .access-card::before {
+  content:"";position:absolute;inset:0;pointer-events:none;z-index:-1;
+  background:repeating-linear-gradient(164deg,transparent 0 14px,var(--cg-grid) 15px 16px,transparent 17px 30px);
+  mask-image:linear-gradient(115deg,transparent 15%,black 100%);
+}
+#profileContent :is(.access-card,.overview-item,.plan-box)::after {
+  content:"";position:absolute;pointer-events:none;top:auto;right:16px;bottom:0;left:16px;width:auto;height:2px;border-radius:3px;
+  background:linear-gradient(90deg,transparent,var(--cg-aqua),var(--cg-lime),transparent);
+  opacity:.55;filter:drop-shadow(0 0 5px var(--cg-aqua));z-index:0;
+}
+#profileContent .access-card:has(.access-state.no)::after {opacity:.18;filter:none;}
+#profileContent .access-card:hover,#profileContent .access-card:focus-visible {transform:translateY(-3px);border-color:var(--cg-aqua);box-shadow:0 0 25px var(--cg-glow);}
+#profileContent .access-card:focus-visible {outline:2px solid var(--cg-aqua);outline-offset:3px;}
+#profileContent .access-icon {
+  width:48px;height:48px;font-size:24px;border-radius:11px;
+  box-shadow:0 0 16px var(--cg-glow);z-index:1;
+}
+#profileContent .access-card > .cg-module-copy {min-width:0;z-index:1;padding-right:17px;}
+#profileContent .access-title {font-size:clamp(16px,1.6vw,21px);line-height:1.2;overflow-wrap:anywhere;color:var(--cg-ink);}
+#profileContent .access-sub {font-size:12px;line-height:1.4;margin-top:5px;color:var(--cg-muted);}
+#profileContent .access-state {
+  display:inline-flex;align-items:center;gap:6px;font-size:12px;line-height:1.3;
+  padding:5px 9px;margin-top:13px;border:1px solid rgba(139,234,111,.23);
+  border-radius:7px;color:var(--cg-lime);background:rgba(139,234,111,.07);
+}
+#profileContent .access-state.no {color:var(--cg-muted);border-color:var(--cg-border);background:transparent;}
+#profileContent .cg-arrow {position:absolute;top:17px;right:14px;font-size:18px;color:var(--cg-aqua);line-height:1;transition:transform .25s;}
+#profileContent .access-card:hover .cg-arrow {transform:translate(2px,-2px);}
+#profileContent .pipeline {padding:4px 0;flex-wrap:wrap;}
+#profileContent .research-cta,#profileContent .account-actions {margin:0;}
+#profileContent .account-actions-buttons {min-width:0;}
+/* The shared light theme still controls global surfaces. Override only new profile cards. */
+html[data-vk-theme="light"] #profileContent.profile-hero {
+  --cg-surface:#fff;--cg-surface-2:#edf7f8;--cg-border:#b8d8df;
+  --cg-ink:#102b37;--cg-muted:#486373;--cg-aqua:#007d98;--cg-lime:#287a37;
+  --cg-grid:rgba(0,119,150,.08);--cg-glow:rgba(46,199,241,.22);
+}
+html[data-vk-theme="light"] body #profileContent.profile-hero :is(.plan-box,.space-overview,.access-area,.overview-item,.access-card) {
+  background:linear-gradient(145deg,var(--cg-surface),var(--cg-surface-2)) !important;
+  border-color:var(--cg-border) !important;box-shadow:0 9px 24px rgba(28,64,82,.07);
+}
+html[data-vk-theme="light"] body #profileContent.profile-hero .access-card:hover {
+  border-color:var(--cg-aqua) !important;box-shadow:0 0 25px var(--cg-glow);
+}
+html[data-vk-theme="light"] #profileContent .cg-trace {opacity:.7;}
+html[data-vk-theme="light"] #profileContent .access-state {background:#e5f4e5;}
+html[data-vk-theme="light"] #profileContent .access-state.no {background:transparent;}
+@media(max-width:1050px) {
+  #profileContent.profile-hero {grid-template-columns:minmax(0,1fr);}
+  #profileContent > .visual {width:min(520px,100%);height:410px;justify-self:center;}
+}
+@media(max-width:760px) {
+  #profileContent.profile-hero {padding:19px 15px;gap:18px;}
+  #profileContent .space-overview,#profileContent .access-area {padding:16px;}
+  #profileContent .overview-flow,#profileContent .access-strip {grid-template-columns:1fr;}
+  #profileContent .overview-item {min-height:93px;}
+  #profileContent .access-card {min-height:106px;}
+  #profileContent > .visual {height:345px;min-height:345px;}
+  #profileContent .account-actions-buttons {grid-template-columns:1fr;}
+}
+@media(max-width:430px) {
+  #profileContent .plan-row {grid-template-columns:1fr;}
+  #profileContent .plan-box {min-height:118px;}
+  #profileContent .cta-actions {flex-wrap:wrap;}
+  #profileContent .account-actions {padding:19px;}
+}
+@media(prefers-reduced-motion:reduce) {
+  #profileContent :is(.access-card,.cg-arrow) {transition:none;}
+  #profileContent .access-card:hover {transform:none;}
+}
+
+</style>
 </head>
 
 <body>
@@ -1844,6 +2004,7 @@ body::after{
   <div class="plan-row">
 
     <div class="plan-box">
+      <span class="cg-plan-icon" aria-hidden="true"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="m3 8 9-5 9 5-9 5-9-5Zm0 5 9 5 9-5M3 18l9 5 9-5"/></svg></span>
 
       <div class="label">
         Підписка
@@ -1867,6 +2028,7 @@ body::after{
 
 
     <div class="plan-box status">
+      <span class="cg-plan-icon" aria-hidden="true"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 12h5l3-7 4 14 3-7h5"/></svg></span>
 
       <div class="label">
         Статус
@@ -1889,77 +2051,6 @@ body::after{
         <span id="statusPillText">
           Active
         </span>
-
-      </div>
-
-    </div>
-
-  </div>
-
-
-  <!-- OVERVIEW -->
-
-  <div class="space-overview">
-
-    <div class="overview-title">
-      Space Overview
-    </div>
-
-    <div class="overview-flow">
-
-      <div class="overview-item">
-
-        <div class="overview-num">
-          01
-        </div>
-
-        <div class="overview-name">
-          Macro
-        </div>
-
-        <div class="overview-copy">
-          NFP · CPI
-        </div>
-
-      </div>
-
-
-      <div class="flow-line"></div>
-
-
-      <div class="overview-item">
-
-        <div class="overview-num">
-          02
-        </div>
-
-        <div class="overview-name">
-          Research
-        </div>
-
-        <div class="overview-copy">
-          Market scenarios
-        </div>
-
-      </div>
-
-
-      <div class="flow-line"></div>
-
-
-      <div class="overview-item">
-
-        <div class="overview-num">
-          03
-        </div>
-
-        <div class="overview-name">
-          Knowledge
-        </div>
-
-        <div class="overview-copy">
-          Vikundey Thoughts
-        </div>
 
       </div>
 
@@ -2154,6 +2245,67 @@ body::after{
 </section>
 
 
+<!-- OVERVIEW -->
+
+  <div class="space-overview">
+
+    <div class="overview-title">
+      Space Overview
+    </div>
+
+    <div class="overview-flow">
+
+      <div class="overview-item">
+
+        <div class="overview-name">
+          Macro
+        </div>
+
+        <div class="overview-copy">
+          NFP · CPI
+        </div>
+        <span class="cg-trace" aria-hidden="true"><svg viewBox="0 0 120 60" fill="none" stroke="currentColor" stroke-width="1.2"><ellipse cx="65" cy="30" rx="45" ry="22" transform="rotate(-20 65 30)"/><ellipse cx="65" cy="30" rx="45" ry="13" transform="rotate(20 65 30)"/><circle cx="65" cy="30" r="17"/><circle cx="103" cy="17" r="3" fill="currentColor"/></svg></span>
+
+      </div>
+
+
+      
+
+
+      <div class="overview-item">
+
+        <div class="overview-name">
+          Research
+        </div>
+
+        <div class="overview-copy">
+          Market scenarios
+        </div>
+        <span class="cg-trace" aria-hidden="true"><svg viewBox="0 0 120 60" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="15" y="26" width="16" height="22" rx="2"/><rect x="40" y="12" width="16" height="36" rx="2"/><rect x="65" y="20" width="16" height="28" rx="2"/><rect x="90" y="8" width="16" height="40" rx="2"/><path d="M10 51h102"/></svg></span>
+
+      </div>
+
+
+      
+
+
+      <div class="overview-item">
+
+        <div class="overview-name">
+          Knowledge
+        </div>
+
+        <div class="overview-copy">
+          Vikundey Thoughts
+        </div>
+        <span class="cg-trace" aria-hidden="true"><svg viewBox="0 0 120 60" fill="none" stroke="currentColor" stroke-width="1.2"><path d="m16 16 43-9 45 9-45 9-43-9Zm0 12 43 9 45-9M16 40l43 9 45-9"/><path d="M59 7v18m0 12v12" stroke-dasharray="2 4"/></svg></span>
+
+      </div>
+
+    </div>
+
+  </div>
+
 <!-- ACCESS -->
 
 <section class="access-area">
@@ -2178,12 +2330,13 @@ body::after{
       class="access-card"
       href="/nfp/access/"
     >
+      <span class="cg-arrow" aria-hidden="true">↗</span>
 
       <div class="access-icon">
         N
       </div>
 
-      <div>
+      <div class="cg-module-copy">
 
         <div class="access-title">
           NFP
@@ -2209,12 +2362,13 @@ body::after{
       class="access-card"
       href="/cpi/access/"
     >
+      <span class="cg-arrow" aria-hidden="true">↗</span>
 
       <div class="access-icon">
         C
       </div>
 
-      <div>
+      <div class="cg-module-copy">
 
         <div class="access-title">
           CPI
@@ -2240,12 +2394,13 @@ body::after{
       class="access-card"
       href="/thoughts/access/"
     >
+      <span class="cg-arrow" aria-hidden="true">↗</span>
 
       <div class="access-icon">
         V
       </div>
 
-      <div>
+      <div class="cg-module-copy">
 
         <div class="access-title">
           Vikundey Thoughts
