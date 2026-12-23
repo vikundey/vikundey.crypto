@@ -1,7 +1,7 @@
 {
   "source": "Forex Factory + FRED",
   "timezone": "Europe/Kyiv",
-  "updated_at": "2026-12-23T14:22:53.406293+02:00",
+  "updated_at": "2026-12-23T21:34:01.324602+02:00",
   "week_start": "2026-12-22",
   "week_end": "2026-12-25",
   "event_count": 16,
@@ -172,6 +172,21 @@
       "impact_rank": 1
     },
     {
+      "title": "Unemployment Claims",
+      "country": "USD",
+      "impact": "Low",
+      "forecast": "190K",
+      "previous": "181K",
+      "actual": "181K",
+      "actual_source": "FRED",
+      "date_iso": "2026-12-23T15:30:00+02:00",
+      "date": "2026-12-23",
+      "day": "WED",
+      "time": "15:30",
+      "timestamp": 1798032600,
+      "impact_rank": 1
+    },
+    {
       "title": "New Home Sales",
       "country": "USD",
       "impact": "Low",
@@ -214,21 +229,6 @@
       "day": "WED",
       "time": "19:00",
       "timestamp": 1798045200,
-      "impact_rank": 1
-    },
-    {
-      "title": "Unemployment Claims",
-      "country": "USD",
-      "impact": "Low",
-      "forecast": "190K",
-      "previous": "181K",
-      "actual": "",
-      "actual_source": "",
-      "date_iso": "2026-12-24T15:30:00+02:00",
-      "date": "2026-12-24",
-      "day": "THU",
-      "time": "15:30",
-      "timestamp": 1798119000,
       "impact_rank": 1
     },
     {
