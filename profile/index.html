@@ -1799,6 +1799,220 @@ html[data-vk-theme="light"] body .vk-public-profile :is(.value-card,.plan-card):
 }
 
 </style>
+<style id="vk-public-chromatic-motion">
+/* VIKUNDEY SPACE — Chromatic Motion / public profile
+   Decoration only: no changes to API, navigation, or page layout. */
+.vk-public-profile {
+  --motion-cyan:#2ec7f1;
+  --motion-blue:#38b6ff;
+  --motion-mint:#52e6bc;
+  --motion-lime:#bcff19;
+  --motion-green:#8bea6f;
+  --motion-edge:rgba(46,199,241,.48);
+  --motion-soft:rgba(46,199,241,.22);
+}
+
+/* Wide ambient aurora, visible outside the main content. */
+body:has(> .vk-public-profile)::after {
+  content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
+  background:
+    radial-gradient(ellipse at 18% 20%,rgba(56,182,255,.25),transparent 51%),
+    radial-gradient(ellipse at 86% 21%,rgba(188,255,25,.15),transparent 48%),
+    radial-gradient(ellipse at 25% 86%,rgba(46,199,241,.14),transparent 47%);
+  background-size:120% 120%;
+  animation:vkGatewayAmbient 24s ease-in-out infinite alternate;
+}
+@keyframes vkGatewayAmbient {
+  from{background-position:0% 0%;opacity:.72}
+  to{background-position:100% 100%;opacity:1}
+}
+
+/* Hero: large soft fields and a slim luminous edge, not a text overlay. */
+.vk-public-profile > .hero {
+  border-color:rgba(46,199,241,.34);
+  box-shadow:0 22px 70px rgba(0,0,0,.25),0 0 35px rgba(46,199,241,.09);
+}
+.vk-public-profile > .hero::before {
+  inset:-12%;z-index:0;pointer-events:none;
+  background:
+    radial-gradient(ellipse at 74% 18%,rgba(46,199,241,.28),transparent 45%),
+    radial-gradient(ellipse at 95% 76%,rgba(188,255,25,.18),transparent 46%),
+    radial-gradient(ellipse at 12% 92%,rgba(56,182,255,.12),transparent 39%);
+  animation:vkGatewayHeroGlow 12s ease-in-out infinite alternate;
+}
+@keyframes vkGatewayHeroGlow {
+  from{transform:translate3d(-2%,0,0) scale(.98);opacity:.6}
+  to{transform:translate3d(2%,-2%,0) scale(1.07);opacity:1}
+}
+.vk-public-profile > .hero::after,
+.vk-public-profile > .section::after {
+  content:"";position:absolute;bottom:0;left:7%;right:7%;height:2px;
+  background:linear-gradient(90deg,transparent,#38b6ff,#2ec7f1,#8bea6f,#bcff19,transparent);
+  background-size:200% 100%;pointer-events:none;opacity:.8;
+  animation:vkGatewayRibbon 9s ease-in-out infinite alternate;
+}
+.vk-public-profile > .section {position:relative;overflow:hidden;isolation:isolate;}
+@keyframes vkGatewayRibbon {from{background-position:0% 50%;opacity:.55}to{background-position:100% 50%;opacity:1}}
+
+/* The globe is the brightest part of the visual, surrounded by separate cool/warm lights. */
+.vk-public-profile .visual {
+  border-color:rgba(46,199,241,.38);
+  box-shadow:0 0 26px rgba(46,199,241,.15),inset 0 0 35px rgba(46,199,241,.08);
+}
+.vk-public-profile .visual::before {
+  width:110%;height:88%;right:-13%;top:-11%;
+  background:radial-gradient(ellipse,rgba(56,182,255,.40),rgba(46,199,241,.15) 37%,transparent 72%);
+  animation:vcLightDrift 12s ease-in-out infinite alternate;
+}
+.vk-public-profile .visual::after {
+  width:95%;height:88%;left:-8%;bottom:-12%;
+  background:radial-gradient(ellipse,rgba(188,255,25,.30),rgba(82,230,188,.13) 36%,transparent 72%);
+  animation:vcLightDrift 16s ease-in-out -5s infinite alternate-reverse;
+}
+.vk-public-profile .visual .globe-svg {
+  filter:drop-shadow(0 0 13px rgba(46,199,241,.42)) drop-shadow(0 0 20px rgba(82,230,188,.15));
+  animation:vkGatewayGlobeGlow 7s ease-in-out infinite alternate;
+}
+@keyframes vkGatewayGlobeGlow {
+  from{filter:drop-shadow(0 0 9px rgba(46,199,241,.35)) drop-shadow(0 0 12px rgba(56,182,255,.15))}
+  to{filter:drop-shadow(0 0 21px rgba(82,230,188,.54)) drop-shadow(0 0 29px rgba(188,255,25,.22))}
+}
+.vk-public-profile .visual .orbit.one {
+  border-color:rgba(56,182,255,.63);box-shadow:0 0 13px rgba(56,182,255,.24);
+}
+.vk-public-profile .visual .orbit.two {
+  border-color:rgba(188,255,25,.60);box-shadow:0 0 14px rgba(188,255,25,.19);
+}
+.vk-public-profile .visual .orbit-dot.b {background:#dfffad;}
+.vk-public-profile .visual .float-card.macro {border-color:rgba(46,199,241,.5);}
+.vk-public-profile .visual .float-card.research {border-color:rgba(139,234,111,.5);}
+
+/* Individual module/plan colors; softly animated behind copy. */
+.vk-public-profile .value-card:nth-child(1),
+.vk-public-profile .plan-card:nth-child(2) {
+  --tile-rgb:56,182,255;--tile-accent:#38b6ff;--tile-secondary:#2ec7f1;--tile-delay:0s;
+}
+.vk-public-profile .value-card:nth-child(2),
+.vk-public-profile .plan-card:nth-child(1) {
+  --tile-rgb:188,255,25;--tile-accent:#bcff19;--tile-secondary:#8bea6f;--tile-delay:-3s;
+}
+.vk-public-profile .value-card:nth-child(3) {
+  --tile-rgb:82,230,188;--tile-accent:#52e6bc;--tile-secondary:#2ec7f1;--tile-delay:-6s;
+}
+.vk-public-profile :is(.value-card,.plan-card) {
+  border-color:rgba(var(--tile-rgb),.33);
+  box-shadow:inset 0 1px 0 rgba(var(--tile-rgb),.11),0 0 21px rgba(var(--tile-rgb),.08);
+}
+.vk-public-profile :is(.value-card,.plan-card)::before {
+  background:
+    radial-gradient(ellipse at 98% 92%,rgba(var(--tile-rgb),.25),transparent 59%),
+    radial-gradient(ellipse at 2% 0%,rgba(var(--tile-rgb),.12),transparent 58%),
+    linear-gradient(var(--gateway-grid) 1px,transparent 1px),
+    linear-gradient(90deg,var(--gateway-grid) 1px,transparent 1px);
+  background-size:145% 145%,145% 145%,21px 21px,21px 21px;
+  mask-image:none;opacity:.85;z-index:-1;
+  animation:vkGatewayTile 9s ease-in-out var(--tile-delay) infinite alternate;
+}
+@keyframes vkGatewayTile {
+  from{background-position:100% 100%,0% 0%,0 0,0 0;opacity:.65}
+  to{background-position:65% 60%,35% 35%,0 0,0 0;opacity:1}
+}
+.vk-public-profile :is(.value-card,.plan-card)::after {
+  left:9px;right:9px;height:2px;
+  background:linear-gradient(90deg,transparent,var(--tile-accent),var(--tile-secondary),transparent);
+  background-size:190% 100%;opacity:.9;
+  animation:vkGatewayRibbon 6s var(--tile-delay) ease-in-out infinite alternate;
+}
+.vk-public-profile .value-card .value-icon,
+.vk-public-profile .plan-card .plan-mark {
+  background:linear-gradient(135deg,var(--tile-accent),var(--tile-secondary));
+  box-shadow:0 0 18px rgba(var(--tile-rgb),.27);
+  color:#071c20;
+}
+.vk-public-profile :is(.value-card,.plan-card):hover {
+  border-color:var(--tile-accent);
+  box-shadow:0 0 24px rgba(var(--tile-rgb),.23);
+}
+
+/* Brand gradients remain legible throughout their movement. */
+.vk-public-profile :is(.btn-primary,.invite-button,.access-purchase-btn) {
+  background:linear-gradient(110deg,#38b6ff,#2ec7f1,#52e6bc,#bcff19,#8bea6f);
+  background-size:220% 100%;
+  color:#071820;
+  animation:vkGatewayButton 7s ease-in-out infinite alternate;
+  box-shadow:0 0 17px rgba(46,199,241,.15),0 6px 20px rgba(139,234,111,.12);
+}
+@keyframes vkGatewayButton{from{background-position:0% 50%}to{background-position:100% 50%}}
+.vk-public-profile .invite-box {
+  border-color:rgba(82,230,188,.36);
+  box-shadow:0 0 20px rgba(82,230,188,.10);
+}
+.vk-public-profile .invite-box::after {
+  width:55%;height:2px;opacity:.9;
+  background:linear-gradient(90deg,transparent,#38b6ff,#8bea6f,#bcff19);
+  background-size:180% 100%;
+  animation:vkGatewayRibbon 6s ease-in-out infinite alternate;
+}
+.vk-public-profile .vc-contacts {border-color:rgba(46,199,241,.27);}
+.vk-public-profile .vc-contact-link:nth-child(1) svg {color:#52e6bc;}
+.vk-public-profile .vc-contact-link:nth-child(2) svg {color:#38b6ff;}
+.vk-public-profile .vc-contact-link:nth-child(3) svg {color:#8bea6f;}
+
+/* Light: colored surfaces and borders, but no luminous overlay on text. */
+html[data-vk-theme="light"] body:has(> .vk-public-profile)::after {
+  background:
+    radial-gradient(ellipse at 18% 20%,rgba(56,182,255,.24),transparent 51%),
+    radial-gradient(ellipse at 86% 21%,rgba(188,255,25,.21),transparent 48%),
+    radial-gradient(ellipse at 25% 86%,rgba(46,199,241,.16),transparent 47%);
+  background-size:120% 120%;
+}
+html[data-vk-theme="light"] .vk-public-profile > .hero::before {
+  background:
+    radial-gradient(ellipse at 74% 18%,rgba(46,199,241,.18),transparent 45%),
+    radial-gradient(ellipse at 95% 76%,rgba(188,255,25,.17),transparent 46%);
+}
+html[data-vk-theme="light"] .vk-public-profile .visual::before {
+  background:radial-gradient(ellipse,rgba(56,182,255,.30),rgba(46,199,241,.10) 37%,transparent 72%);
+}
+html[data-vk-theme="light"] .vk-public-profile .visual::after {
+  background:radial-gradient(ellipse,rgba(188,255,25,.23),rgba(82,230,188,.10) 36%,transparent 72%);
+}
+html[data-vk-theme="light"] body .vk-public-profile :is(.value-card,.plan-card) {
+  border-color:rgba(var(--tile-rgb),.62) !important;
+  box-shadow:0 7px 20px rgba(var(--tile-rgb),.13);
+}
+html[data-vk-theme="light"] body .vk-public-profile :is(.value-card,.plan-card):hover {
+  border-color:rgba(var(--tile-rgb),.9) !important;
+  box-shadow:0 9px 25px rgba(var(--tile-rgb),.24);
+}
+html[data-vk-theme="light"] body .vk-public-profile .value-card .value-icon,
+html[data-vk-theme="light"] body .vk-public-profile .plan-card .plan-mark {
+  background:linear-gradient(135deg,var(--tile-accent),var(--tile-secondary)) !important;
+  color:#102530 !important;
+}
+html[data-vk-theme="light"] body .vk-public-profile :is(.btn-primary,.invite-button,.access-purchase-btn) {
+  background:linear-gradient(110deg,#38b6ff,#2ec7f1,#52e6bc,#bcff19,#8bea6f) !important;
+  background-size:220% 100% !important;
+  color:#071820 !important;
+}
+html[data-vk-theme="light"] .vk-public-profile .vc-contact-link:nth-child(1) svg {color:#087b72;}
+html[data-vk-theme="light"] .vk-public-profile .vc-contact-link:nth-child(2) svg {color:#007d98;}
+html[data-vk-theme="light"] .vk-public-profile .vc-contact-link:nth-child(3) svg {color:#287a37;}
+@media(max-width:720px) {
+  body:has(> .vk-public-profile)::after {animation:none;}
+  .vk-public-profile .visual .globe-svg {animation:none;}
+  .vk-public-profile :is(.value-card,.plan-card)::before{animation-duration:15s;}
+}
+@media(prefers-reduced-motion:reduce) {
+  body:has(> .vk-public-profile)::after,
+  .vk-public-profile *, .vk-public-profile *::before,.vk-public-profile *::after {
+    animation:none !important;transition:none !important;
+  }
+  .vk-public-profile .hero::before{opacity:.88;transform:none;}
+  .vk-public-profile .visual::before,.vk-public-profile .visual::after{opacity:.8;}
+}
+
+</style>
 </head>
 
 
