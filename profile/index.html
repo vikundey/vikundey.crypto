@@ -2013,6 +2013,238 @@ html[data-vk-theme="light"] .vk-public-profile .vc-contact-link:nth-child(3) svg
 }
 
 </style>
+<style id="vk-public-soft-orbit">
+/* VIKUNDEY SPACE — Soft Orbit / visual refinement
+   Keep after Command Grid and Chromatic Motion.
+   Only the public profile is affected. */
+.vk-public-profile {
+  --gateway-panel:#0b202b;
+  --gateway-panel-end:#0a1b25;
+  --gateway-deep:#0a1b25;
+  --gateway-border:rgba(158,206,222,.15);
+  --gateway-grid:rgba(161,224,235,.034);
+  --gateway-glow:rgba(46,199,241,.09);
+  --soft-surface:rgba(195,235,247,.035);
+  --soft-stroke:rgba(176,220,234,.15);
+  --soft-shadow:0 18px 55px rgba(0,10,18,.20);
+}
+
+/* Color should softly wash over the space, not define every edge. */
+body:has(> .vk-public-profile)::after {
+  background:
+    radial-gradient(ellipse at 16% 20%,rgba(56,182,255,.16),transparent 52%),
+    radial-gradient(ellipse at 85% 20%,rgba(188,255,25,.085),transparent 49%),
+    radial-gradient(ellipse at 32% 86%,rgba(82,230,188,.075),transparent 49%);
+  background-size:120% 120%;
+  animation-duration:32s;
+}
+.vk-public-profile > .hero {
+  border-radius:31px;
+  border-color:var(--soft-stroke);
+  box-shadow:var(--soft-shadow);
+  padding:clamp(25px,4.2vw,50px);
+}
+.vk-public-profile > .hero::before {
+  background:
+    radial-gradient(ellipse at 82% 18%,rgba(56,182,255,.19),transparent 56%),
+    radial-gradient(ellipse at 95% 73%,rgba(139,234,111,.12),transparent 46%);
+  animation-duration:18s;
+}
+.vk-public-profile > .hero::after,
+.vk-public-profile > .section::after {
+  height:1px;left:16%;right:16%;opacity:.45;
+  background:linear-gradient(90deg,transparent,rgba(56,182,255,.40),rgba(82,230,188,.50),rgba(139,234,111,.40),transparent);
+  animation:vkSoftEdge 14s ease-in-out infinite alternate;
+}
+@keyframes vkSoftEdge {from{opacity:.28}to{opacity:.65}}
+.vk-public-profile .eyebrow,
+.vk-public-profile .section-kicker {font-size:11px;letter-spacing:.15em;font-weight:800;}
+.vk-public-profile .hero h1 {
+  font-weight:780;letter-spacing:-.052em;font-size:clamp(41px,5.4vw,72px);
+  line-height:1.06;margin:18px 0 15px;
+}
+.vk-public-profile .hero-copy {font-weight:450;line-height:1.7;}
+.vk-public-profile .hero-actions {gap:12px;}
+.vk-public-profile :is(.btn,.invite-button,.access-purchase-btn) {
+  border-radius:14px;font-weight:750;letter-spacing:-.011em;
+  transition:box-shadow .35s ease,transform .35s ease,border-color .35s ease;
+}
+.vk-public-profile :is(.btn-primary,.invite-button,.access-purchase-btn) {
+  background:linear-gradient(115deg,#62c7ee,#70ded1,#afdF96,#8bea6f);
+  background-size:200% 100%;box-shadow:0 8px 26px rgba(67,199,198,.13);
+  animation:vkGatewayButton 12s ease-in-out infinite alternate;
+}
+.vk-public-profile :is(.btn-primary,.invite-button,.access-purchase-btn):hover {
+  box-shadow:0 10px 30px rgba(82,230,188,.22);
+}
+.vk-public-profile .btn-secondary {background:var(--soft-surface);border-color:var(--soft-stroke);}
+.vk-public-profile .invite-box {
+  border-radius:18px;padding:19px;
+  border-color:var(--soft-stroke);
+  background:linear-gradient(145deg,rgba(124,198,219,.05),rgba(139,234,111,.025));
+  box-shadow:none;
+}
+.vk-public-profile .invite-box::after {height:1px;opacity:.38;width:40%;}
+.vk-public-profile .invite-title {font-weight:750;}
+.vk-public-profile .invite-icon {border-radius:13px;}
+.vk-public-profile .invite-input {border-radius:12px;border-color:var(--soft-stroke);}
+.vk-public-profile .invite-divider span {font-weight:650;letter-spacing:.05em;}
+/* Globe: a floating, almost frameless window with a much finer grid. */
+.vk-public-profile .visual {
+  border-radius:24px;border-color:rgba(158,206,222,.09);
+  box-shadow:inset 0 0 45px rgba(46,199,241,.035);
+  background:
+    radial-gradient(ellipse at 50% 56%,rgba(46,199,241,.10),transparent 65%),
+    linear-gradient(var(--gateway-grid) 1px,transparent 1px),
+    linear-gradient(90deg,var(--gateway-grid) 1px,transparent 1px),
+    linear-gradient(145deg,rgba(46,199,241,.035),rgba(139,234,111,.018));
+  background-size:auto,36px 36px,36px 36px,auto;
+}
+.vk-public-profile .visual::before {
+  background:radial-gradient(ellipse,rgba(56,182,255,.25),rgba(46,199,241,.08) 37%,transparent 73%);
+  animation-duration:19s;
+}
+.vk-public-profile .visual::after {
+  background:radial-gradient(ellipse,rgba(139,234,111,.20),rgba(82,230,188,.075) 37%,transparent 73%);
+  animation-duration:23s;
+}
+.vk-public-profile .visual .globe-svg {
+  animation:vkSoftGlobe 12s ease-in-out infinite alternate;
+}
+@keyframes vkSoftGlobe {
+  from {filter:drop-shadow(0 0 10px rgba(46,199,241,.24))}
+  to {filter:drop-shadow(0 0 19px rgba(82,230,188,.32))}
+}
+.vk-public-profile .visual .orbit.one {border-color:rgba(56,182,255,.35);box-shadow:0 0 8px rgba(56,182,255,.11);}
+.vk-public-profile .visual .orbit.two {border-color:rgba(139,234,111,.35);box-shadow:0 0 8px rgba(139,234,111,.10);}
+.vk-public-profile .visual .orbit.one::after,
+.vk-public-profile .visual .orbit.two::after {border-width:1px;filter:drop-shadow(0 0 3px rgba(46,199,241,.45));}
+.vk-public-profile .visual .float-card {
+  border-radius:15px;padding:10px 12px;border-color:var(--soft-stroke);
+  background:rgba(7,26,38,.78);box-shadow:0 8px 30px rgba(0,10,18,.16);
+  backdrop-filter:blur(12px);
+}
+.vk-public-profile .visual .float-icon {border-radius:10px;}
+.vk-public-profile .visual .float-title {font-weight:750;}
+/* Modules: calm, spacious cards with color inside, not thick glowing rims. */
+.vk-public-profile > .section {
+  border-radius:26px;border-color:var(--soft-stroke);box-shadow:var(--soft-shadow);
+  padding:clamp(22px,3.1vw,36px);
+}
+.vk-public-profile .section h2 {font-weight:750;letter-spacing:-.038em;}
+.vk-public-profile .value-grid,.vk-public-profile .plan-cards {gap:15px;}
+.vk-public-profile :is(.value-card,.plan-card) {
+  border-radius:20px;
+  border-color:var(--soft-stroke);
+  background:linear-gradient(155deg,rgba(194,233,245,.052),rgba(194,233,245,.012));
+  box-shadow:inset 0 1px 0 rgba(231,250,255,.035);
+}
+.vk-public-profile :is(.value-card,.plan-card)::before {
+  background:
+    radial-gradient(ellipse at 95% 100%,rgba(var(--tile-rgb),.14),transparent 64%),
+    radial-gradient(ellipse at 0% 0%,rgba(var(--tile-rgb),.06),transparent 62%);
+  background-size:155% 155%,155% 155%;
+  animation:vkSoftTile 14s var(--tile-delay,0s) ease-in-out infinite alternate;
+}
+@keyframes vkSoftTile {
+  from{background-position:100% 100%,0% 0%;opacity:.70}
+  to{background-position:70% 60%,35% 35%;opacity:1}
+}
+.vk-public-profile :is(.value-card,.plan-card)::after {
+  height:1px;left:18%;right:18%;opacity:.44;
+  background:linear-gradient(90deg,transparent,var(--tile-accent),transparent);
+  animation:vkSoftEdge 12s var(--tile-delay,0s) ease-in-out infinite alternate;
+}
+.vk-public-profile .value-card {
+  padding:22px;gap:13px 14px;min-height:155px;
+  grid-template-columns:42px minmax(0,1fr);
+}
+.vk-public-profile .value-title {font-weight:750;font-size:14px;letter-spacing:.035em;}
+.vk-public-profile .value-copy {font-weight:450;}
+.vk-public-profile .plan-card {padding:22px;min-height:128px;}
+.vk-public-profile .plan-card:first-child {border-color:rgba(139,234,111,.22);}
+.vk-public-profile .plan-card:nth-child(2) {border-color:rgba(56,182,255,.20);}
+.vk-public-profile .plan-card:first-child::after {opacity:.5;}
+.vk-public-profile .plan-name {font-weight:750;font-size:17px;}
+/* Tinted glass icons: avoid solid, overly bright colored blocks. */
+.vk-public-profile .value-card .value-icon,
+.vk-public-profile .plan-card .plan-mark {
+  border-radius:13px;
+  color:var(--tile-accent);
+  background:linear-gradient(145deg,rgba(var(--tile-rgb),.20),rgba(var(--tile-rgb),.07));
+  border:1px solid rgba(var(--tile-rgb),.22);
+  box-shadow:none;
+}
+.vk-public-profile :is(.value-card,.plan-card):hover {
+  transform:translateY(-2px);border-color:rgba(var(--tile-rgb),.36);
+  box-shadow:0 9px 30px rgba(var(--tile-rgb),.09);
+}
+.vk-public-profile .vc-contacts {border-radius:26px;border-color:var(--soft-stroke);}
+
+/* Light theme: pearl glass, colored accents with readable dark text. */
+html[data-vk-theme="light"] .vk-public-profile {
+  --gateway-panel:#fff;--gateway-panel-end:#f4f9fa;--gateway-deep:#f1f7f9;
+  --gateway-grid:rgba(0,119,150,.045);--soft-surface:rgba(0,118,140,.035);
+  --soft-stroke:#d4e3e7;--soft-shadow:0 14px 42px rgba(45,80,92,.07);
+}
+html[data-vk-theme="light"] body:has(> .vk-public-profile)::after {
+  background:radial-gradient(ellipse at 16% 20%,rgba(56,182,255,.14),transparent 54%),
+    radial-gradient(ellipse at 85% 20%,rgba(188,255,25,.11),transparent 49%),
+    radial-gradient(ellipse at 32% 86%,rgba(82,230,188,.10),transparent 49%);
+  background-size:120% 120%;
+}
+html[data-vk-theme="light"] .vk-public-profile > .hero::before {
+  background:radial-gradient(ellipse at 82% 18%,rgba(56,182,255,.12),transparent 56%),
+    radial-gradient(ellipse at 95% 73%,rgba(139,234,111,.10),transparent 46%);
+}
+html[data-vk-theme="light"] body .vk-public-profile :is(.hero,.section,.invite-box,.value-card,.plan-card) {
+  border-color:var(--soft-stroke) !important;
+  box-shadow:var(--soft-shadow);
+}
+html[data-vk-theme="light"] body .vk-public-profile .plan-card:first-child {border-color:#cee2c9 !important;}
+html[data-vk-theme="light"] body .vk-public-profile .plan-card:nth-child(2) {border-color:#cbe1ed !important;}
+html[data-vk-theme="light"] body .vk-public-profile :is(.value-card,.plan-card) {
+  background:linear-gradient(145deg,#fff,#f7fbfc) !important;
+  box-shadow:0 7px 23px rgba(38,73,90,.045);
+}
+html[data-vk-theme="light"] body .vk-public-profile :is(.value-card,.plan-card):hover {
+  border-color:rgba(var(--tile-rgb),.50) !important;
+  box-shadow:0 9px 25px rgba(var(--tile-rgb),.12);
+}
+html[data-vk-theme="light"] .vk-public-profile .value-card:nth-child(1),
+html[data-vk-theme="light"] .vk-public-profile .plan-card:nth-child(2) {--tile-ink:#006b9b;}
+html[data-vk-theme="light"] .vk-public-profile .value-card:nth-child(2),
+html[data-vk-theme="light"] .vk-public-profile .plan-card:nth-child(1) {--tile-ink:#36772e;}
+html[data-vk-theme="light"] .vk-public-profile .value-card:nth-child(3) {--tile-ink:#087c6a;}
+html[data-vk-theme="light"] body .vk-public-profile .value-card .value-icon,
+html[data-vk-theme="light"] body .vk-public-profile .plan-card .plan-mark {
+  background:linear-gradient(145deg,rgba(var(--tile-rgb),.21),rgba(var(--tile-rgb),.10)) !important;
+  color:var(--tile-ink) !important;
+  border-color:rgba(var(--tile-rgb),.25);
+}
+html[data-vk-theme="light"] body .vk-public-profile .plan-mark svg {color:var(--tile-ink) !important;}
+html[data-vk-theme="light"] body .vk-public-profile :is(.btn-primary,.invite-button,.access-purchase-btn) {
+  background:linear-gradient(115deg,#62c7ee,#70ded1,#afdf96,#8bea6f) !important;
+  background-size:200% 100% !important;color:#092027 !important;
+}
+html[data-vk-theme="light"] body .vk-public-profile .visual .float-card {
+  background:rgba(255,255,255,.83) !important;border-color:var(--soft-stroke) !important;
+  box-shadow:0 8px 24px rgba(40,80,92,.08) !important;
+}
+@media(max-width:720px) {
+  .vk-public-profile > .hero {padding:24px 17px;border-radius:24px;}
+  .vk-public-profile .hero h1 {font-size:clamp(37px,9vw,52px);}
+  .vk-public-profile > .section {padding:22px 17px;border-radius:22px;}
+  .vk-public-profile .value-card,.vk-public-profile .plan-card {padding:18px;min-height:0;border-radius:17px;}
+  .vk-public-profile .visual {border-radius:18px;}
+  .vk-public-profile .visual .globe-svg {animation:none;}
+}
+@media(prefers-reduced-motion:reduce) {
+  body:has(> .vk-public-profile)::after,.vk-public-profile *,
+  .vk-public-profile *::before,.vk-public-profile *::after {animation:none !important;transition:none !important;}
+}
+
+</style>
 </head>
 
 
