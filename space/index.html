@@ -4104,10 +4104,240 @@ a{
 
 <link rel="stylesheet" href="/assets/theme.css?v=2.6">
 <script src="/assets/theme.js?v=2.6"></script>
+<style id="vk-ny27-styles">
+/* VIKUNDEY SPACE · NEW YEAR 2027
+   Standalone seasonal layer — no market-data or navigation changes. */
+.vk-ny27-banner,.vk-ny27-snow {display:none;}
+html[data-vk-ny27="on"] {
+  --ny27-ink:#f1faff;
+  --ny27-muted:#b5cdd5;
+  --ny27-blue:#38b6ff;
+  --ny27-cyan:#66d9ed;
+  --ny27-lime:#bcff19;
+  --ny27-mint:#9be89a;
+  --ny27-ring:#a4e9ed;
+  --ny27-dot:#d5faff;
+  --ny27-panel:#0b202b;
+  --ny27-panel-end:#0b1722;
+  --ny27-line:rgba(162,219,229,.19);
+  --ny27-halo:rgba(56,182,255,.19);
+  --ny27-green-halo:rgba(188,255,25,.105);
+}
+html[data-vk-ny27="on"][data-vk-theme="light"] {
+  --ny27-ink:#17363f;
+  --ny27-muted:#486572;
+  --ny27-blue:#006f9f;
+  --ny27-cyan:#00839a;
+  --ny27-lime:#4f870d;
+  --ny27-mint:#29813e;
+  --ny27-ring:#168b92;
+  --ny27-dot:#168b92;
+  --ny27-panel:#fdfefe;
+  --ny27-panel-end:#eef8f6;
+  --ny27-line:#c9e0e4;
+  --ny27-halo:rgba(56,182,255,.16);
+  --ny27-green-halo:rgba(139,234,111,.13);
+}
+html[data-vk-ny27="on"] .topbar .brand img {
+  filter:drop-shadow(0 0 7px rgba(46,199,241,.32)) drop-shadow(0 0 13px rgba(139,234,111,.18));
+}
+html[data-vk-ny27="on"] .topbar {
+  box-shadow:0 10px 40px rgba(0,0,0,.12),0 0 25px rgba(46,199,241,.07);
+}
+html[data-vk-ny27="on"] .vk-ny27-banner {
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(190px,35%);
+  align-items:center;
+  gap:20px;
+  position:relative;
+  isolation:isolate;
+  overflow:hidden;
+  margin:26px auto 0;
+  padding:22px clamp(20px,4vw,40px);
+  min-height:166px;
+  border:1px solid var(--ny27-line);
+  border-radius:26px;
+  color:var(--ny27-ink);
+  background:
+    radial-gradient(ellipse at 85% 25%,var(--ny27-halo),transparent 52%),
+    radial-gradient(ellipse at 95% 85%,var(--ny27-green-halo),transparent 48%),
+    linear-gradient(135deg,var(--ny27-panel),var(--ny27-panel-end));
+  box-shadow:0 14px 42px rgba(0,9,17,.13);
+}
+html[data-vk-ny27="on"] .vk-ny27-banner::before {
+  content:"";position:absolute;inset:-25%;z-index:-1;pointer-events:none;
+  background:
+    radial-gradient(ellipse at 78% 40%,var(--ny27-halo),transparent 45%),
+    radial-gradient(ellipse at 95% 72%,var(--ny27-green-halo),transparent 42%);
+  opacity:.55;
+  animation:vkNy27Aurora 18s ease-in-out infinite alternate;
+}
+@keyframes vkNy27Aurora {
+  from{transform:translate3d(-2%,0,0) scale(.96);opacity:.48;}
+  to{transform:translate3d(3%,2%,0) scale(1.08);opacity:.88;}
+}
+html[data-vk-ny27="on"] .vk-ny27-banner::after {
+  content:"";position:absolute;left:15%;right:15%;bottom:0;height:1px;
+  pointer-events:none;
+  background:linear-gradient(90deg,transparent,var(--ny27-blue),var(--ny27-mint),transparent);
+  opacity:.52;
+}
+.vk-ny27-copy {position:relative;z-index:2;min-width:0;}
+.vk-ny27-banner .vk-ny27-title {
+  margin:0 0 10px;
+  color:var(--ny27-ink);
+  font-size:clamp(30px,4.3vw,51px);
+  font-weight:780;
+  letter-spacing:-.055em;
+  line-height:1.12;
+}
+.vk-ny27-banner .vk-ny27-year {
+  color:var(--ny27-cyan);
+  background:linear-gradient(100deg,var(--ny27-blue),var(--ny27-cyan),var(--ny27-lime),var(--ny27-mint),var(--ny27-blue));
+  background-size:220% 100%;
+  background-clip:text;-webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+  animation:vkNy27Year 13s ease-in-out infinite alternate;
+}
+@keyframes vkNy27Year {from{background-position:0% 50%;}to{background-position:100% 50%;}}
+.vk-ny27-banner .vk-ny27-message {
+  margin:0;max-width:570px;color:var(--ny27-muted);
+  font-size:clamp(13px,1.35vw,15px);line-height:1.65;font-weight:500;
+}
+/* Decorative art: a conical hologram with luminous orbital lines.
+   Its independent grid cell ensures it cannot cover the greeting. */
+.vk-ny27-art {
+  position:relative;
+  isolation:isolate;
+  height:144px;
+  display:grid;place-items:center;
+  pointer-events:none;
+}
+.vk-ny27-tree {
+  width:174px;height:142px;
+  position:relative;
+  flex:none;
+}
+.vk-ny27-tree::before {
+  content:"";position:absolute;inset:13px 22px 15px;
+  clip-path:polygon(50% 0,100% 100%,0 100%);
+  background:linear-gradient(150deg,var(--ny27-blue),var(--ny27-mint) 80%);
+  opacity:.095;
+}
+.vk-ny27-tree::after {
+  content:"";position:absolute;left:10%;right:10%;height:14px;bottom:0;
+  border-radius:50%;
+  border:1px solid var(--ny27-line);
+  background:radial-gradient(ellipse,var(--ny27-halo),transparent 70%);
+}
+.vk-ny27-ring {
+  position:absolute;left:50%;bottom:var(--b);width:var(--w);height:var(--h);
+  transform:translateX(-50%) rotate(var(--r));
+  border:1px solid var(--ny27-ring);border-top-color:var(--ny27-cyan);
+  border-left-color:var(--ny27-mint);border-bottom-color:var(--ny27-mint);
+  border-radius:50%;
+  box-shadow:0 0 10px var(--ny27-halo);
+  opacity:.72;
+  animation:vkNy27OrbitGlow 7s ease-in-out var(--d) infinite alternate;
+}
+@keyframes vkNy27OrbitGlow {from{opacity:.52;}to{opacity:1;}}
+.vk-ny27-star {
+  position:absolute;top:-1px;left:50%;width:21px;height:21px;
+  transform:translateX(-50%);
+  background:var(--ny27-mint);
+  clip-path:polygon(50% 0,61% 37%,100% 50%,61% 63%,50% 100%,39% 63%,0 50%,39% 37%);
+  filter:drop-shadow(0 0 7px var(--ny27-green-halo));
+  animation:vkNy27Star 5s ease-in-out infinite alternate;
+}
+@keyframes vkNy27Star {from{opacity:.70;}to{opacity:1;transform:translateX(-50%) scale(1.12);}}
+.vk-ny27-spark {
+  position:absolute;top:var(--y);left:var(--x);width:var(--s);height:var(--s);
+  border-radius:50%;background:var(--ny27-dot);opacity:.65;
+  box-shadow:0 0 7px var(--ny27-halo);animation:vkNy27OrbitGlow 5s var(--d) ease-in-out infinite alternate;
+}
+/* Snow is restricted to the outer gutters. On narrow screens, only the art twinkles. */
+html[data-vk-ny27="on"] .vk-ny27-snow {
+  display:block;position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden;
+}
+.vk-ny27-gutter {
+  position:absolute;top:0;bottom:0;width:max(0px,calc((100vw - 1280px)/2));overflow:hidden;
+}
+.vk-ny27-gutter:first-child {left:0;}
+.vk-ny27-gutter:last-child {right:0;}
+.vk-ny27-flake {
+  position:absolute;top:-12px;left:var(--x);width:var(--s);height:var(--s);border-radius:50%;
+  background:var(--ny27-dot);box-shadow:0 0 5px var(--ny27-halo);opacity:0;
+  animation:vkNy27Snow var(--t) var(--d) linear infinite;
+}
+@keyframes vkNy27Snow {
+  0%{transform:translate3d(0,-12px,0);opacity:0}
+  12%{opacity:.5}
+  86%{opacity:.35}
+  100%{transform:translate3d(var(--drift),105vh,0);opacity:0}
+}
+/* Use the space between the navigation and the original hero. */
+html[data-vk-ny27="on"] #spaceContent > .hero {margin-top:22px;}
+@media(max-width:1280px){
+  html[data-vk-ny27="on"] .vk-ny27-snow {display:none;}
+}
+@media(max-width:680px){
+  html[data-vk-ny27="on"] .vk-ny27-banner {
+    grid-template-columns:minmax(0,1fr) 90px;
+    gap:8px;min-height:132px;margin-top:18px;padding:18px 16px;border-radius:22px;
+  }
+  .vk-ny27-banner .vk-ny27-title {font-size:clamp(24px,6vw,36px);margin-bottom:7px;}
+  .vk-ny27-banner .vk-ny27-message {font-size:12px;line-height:1.55;}
+  .vk-ny27-art {height:110px;}
+  .vk-ny27-tree {transform:scale(.58);}
+  .vk-ny27-spark {display:none;}
+  html[data-vk-ny27="on"] #spaceContent > .hero {margin-top:18px;}
+}
+@media(max-width:340px){
+  html[data-vk-ny27="on"] .vk-ny27-banner {grid-template-columns:minmax(0,1fr);}
+  .vk-ny27-art {display:none;}
+}
+@media(prefers-reduced-motion:reduce){
+  html[data-vk-ny27="on"] .vk-ny27-snow {display:none;}
+  .vk-ny27-banner,.vk-ny27-banner::before,.vk-ny27-banner::after,
+  .vk-ny27-banner *,.vk-ny27-banner *::before,.vk-ny27-banner *::after {
+    animation:none !important;
+  }
+}
+
+/* Keep the holiday banner inside the existing gated Space container. */
+#spaceContent > .vk-ny27-banner {width:100%;}
+
+</style>
+<script>
+/* Local seasonal calendar: Kyiv winter time (UTC+02:00).
+   End date is exclusive; January 14 is the final day. */
+(function () {
+  'use strict';
+  const root = document.documentElement;
+  const start = Date.parse('2026-12-31T00:00:00+02:00');
+  const end = Date.parse('2027-01-15T00:00:00+02:00');
+  function syncSeason() {
+    const now = Date.now();
+    if (now >= start && now < end) root.setAttribute('data-vk-ny27', 'on');
+    else root.removeAttribute('data-vk-ny27');
+  }
+  syncSeason();
+  window.addEventListener('pageshow', syncSeason);
+  document.addEventListener('visibilitychange', syncSeason);
+  if (Date.now() < end) {
+    const timer = window.setInterval(function () {
+      syncSeason();
+      if (Date.now() >= end) window.clearInterval(timer);
+    }, 60000);
+  }
+})();
+
+</script>
 </head>
 
 
 <body>
+  <div class="vk-ny27-snow" aria-hidden="true"><div class="vk-ny27-gutter"><span class="vk-ny27-flake" style="--x:28%;--s:3px;--t:25s;--d:-6s;--drift:-8px"></span><span class="vk-ny27-flake" style="--x:41%;--s:2px;--t:26s;--d:-22s;--drift:-4px"></span><span class="vk-ny27-flake" style="--x:43%;--s:2px;--t:20s;--d:-25s;--drift:16px"></span><span class="vk-ny27-flake" style="--x:37%;--s:4px;--t:24s;--d:-8s;--drift:-15px"></span><span class="vk-ny27-flake" style="--x:48%;--s:3px;--t:19s;--d:-13s;--drift:4px"></span><span class="vk-ny27-flake" style="--x:53%;--s:2px;--t:29s;--d:-26s;--drift:4px"></span><span class="vk-ny27-flake" style="--x:52%;--s:3px;--t:25s;--d:-27s;--drift:-18px"></span><span class="vk-ny27-flake" style="--x:29%;--s:2px;--t:21s;--d:-16s;--drift:-9px"></span><span class="vk-ny27-flake" style="--x:72%;--s:2px;--t:20s;--d:-25s;--drift:1px"></span><span class="vk-ny27-flake" style="--x:54%;--s:2px;--t:28s;--d:-6s;--drift:-8px"></span><span class="vk-ny27-flake" style="--x:80%;--s:2px;--t:17s;--d:-26s;--drift:16px"></span><span class="vk-ny27-flake" style="--x:83%;--s:4px;--t:17s;--d:-16s;--drift:-11px"></span><span class="vk-ny27-flake" style="--x:32%;--s:2px;--t:17s;--d:-10s;--drift:12px"></span></div><div class="vk-ny27-gutter"><span class="vk-ny27-flake" style="--x:85%;--s:2px;--t:24s;--d:-1s;--drift:12px"></span><span class="vk-ny27-flake" style="--x:85%;--s:2px;--t:25s;--d:-5s;--drift:-4px"></span><span class="vk-ny27-flake" style="--x:62%;--s:2px;--t:18s;--d:-1s;--drift:-25px"></span><span class="vk-ny27-flake" style="--x:85%;--s:3px;--t:26s;--d:-12s;--drift:7px"></span><span class="vk-ny27-flake" style="--x:41%;--s:4px;--t:29s;--d:-16s;--drift:4px"></span><span class="vk-ny27-flake" style="--x:31%;--s:4px;--t:23s;--d:-6s;--drift:5px"></span><span class="vk-ny27-flake" style="--x:39%;--s:2px;--t:25s;--d:-1s;--drift:5px"></span><span class="vk-ny27-flake" style="--x:94%;--s:3px;--t:26s;--d:-22s;--drift:12px"></span><span class="vk-ny27-flake" style="--x:76%;--s:2px;--t:19s;--d:-12s;--drift:22px"></span><span class="vk-ny27-flake" style="--x:89%;--s:2px;--t:17s;--d:-26s;--drift:-20px"></span><span class="vk-ny27-flake" style="--x:44%;--s:4px;--t:22s;--d:-5s;--drift:17px"></span><span class="vk-ny27-flake" style="--x:37%;--s:4px;--t:27s;--d:-5s;--drift:-9px"></span><span class="vk-ny27-flake" style="--x:95%;--s:4px;--t:20s;--d:-12s;--drift:-10px"></span></div></div>
 
 
 <div class="page">
@@ -4192,6 +4422,35 @@ a{
 
 
 <div id="spaceContent">
+
+    <!-- NEW YEAR 2027 · seasonal greeting; hidden automatically outside its dates -->
+    <div class="vk-ny27-banner">
+      <div class="vk-ny27-copy">
+        <h2 class="vk-ny27-title">З Новим <span class="vk-ny27-year">2027</span> роком!</h2>
+        <p class="vk-ny27-message">Дякуємо, що ти з Vikundey Space. Нехай новий рік принесе ясність, розвиток та нові можливості.</p>
+      </div>
+      <div class="vk-ny27-art" aria-hidden="true">
+        <div class="vk-ny27-tree">
+          <span class="vk-ny27-star"></span>
+          <span class="vk-ny27-ring" style="--b:13px;--w:145px;--h:17.0px;--r:8.0deg;--d:-0.00s"></span>
+          <span class="vk-ny27-ring" style="--b:29px;--w:127px;--h:15.8px;--r:-8.5deg;--d:-0.85s"></span>
+          <span class="vk-ny27-ring" style="--b:45px;--w:109px;--h:14.6px;--r:9.0deg;--d:-1.70s"></span>
+          <span class="vk-ny27-ring" style="--b:61px;--w:91px;--h:13.4px;--r:-9.5deg;--d:-2.55s"></span>
+          <span class="vk-ny27-ring" style="--b:77px;--w:73px;--h:12.2px;--r:10.0deg;--d:-3.40s"></span>
+          <span class="vk-ny27-ring" style="--b:93px;--w:55px;--h:11.0px;--r:-10.5deg;--d:-4.25s"></span>
+          <span class="vk-ny27-ring" style="--b:109px;--w:37px;--h:9.8px;--r:11.0deg;--d:-5.10s"></span>
+        </div>
+        <span class="vk-ny27-spark" style="--x:8%;--y:21%;--s:3px;--d:-1s"></span>
+        <span class="vk-ny27-spark" style="--x:17%;--y:73%;--s:2px;--d:-7s"></span>
+        <span class="vk-ny27-spark" style="--x:23%;--y:10%;--s:2px;--d:-1s"></span>
+        <span class="vk-ny27-spark" style="--x:83%;--y:17%;--s:3px;--d:-0s"></span>
+        <span class="vk-ny27-spark" style="--x:91%;--y:57%;--s:2px;--d:-5s"></span>
+        <span class="vk-ny27-spark" style="--x:76%;--y:87%;--s:3px;--d:-6s"></span>
+        <span class="vk-ny27-spark" style="--x:9%;--y:87%;--s:2px;--d:-2s"></span>
+        <span class="vk-ny27-spark" style="--x:65%;--y:7%;--s:2px;--d:-6s"></span>
+      </div>
+    </div>
+
 
 
 <section class="hero">
