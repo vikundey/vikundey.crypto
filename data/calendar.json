@@ -1,10 +1,10 @@
 {
   "source": "Forex Factory + FRED",
   "timezone": "Europe/Kyiv",
-  "updated_at": "2027-01-01T22:50:17.991929+02:00",
+  "updated_at": "2027-01-02T14:18:40.451634+02:00",
   "week_start": "2026-12-28",
-  "week_end": "2027-01-01",
-  "event_count": 12,
+  "week_end": "2027-01-02",
+  "event_count": 13,
   "events": [
     {
       "title": "Goods Trade Balance",
@@ -185,6 +185,21 @@
       "time": "15:00",
       "timestamp": 1798808400,
       "impact_rank": 0
+    },
+    {
+      "title": "President Trump Speaks",
+      "country": "USD",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "",
+      "actual": "",
+      "actual_source": "",
+      "date_iso": "2027-01-02T16:00:00+02:00",
+      "date": "2027-01-02",
+      "day": "SAT",
+      "time": "16:00",
+      "timestamp": 1798898400,
+      "impact_rank": 2
     }
   ]
 }
